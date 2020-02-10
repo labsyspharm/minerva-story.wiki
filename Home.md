@@ -8,6 +8,7 @@ First, install Ruby on [Mac](https://jekyllrb.com/docs/installation/macos/#insta
 git clone git@github.com:labsyspharm/minerva-story
 cd minerva-story
 gem install jekyll bundler
+bundle install
 bundle exec jekyll serve
 ```
 
