@@ -1,15 +1,15 @@
-Home
+[Home](https://github.com/labsyspharm/minerva-story/wiki)
 
-What is Minerva?
+[What is Minerva?](https://github.com/labsyspharm/minerva-story/wiki/What-is-Minerva%3F)
 
-Minerva Story
+[Minerva Story](https://github.com/labsyspharm/minerva-story/wiki/Minerva-Story)
 
-Minerva Author
+[Minerva Author](https://github.com/labsyspharm/minerva-story/wiki/Minerva-Author)
 
-Example Stories
+[Example Stories](https://github.com/labsyspharm/minerva-story/wiki/Examples-Stories)
 
-Bugs and Releases
+[Bugs and Releases](https://github.com/labsyspharm/minerva-story/wiki/Bugs-and-Releases)
 
-Citing Minerva
+[Citing Minerva](https://github.com/labsyspharm/minerva-story/wiki/Citing-Minerva)
 
-Funding
+[Funding](https://github.com/labsyspharm/minerva-story/wiki/Funding)
