@@ -3,9 +3,10 @@ Home
 What is Minerva?
 
 Minerva Story
-* Examples
 
 Minerva Author
+
+Example Stories
 
 Bugs and Releases
 
