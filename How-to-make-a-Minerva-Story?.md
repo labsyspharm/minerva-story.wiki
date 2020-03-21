@@ -1,0 +1,9 @@
+**Minerva Author** is the tool that allows you to create your own Minerva story.
+
+
+# Download Minerva Author
+## For Mac
+* Clone [this repository](https://github.com/labsyspharm/minerva-author) to your local computer
+* Navigate to the src folder
+* Double click on app.py to run the executive file
+## For Windows
