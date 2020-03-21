@@ -34,4 +34,4 @@ Contact PI: Peter Sorger, PhD peter_sorger@hms.harvard.edu
 
 **9. I'm not a programmer. Can I create a Minerva Story?**
 
-Yes! We have developed Minerva Author as a user friendly program that allows you to easily create stories in a couple of hours.
+Yes! We have developed Minerva Author as a user friendly program to allow you to easily create stories in a couple of hours.
