@@ -2,6 +2,8 @@
 
 Below are step-by-step instructions on how to download, install, and get started using Minerva Author.
 
+You can follow along using this [example dataset]().
+
 
 # 1. Download Minerva Author
 ## For Mac
