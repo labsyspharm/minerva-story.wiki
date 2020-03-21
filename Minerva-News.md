@@ -21,3 +21,7 @@ Follow [@Minerva]() on Twitter
 ### April
 
 > **2020.04.15** New version of Minerva Author (v.X.X.X) released today!
+
+### May
+
+> **2020.05.20** XXX join the Minerva development team.
