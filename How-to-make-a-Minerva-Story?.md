@@ -15,3 +15,7 @@ Click [here]() on instructions for how to download using terminal.
 * Double click on **app.py** to run the executive file
 
 Click [here]() on instructions for how to download using terminal.
+
+
+# Getting Started
+
