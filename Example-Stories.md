@@ -2,7 +2,7 @@ Browse the following examples of Minerva Stories.
 
 # [1. Lung Cancer (Histology)](https://johnhoffer-cycif-org.netlify.com/featured-paper/du-lin-rashid-2019/figures/osd-lung_3#s=0#w=0#g=0#m=-1#a=-100_-100#v=0.5_0.5_0.5#o=-100_-100_1_1#p=Q)
 
-This is a Minerva story sharing data from a publication.
+This Minerva Story allows interactive viewing of whole slides images from a publication on antibody qualification and immune profiling of the tumor microenvironment.
 
 ![](https://user-images.githubusercontent.com/31513137/77215665-cdc01d80-6aeb-11ea-8d09-70d1c957fa56.png)
 
@@ -15,7 +15,7 @@ This Minerva story uses the same images as the example above but focuses on the 
 
 # [3. Heart](https://johnhoffer-cycif-org.netlify.com/data/rashid-perspective-mi-2019/)
 
-In this Minerva story, multiple H&E stained sections from a patient who suffered multiple heart attacks are annotated and sharing, providing a powerful resource for medical education.
+In this Minerva story, several H&E stained sections from a patient who suffered multiple heart attacks are annotated and shared, providing a powerful resource for medical education.
 
 ![](https://user-images.githubusercontent.com/31513137/77216448-cbac8d80-6af0-11ea-84d4-960469b825be.png)
 
@@ -28,8 +28,17 @@ The Minerva story below is being used to communicate between collaborators in a 
 
 # [5. Melanoma](https://johnhoffer-cycif-org.netlify.com/data/pca-2019/osd-2_cycif#s=0#w=0#g=0#m=-1#a=-100_-100#v=0.5_0.5_0.5#o=-100_-100_1_1#p=Q)
 
+In this Melanoma sample, Minerva story is used to highlight the characteristics of various stages of cancer progression.
+
 ![](https://user-images.githubusercontent.com/31513137/77216617-0fec5d80-6af2-11ea-9c35-440f6c5630ec.png)
 
 # 6. Glioblastoma TMA
 
+Minerva story is also compatible with tissue microarrays and a powerful visual of imaging data integrated with genomic and clinical features.
+
+[coming soon]
+
+
 # 7. 3D Images
+
+[coming soon]
