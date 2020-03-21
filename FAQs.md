@@ -1,18 +1,23 @@
 # Frequently Asked Questions (FAQs)
 
 **1. What is the difference between Minerva Story and Minerva Author?**
+
 Minerva Story is the browser. Minerva Author is the tool that let's you create stories.
 
 **2. What image formats are supported by Minerva?**
+
 Any image (single-channel, multi-channel, fluorescence, brightfield, etc.) in standard OME-TIFF format is supported by Minerva. 
 
 **3. Does Minerva work for 3D images?**
+
 Yes.
 
 **4. Is Minerva open-access?**
+
 Yes.
 
 **5. Is Minerva open-source?**
+
 Yes.
 
 **6. How do I cite Minerva?**
