@@ -12,9 +12,9 @@
 
 [Minerva News](https://github.com/labsyspharm/minerva-story/wiki/Minerva-News)
 
-[Citing Minerva](https://github.com/labsyspharm/minerva-story/wiki/Citing-Minerva)
-
 [Meet the Team](https://github.com/labsyspharm/minerva-story/wiki/Meet-the-Team)
+
+[Citing Minerva](https://github.com/labsyspharm/minerva-story/wiki/Citing-Minerva)
 
 [Funding](https://github.com/labsyspharm/minerva-story/wiki/Funding)
 
