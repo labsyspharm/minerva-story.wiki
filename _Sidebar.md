@@ -1,6 +1,6 @@
 [Home](https://github.com/labsyspharm/minerva-story/wiki)
 
-[Features](https://github.com/labsyspharm/minerva-story/wiki/Minerva-Story-Features)
+[Minerva Features](https://github.com/labsyspharm/minerva-story/wiki/Minerva-Story-Features)
 
 [Create a Minerva Story](https://github.com/labsyspharm/minerva-story/wiki/How-to-make-a-Minerva-Story%3F)
 
