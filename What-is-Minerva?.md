@@ -1,1 +1,1 @@
-What is Minerva?
+Minerva is a light-weight image browser for tissue atlases and digital pathology that enables interactive viewing and fast data sharing. It comprises a suite of tools including Minerva Story and Minerva Author.
