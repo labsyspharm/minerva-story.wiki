@@ -11,9 +11,12 @@ Browse the following examples of Minerva Stories.
 
 # [3. Heart](https://johnhoffer-cycif-org.netlify.com/data/rashid-perspective-mi-2019/)
 
+![](https://user-images.githubusercontent.com/31513137/77216448-cbac8d80-6af0-11ea-84d4-960469b825be.png)
+
 
 # [4. Colon Cancer](https://johnhoffer-cycif-org.netlify.com/data/tnp-2020/osd-colon-case-1#s=0#w=0#g=0#m=-1#a=-100_-100#v=0.5_0.5_0.5#o=-100_-100_1_1#p=Q)
 
+![](https://user-images.githubusercontent.com/31513137/77216257-70c66680-6aef-11ea-8f3a-4cdafd216137.png)
 
 # [5. Melanoma](https://johnhoffer-cycif-org.netlify.com/data/pca-2019/osd-2_cycif#s=0#w=0#g=0#m=-1#a=-100_-100#v=0.5_0.5_0.5#o=-100_-100_1_1#p=Q)
 
