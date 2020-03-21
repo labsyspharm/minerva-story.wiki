@@ -14,9 +14,9 @@ Browse the following examples of Minerva Stories.
 ![](https://user-images.githubusercontent.com/31513137/77216448-cbac8d80-6af0-11ea-84d4-960469b825be.png)
 
 
-# [4. Colon Cancer](https://user-images.githubusercontent.com/31513137/77217134-78d5d480-6af6-11ea-9f21-0d26dabd181b.png)
+# [4. Colon Cancer](https://johnhoffer-cycif-org.netlify.com/data/tnp-2020/osd-colon-case-1#s=0#w=0#g=0#m=-1#a=-100_-100#v=0.5_0.5_0.5#o=-100_-100_1_1#p=Q)
 
-![](https://user-images.githubusercontent.com/31513137/77216956-f7317700-6af4-11ea-85ae-2018df0ffe4e.png)
+![](https://user-images.githubusercontent.com/31513137/77217161-b0448100-6af6-11ea-925d-9e911734df2a.png)
 
 # [5. Melanoma](https://johnhoffer-cycif-org.netlify.com/data/pca-2019/osd-2_cycif#s=0#w=0#g=0#m=-1#a=-100_-100#v=0.5_0.5_0.5#o=-100_-100_1_1#p=Q)
 
