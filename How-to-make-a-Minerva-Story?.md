@@ -27,6 +27,12 @@ Click [here]() on instructions for how to download using terminal.
 # 2. Install Minerva Author
 
 
+```
+conda create --name author python=3.6
+
+pip install -r requirements.txt`
+```
+
 # 3. Run Minerva Author
 
 * Open Minerva Author
