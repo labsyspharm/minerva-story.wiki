@@ -4,7 +4,7 @@
 
 [What is a Minerva Story?](https://github.com/labsyspharm/minerva-story/wiki/Minerva-Story)
 
-[How to make a Minerva Story](https://github.com/labsyspharm/minerva-story/wiki/Minerva-Author)
+[How to make a Minerva Story?](https://github.com/labsyspharm/minerva-story/wiki/Minerva-Author)
 
 [Example Stories](https://github.com/labsyspharm/minerva-story/wiki/Examples-Stories)
 
