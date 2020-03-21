@@ -24,4 +24,4 @@ Follow [@Minerva]() on Twitter
 
 ### May
 
-> **2020.05.20** XXX join the Minerva development team.
+> **2020.05.20** XXX joins the Minerva development team.
