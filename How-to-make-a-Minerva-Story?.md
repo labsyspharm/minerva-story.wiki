@@ -35,7 +35,24 @@ pip install -r requirements.txt
 
 # 3. Run Minerva Author
 
-* Open Minerva Author
-``
-** Run Minerva Author by double clicking on app.py
-Then 
+* Run Minerva Author by double clicking on app.py or run from terminal
+
+```
+python src/app.py
+```
+
+* Open a browser to `localhost:2020`
+
+* Enter the file path to an OME-TIFF image
+
+This is the image you wish to create a Minerva Story for. It must be in OME-TIFF file format. Future releases of Minerva may accommodate other image file standards.
+
+* Enter the file path to a list of channel names
+
+This file must be a .csv for the following format: [example] ()
+
+* Click "Import" and wait for image pyramid to be generated.
+
+Note: The duration of this step scales with size of OME-TIFF file. A ~XX MG image take XX minutes; a ~XX GB image takes XX hours.
+
+* 
