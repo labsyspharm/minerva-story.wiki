@@ -14,7 +14,7 @@ Browse the following examples of Minerva Stories.
 ![](https://user-images.githubusercontent.com/31513137/77216448-cbac8d80-6af0-11ea-84d4-960469b825be.png)
 
 
-# [4. Colon Cancer](https://user-images.githubusercontent.com/31513137/77217124-5e036000-6af6-11ea-833a-4bd8d3fb1235.png)
+# [4. Colon Cancer](https://user-images.githubusercontent.com/31513137/77217134-78d5d480-6af6-11ea-9f21-0d26dabd181b.png)
 
 ![](https://user-images.githubusercontent.com/31513137/77216956-f7317700-6af4-11ea-85ae-2018df0ffe4e.png)
 
