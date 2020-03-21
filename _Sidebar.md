@@ -8,11 +8,11 @@
 
 [Example Stories](https://github.com/labsyspharm/minerva-story/wiki/Examples-Stories)
 
-[Minerva News](https://github.com/labsyspharm/minerva-story/wiki/Minerva-News)
-
 [Bugs and Releases](https://github.com/labsyspharm/minerva-story/wiki/Bugs-and-Releases)
 
 [For Developers](https://github.com/labsyspharm/minerva-story/wiki/For-Developers)
+
+[Minerva News](https://github.com/labsyspharm/minerva-story/wiki/Minerva-News)
 
 [Citing Minerva](https://github.com/labsyspharm/minerva-story/wiki/Citing-Minerva)
 
