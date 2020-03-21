@@ -25,6 +25,6 @@ Yes.
 
 **7. Where can I store my images?**
 
-**8. Who can I contact to collaborate on Minerva?**
+**8. I am interested in developing Minerva. Who do I contact?**
 
 **9. I'm not a programmer. Can I create a Minerva Story?**
