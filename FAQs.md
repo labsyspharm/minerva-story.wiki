@@ -2,7 +2,7 @@
 
 **1. What is the difference between Minerva Story and Minerva Author?**
 
-Minerva Story is the browser. Minerva Author is the tool that let's you create stories.
+Minerva Story is the browser that let's you view and share stories. Minerva Author is the tool that helps you create stories.
 
 **2. What image formats are supported by Minerva?**
 
