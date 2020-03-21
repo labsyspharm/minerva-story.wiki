@@ -15,3 +15,5 @@
 [Citing Minerva](https://github.com/labsyspharm/minerva-story/wiki/Citing-Minerva)
 
 [Funding](https://github.com/labsyspharm/minerva-story/wiki/Funding)
+
+[FAQs](https://github.com/labsyspharm/minerva-story/wiki/FAQs)
