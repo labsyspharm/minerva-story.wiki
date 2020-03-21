@@ -2,9 +2,9 @@
 
 [What is Minerva?](https://github.com/labsyspharm/minerva-story/wiki/What-is-Minerva%3F)
 
-[Minerva Story](https://github.com/labsyspharm/minerva-story/wiki/Minerva-Story)
+[What is a Minerva Story](https://github.com/labsyspharm/minerva-story/wiki/Minerva-Story)
 
-[Minerva Author](https://github.com/labsyspharm/minerva-story/wiki/Minerva-Author)
+[How do I make a Minerva Story?](https://github.com/labsyspharm/minerva-story/wiki/Minerva-Author)
 
 [Example Stories](https://github.com/labsyspharm/minerva-story/wiki/Examples-Stories)
 
