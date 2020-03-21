@@ -16,6 +16,11 @@ Click [here]() on instructions for how to download using terminal.
 
 Click [here]() on instructions for how to download using terminal.
 
+## System Requirements
+* Python version XXX 
+* XX-bit processor
+* XX GB RAM
+* XX MB hard disk space
 
 # Getting Started
 
