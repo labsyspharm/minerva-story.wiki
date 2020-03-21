@@ -22,9 +22,16 @@ Yes.
 
 **6. How do I cite Minerva?**
 
+_Coming soon._
 
 **7. Where can I store my images?**
 
+We recommend a cloud based storage space such as Amazon Web Services S3.
+
 **8. I am interested in developing Minerva. Who do I contact?**
 
+Contact PI: Peter Sorger, PhD peter_sorger@hms.harvard.edu
+
 **9. I'm not a programmer. Can I create a Minerva Story?**
+
+Yes! We have developed Minerva Author as a user friendly program that allows you to easily create stories.
