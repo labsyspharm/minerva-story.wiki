@@ -30,7 +30,7 @@ Click [here]() on instructions for how to download using terminal.
 ```
 conda create --name author python=3.6
 
-pip install -r requirements.txt`
+pip install -r requirements.txt
 ```
 
 # 3. Run Minerva Author
