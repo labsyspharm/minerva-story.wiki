@@ -2,7 +2,7 @@
 
 [Features](https://github.com/labsyspharm/minerva-story/wiki/Minerva-Story-Features)
 
-[How to make a Minerva Story?](https://github.com/labsyspharm/minerva-story/wiki/How-to-make-a-Minerva-Story%3F)
+[Create a Minerva Story](https://github.com/labsyspharm/minerva-story/wiki/How-to-make-a-Minerva-Story%3F)
 
 [Example Stories](https://github.com/labsyspharm/minerva-story/wiki/Example-Stories)
 
