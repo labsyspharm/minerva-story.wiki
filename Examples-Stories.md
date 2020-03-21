@@ -1,18 +1,18 @@
 Browse the following examples of Minerva Stories.
 
-[# 1. Lung Cancer](https://johnhoffer-cycif-org.netlify.com/featured-paper/du-lin-rashid-2019/figures/osd-lung_3#s=0#w=0#g=0#m=-1#a=-100_-100#v=0.5_0.5_0.5#o=-100_-100_1_1#p=Q)
+# [1. Lung Cancer](https://johnhoffer-cycif-org.netlify.com/featured-paper/du-lin-rashid-2019/figures/osd-lung_3#s=0#w=0#g=0#m=-1#a=-100_-100#v=0.5_0.5_0.5#o=-100_-100_1_1#p=Q)
 
 
-# 2. Lung Cancer (Data Analysis)
+# [2. Lung Cancer (Data Analysis)](https://johnhoffer-cycif-org.netlify.com/featured-paper/du-lin-rashid-2019/figures/osd-lung_3_data#s=0#w=0#g=0#m=-1#a=-100_-100#v=0.5_0.5_0.5#o=-100_-100_1_1#p=Q)
 
 
-# 3. Heart
+# [3. Heart](https://johnhoffer-cycif-org.netlify.com/data/rashid-perspective-mi-2019/)
 
 
-# 4. Colon Cancer
+# [4. Colon Cancer](https://johnhoffer-cycif-org.netlify.com/data/tnp-2020/osd-colon-case-1#s=0#w=0#g=0#m=-1#a=-100_-100#v=0.5_0.5_0.5#o=-100_-100_1_1#p=Q)
 
 
-# 5. Melanoma
+# [5. Melanoma](https://johnhoffer-cycif-org.netlify.com/data/pca-2019/osd-2_cycif#s=0#w=0#g=0#m=-1#a=-100_-100#v=0.5_0.5_0.5#o=-100_-100_1_1#p=Q)
 
 # 6. Glioblastoma TMA
 
