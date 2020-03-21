@@ -17,4 +17,5 @@ This is the headquarters of Minerva Documentation. You will find here the source
 
 ***
 # Minerva Milestones
+We are actively developing the Minerva suite of tools. Stay tuned for exciting announcements!
 
