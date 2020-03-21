@@ -1,7 +1,13 @@
-## 2020
+Follow [@Minerva]() on Twitter
 
-## January
+### 2020
 
-## February
+### January
 
-## March
+### February
+
+### March
+
+2020.03.24 | Pre-print of Minerva available on BioRxiv
+
+2020.03.25 | XXX presents a Minerva story of XXX at the XXX meeting. [www.linktospecificminervastoryhere.com]()
