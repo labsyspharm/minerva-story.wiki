@@ -1,13 +1,15 @@
-1. What is the difference between Minerva Story and Minerva Author?
+# Frequently Asked Questions (FAQs)
 
-2. What image formats are supported by Minerva?
+**1. What is the difference between Minerva Story and Minerva Author?**
 
-3. Does Minerva work for 3D images?
+**2. What image formats are supported by Minerva?**
 
-4. Is Minerva open-source?
+**3. Does Minerva work for 3D images?**
 
-5. How do I cite Minerva?
+**4. Is Minerva open-source?**
 
-6. Where can I store my images?
+**5. How do I cite Minerva?**
 
-7. Who can I contact to collaborate on Minerva?
+**6. Where can I store my images?**
+
+**7. Who can I contact to collaborate on Minerva?**
