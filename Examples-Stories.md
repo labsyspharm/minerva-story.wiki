@@ -20,6 +20,8 @@ Browse the following examples of Minerva Stories.
 
 # [5. Melanoma](https://johnhoffer-cycif-org.netlify.com/data/pca-2019/osd-2_cycif#s=0#w=0#g=0#m=-1#a=-100_-100#v=0.5_0.5_0.5#o=-100_-100_1_1#p=Q)
 
+![](https://user-images.githubusercontent.com/31513137/77216617-0fec5d80-6af2-11ea-9c35-440f6c5630ec.png)
+
 # 6. Glioblastoma TMA
 
 # 7. 3D Images
