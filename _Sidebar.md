@@ -6,7 +6,7 @@
 
 [Example Stories](https://github.com/labsyspharm/minerva-story/wiki/Example-Stories)
 
-[Bug and Releases](https://github.com/labsyspharm/minerva-story/wiki/Releases)
+[Releases and Bug Fixes](https://github.com/labsyspharm/minerva-story/wiki/Releases)
 
 [For Developers](https://github.com/labsyspharm/minerva-story/wiki/For-Developers)
 
