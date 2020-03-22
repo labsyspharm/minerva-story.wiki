@@ -3,7 +3,9 @@
 Check out our latest releases and bug fixes on the [release page](https://github.com/labsyspharm/minerva-story/releases/new).
 
 
-# Reporting bug
+ 
+
+# Reporting bugs
 
 Please use the GitHub "**Issues**" features to report any software bugs. We will do our best to respond and/or incorporate changes into future releases.
 
