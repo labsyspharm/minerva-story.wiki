@@ -1,4 +1,4 @@
- Minerva software has been developed with support from:
+ Minerva has been developed with support from:
 * NIH grant U54-CA225088
 * NIH grant U2C-CA233262
 * NIH grant U2CCA233280
