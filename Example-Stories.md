@@ -15,7 +15,7 @@ This Minerva story uses the same immunofluorescence images from the example abov
 
 # [3. Heart](https://johnhoffer-cycif-org.netlify.com/data/rashid-perspective-mi-2019/)
 
-In this Minerva story, several H&E stained sections from a patient who suffered multiple heart attacks are annotated and shared, providing a powerful resource for medical education.
+In this Minerva story, several H&E stained sections from a patient who suffered multiple heart attacks are annotated and shared, serving as a great digital resource for medical education.
 
 ![](https://user-images.githubusercontent.com/31513137/77216448-cbac8d80-6af0-11ea-84d4-960469b825be.png)
 
