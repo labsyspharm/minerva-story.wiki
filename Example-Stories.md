@@ -8,7 +8,7 @@ This Minerva Story allows interactive viewing of whole slides images from a publ
 
 # [2. Lung Cancer (Data Analysis)](https://johnhoffer-cycif-org.netlify.com/featured-paper/du-lin-rashid-2019/figures/osd-lung_3_data#s=0#w=0#g=0#m=-1#a=-100_-100#v=0.5_0.5_0.5#o=-100_-100_1_1#p=Q)
 
-This Minerva story uses the same images as the example above but focuses on the image acquisition and single-cell data analysis.
+This Minerva story uses the same immunofluorescence images from the example above but focuses on the image acquisition and single-cell data analysis.
 
 ![](https://user-images.githubusercontent.com/31513137/77215729-36a79580-6aec-11ea-9f9c-df2f97b6e8f9.png)
 
