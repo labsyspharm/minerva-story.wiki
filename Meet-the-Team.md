@@ -15,3 +15,4 @@ Minerva is being developed in the [Laboratory for Systems Pharmacology](https://
 <img src="https://user-images.githubusercontent.com/31513137/77261330-21ee0d80-6c64-11ea-8042-f5c601424ddd.jpg" align="middle" style="border: 1px solid black" width="210px" height="300px"/>
 
 # Alumni
+<img src="https://user-images.githubusercontent.com/31513137/77261486-27982300-6c65-11ea-991d-992c8507ee77.jpg" align="middle" style="border: 1px solid black" width="210px" height="300px"/>
