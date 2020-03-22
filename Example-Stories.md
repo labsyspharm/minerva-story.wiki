@@ -28,7 +28,7 @@ The Minerva story below is being used to communicate between collaborators in a 
 
 # [5. Melanoma](https://johnhoffer-cycif-org.netlify.com/data/pca-2019/osd-2_cycif#s=0#w=0#g=0#m=-1#a=-100_-100#v=0.5_0.5_0.5#o=-100_-100_1_1#p=Q)
 
-In this Melanoma tissue, Minerva story enables clinicians and researchers to communicate nuanced differences in immune activity at various stages of cancer progression.
+In this Melanoma tissue, Minerva story enables clinicians and researchers to depict histologic characteristics and immune activity at various stages of cancer progression.
 
 ![](https://user-images.githubusercontent.com/31513137/77216617-0fec5d80-6af2-11ea-9c35-440f6c5630ec.png)
 
