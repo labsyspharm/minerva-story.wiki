@@ -1,6 +1,6 @@
 # Releases
 
-Check out our latest releases and bug fixes on the [release page](https://github.com/labsyspharm/minerva-story/releases/new).
+Check out our latest releases and bug fixes on the [**release page**](https://github.com/labsyspharm/minerva-story/releases/new).
 
 
  
