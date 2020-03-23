@@ -2,6 +2,10 @@
 
 Check out our latest releases and bug fixes on the [**release page**](https://github.com/labsyspharm/minerva-story/releases/new).
 
+Current version of Minerva Story: [v1.0.0]()
+
+Current version of Minerva Author: [v1.0.0]()
+
 
  
 
