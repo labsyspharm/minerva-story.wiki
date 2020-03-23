@@ -4,6 +4,22 @@ Below are step-by-step instructions on how to download, install, and get started
 
 You can follow along using this [example dataset]().
 
+# 1. Download Minerva Author
+### Mac
+* Download this zip file [for MacOS](https://minerva-author-test.s3.us-east-2.amazonaws.com/macos_minerva_author_v1_0_0.zip)
+
+### Windows
+* Download this zip file [for Windows](https://minerva-author-test.s3.us-east-2.amazonaws.com/windows_minerva_author_v0_1_0.zip)
+
+
+# 2. Install Minerva Author
+* Unzip the file
+* Double click on the executive file minerva_author.exe
+
+
+
+If using terminal, follow instructions below:
+
 
 # 1. Download Minerva Author
 ## For Mac
