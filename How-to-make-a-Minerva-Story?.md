@@ -6,18 +6,18 @@ You can follow along using this [example dataset]().
 
 # 1. Download Minerva Author
 ### Mac
-* Download this zip file [for MacOS](https://minerva-author-test.s3.us-east-2.amazonaws.com/macos_minerva_author_v1_0_0.zip)
+* Download [this zip file [for MacOS](https://minerva-author-test.s3.us-east-2.amazonaws.com/macos_minerva_author_v1_0_0.zip)
 
 ### Windows
 * Download this zip file [for Windows](https://minerva-author-test.s3.us-east-2.amazonaws.com/windows_minerva_author_v0_1_0.zip)
 
 
 # 2. Run Minerva Author
-* Unzip the downloaded file.
-* Double click on the executable file minerva_author.exe. This will open a terminal on your computer.
+* Unzip the downloaded file
+* Double click on the executable file minerva_author.exe. This will open a terminal on your computer
 <img src="https://user-images.githubusercontent.com/31513137/77267629-9c755800-6c79-11ea-9b7b-eb7d1ae49732.png" align="middle" style="border: 1px solid black" width="600px" /> 
 
-* Open a browser and enter `localhost:2020` into the address bar.
+* Open a browser and enter `localhost:2020` into the address bar
 <img src="https://user-images.githubusercontent.com/31513137/77268396-1c9cbd00-6c7c-11ea-96a6-fcc8c871afd2.png" align="middle" style="border: 1px solid black" width="600px" /> 
 
 
@@ -28,13 +28,19 @@ You can follow along using this [example dataset]().
 
 This is the image you wish to create a Minerva Story for. It must be in OME-TIFF file format. Future releases of Minerva may accommodate other image file standards.
 
+<img src="https://user-images.githubusercontent.com/31513137/77268561-bc5a4b00-6c7c-11ea-96e3-c85a6c83dad5.png" align="middle" style="border: 1px solid black" width="600px" /> 
+
 * Enter the file path to a list of channel names
 
-This file must be a .csv for the following format: [example] ()
+This file must be a .csv for the following format: [example]()
+
+<img src="https://user-images.githubusercontent.com/31513137/77268652-03e0d700-6c7d-11ea-80e0-102325f6b603.png" align="middle" style="border: 1px solid black" width="600px" /> 
 
 * Click "Import" and wait for image pyramid to be generated.
 
 Note: The duration of this step scales with size of OME-TIFF file. A ~XX MG image take XX minutes; a ~XX GB image takes XX hours.
+
+<img src="https://user-images.githubusercontent.com/31513137/77268817-7baf0180-6c7d-11ea-810c-adb3a37511ef.png" align="middle" style="border: 1px solid black" width="600px" /> 
 
 * 
 
