@@ -1,10 +1,11 @@
 **Minerva Author** is the tool that helps you easily author your own Minerva story. 
 
-Below are step-by-step instructions on how to download, install, and get started using Minerva Author.
+Below are step-by-step instructions on how to download, install, and get started using Minerva Author. Click [here](https://github.com/labsyspharm/minerva-story/wiki/How-to-make-a-Minerva-Story%3F-(using-terminal)) for instructions on how to download using terminal.
 
 You can follow along using this [example dataset]().
 
-# 1. Download Minerva Author
+# 1. Download Minerva Author 
+
 ### Mac
 * Download this zip file [for MacOS](https://minerva-author-test.s3.us-east-2.amazonaws.com/macos_minerva_author_v1_0_0.zip)
 
@@ -13,6 +14,7 @@ You can follow along using this [example dataset]().
 
 
 # 2. Run Minerva Author
+
 * Unzip the downloaded file
 * Double click on the executable file minerva_author.exe. 
 
@@ -43,13 +45,15 @@ Note: The duration of this step scales with size of OME-TIFF file. A ~XX MG imag
 
 <img src="https://user-images.githubusercontent.com/31513137/77268817-7baf0180-6c7d-11ea-810c-adb3a37511ef.png" align="middle" style="border: 1px solid black" width="600px" /> 
 
-* 
 
-Click [here](https://github.com/labsyspharm/minerva-story/wiki/How-to-make-a-Minerva-Story%3F-(using-terminal)) on instructions for how to download using terminal.
+
+
 
 # 4. Begin Authoring
 
-## System Requirements
+
+
+# System Requirements
 * Python version XXX 
 * XX-bit processor
 * XX GB RAM
