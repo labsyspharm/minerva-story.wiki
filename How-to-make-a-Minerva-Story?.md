@@ -1,4 +1,4 @@
-**Minerva Author** is the tool that helps you to create your own Minerva story. 
+**Minerva Author** is the tool that helps you easily author your own Minerva story. 
 
 Below are step-by-step instructions on how to download, install, and get started using Minerva Author.
 
@@ -12,28 +12,17 @@ You can follow along using this [example dataset]().
 * Download this zip file [for Windows](https://minerva-author-test.s3.us-east-2.amazonaws.com/windows_minerva_author_v0_1_0.zip)
 
 
-# 2. Install Minerva Author
-* Unzip the file
-* Double click on the executive file minerva_author.exe
+# 2. Run Minerva Author
+* Unzip the downloaded file.
+* Double click on the executable file minerva_author.exe. This will open a terminal on your computer.
+<img src="https://user-images.githubusercontent.com/31513137/77267629-9c755800-6c79-11ea-9b7b-eb7d1ae49732.png" align="middle" style="border: 1px solid black" width="600px" /> 
 
-Click [here](https://github.com/labsyspharm/minerva-story/wiki/How-to-make-a-Minerva-Story%3F-(using-terminal)) on instructions for how to download using terminal.
-
-## System Requirements
-* Python version XXX 
-* XX-bit processor
-* XX GB RAM
-* XX MB hard disk space
+* Open a browser and enter `localhost:2020` into the address bar.
+<img src="https://user-images.githubusercontent.com/31513137/77268396-1c9cbd00-6c7c-11ea-96a6-fcc8c871afd2.png" align="middle" style="border: 1px solid black" width="600px" /> 
 
 
-# 3. Run Minerva Author
+# 3. Start Authoring
 
-* Run Minerva Author by double clicking on app.py or run from terminal
-
-```
-python src/app.py
-```
-
-* Open a browser to `localhost:2020`
 
 * Enter the file path to an OME-TIFF image
 
@@ -48,3 +37,11 @@ This file must be a .csv for the following format: [example] ()
 Note: The duration of this step scales with size of OME-TIFF file. A ~XX MG image take XX minutes; a ~XX GB image takes XX hours.
 
 * 
+
+Click [here](https://github.com/labsyspharm/minerva-story/wiki/How-to-make-a-Minerva-Story%3F-(using-terminal)) on instructions for how to download using terminal.
+
+## System Requirements
+* Python version XXX 
+* XX-bit processor
+* XX GB RAM
+* XX MB hard disk space
