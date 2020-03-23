@@ -21,11 +21,11 @@ We are actively developing the Minerva suite of tools. Stay tuned for exciting a
 
 |  	        | Concept | Requirements Review | Production | Documentation | Rollout | Publication |
 | :---        |     :---:      |     :---:     |     :---:      |     :---:    |     :---:      |     :---:     |
-| **Minerva Story**   | :heavy_check_mark:    | git status    |  git status    | git status   |  git status   |  git status   |
-| **Minerva Author**   | git status     | git status    |  git status    | git status   |  git status   |  git status   |
-| **Minerva Cloud**   | git status     | git status    |  git status    | git status   |  git status   |  git status   |
-| **Minerva Analysis**   | git status     | git status    |  git status    | git status   |  git status   |  git status   |
-| **Minerva Atlas**   | git status     | git status    |  git status    | git status   |  git status   |  git status   |
+| **Minerva Story**   |:heavy_check_mark:|:heavy_check_mark:|:heavy_check_mark:|:heavy_check_mark:|:heavy_check_mark:  |.    |
+| **Minerva Author**   |:heavy_check_mark:| :heavy_check_mark:|:heavy_check_mark: |:heavy_check_mark:|:heavy_check_mark:|. |
+| **Minerva Cloud**   |:heavy_check_mark:|:heavy_check_mark:|:heavy_check_mark:| | | |
+| **Minerva Analysis**   |:heavy_check_mark:|:heavy_check_mark:| | | ||
+| **Minerva Atlas**   |:heavy_check_mark:|:heavy_check_mark:| | | |  |
 
 
 
