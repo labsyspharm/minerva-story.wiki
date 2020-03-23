@@ -17,3 +17,5 @@ Minerva follows a client-server format for delivering content. Images in OME-TIF
 * XX-bit processor
 * XX GB RAM
 * XX MB hard disk space
+
+# Dependencies
