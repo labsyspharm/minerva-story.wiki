@@ -16,25 +16,7 @@ You can follow along using this [example dataset]().
 * Unzip the file
 * Double click on the executive file minerva_author.exe
 
-
-
-If using terminal, follow instructions below:
-
-
-# 1. Download Minerva Author
-## For Mac
-* Clone **[this repository](https://github.com/labsyspharm/minerva-author)** to your local computer
-* Navigate to the **src** folder
-* Double click on **app.py** to run the executive file
-
-Click [here]() on instructions for how to download using terminal.
-
-## For Windows
-* Clone **[this repository](https://github.com/labsyspharm/minerva-author)** to your local computer
-* Navigate to the **src** folder
-* Double click on **app.py** to run the executive file
-
-Click [here]() on instructions for how to download using terminal.
+Click [here](https://github.com/labsyspharm/minerva-story/wiki/How-to-make-a-Minerva-Story%3F-(using-terminal)) on instructions for how to download using terminal.
 
 ## System Requirements
 * Python version XXX 
@@ -42,14 +24,6 @@ Click [here]() on instructions for how to download using terminal.
 * XX GB RAM
 * XX MB hard disk space
 
-# 2. Install Minerva Author
-
-
-```
-conda create --name author python=3.6
-
-pip install -r requirements.txt
-```
 
 # 3. Run Minerva Author
 
