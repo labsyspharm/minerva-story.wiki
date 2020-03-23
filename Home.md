@@ -32,4 +32,4 @@ We are actively developing the Minerva suite of tools. Stay tuned for exciting a
 | **Minerva Atlas**   |:heavy_check_mark:|:heavy_check_mark:| | | |  |
 
 
-
+</table>
