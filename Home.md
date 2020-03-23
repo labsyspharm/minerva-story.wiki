@@ -18,6 +18,10 @@ This is the headquarters of Minerva Documentation. You will find here the source
 ***
 # Minerva Milestones
 We are actively developing the Minerva suite of tools. Stay tuned for exciting announcements!
+<table>
+    <thead>
+        <tr>
+            <th style="width:10%">
 
 |  	        | Concept | Requirements Review | Production | Documentation | Rollout | Publication |
 | :---        |     :---:      |     :---:     |     :---:      |     :---:    |     :---:      |     :---:     |
@@ -28,10 +32,4 @@ We are actively developing the Minerva suite of tools. Stay tuned for exciting a
 | **Minerva Atlas**   |:heavy_check_mark:|:heavy_check_mark:| | | |  |
 
 
-<style>
-table:nth-of-type(1) {
-    display:table;
-    width:100%;
-}
-</style>
 
