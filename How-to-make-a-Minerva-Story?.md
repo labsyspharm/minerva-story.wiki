@@ -86,9 +86,3 @@ You can change the zoom, pan, and add annotations such as boxes and arrows to th
 
 Once you have created all desired channel groups and completed authoring the waypoints, click the save button. This will output 1) a folder named "out" with a subfolder for each channel group containing image pyramids (tiles saved at multiple resolutions) and 2) a out.yaml file (the configuration file) on your computer. Congrats - you have now authored your first story! These outputs from Minerva Author will become the inputs to Minerva Story. To render your story, see [instructions on how to run Minerva Story]().
 
-
-# System Requirements
-* Python version XXX 
-* XX-bit processor
-* XX GB RAM
-* XX MB hard disk space
