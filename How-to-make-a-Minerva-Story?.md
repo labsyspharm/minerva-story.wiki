@@ -49,7 +49,8 @@ Note: The duration of this step scales with size of OME-TIFF file. A ~XX MG imag
 
 
 
-# 4. Begin Authoring
+# 4. Start Authoring!
+* 
 
 
 
