@@ -50,8 +50,32 @@ Note: The duration of this step scales with size of OME-TIFF file. A ~XX MG imag
 
 
 # 4. Start Authoring!
-* 
+* Create channel groups
 
+A channel group is a predefined group of image channels and rendering settings (color, contrast, etc.) that will be displayed at each waypoint of the Minerva story and that the users can toggle between.
+
+Begin by entering a name for the channel group you wish to create and like "Create..."
+<img src="https://user-images.githubusercontent.com/31513137/77320467-fc561800-6ce6-11ea-8260-1268007f3818.png" align="middle" style="border: 1px solid black" width="600px" /> 
+
+Then, select the channels you want to assign to the channel group.
+<img src="https://user-images.githubusercontent.com/31513137/77320188-7fc33980-6ce6-11ea-8798-f8be4f4e4912.png" align="middle" style="border: 1px solid black" width="600px" /> 
+
+Next, change change the color for each channel.
+<img src="" align="middle" style="border: 1px solid black" width="600px" /> 
+
+Finish by adjust the channel contrast using the slide bar.
+<img src="" align="middle" style="border: 1px solid black" width="600px" /> 
+
+
+
+* create waypoints
+<img src="" align="middle" style="border: 1px solid black" width="600px" /> 
+
+*
+<img src="" align="middle" style="border: 1px solid black" width="600px" /> 
+
+*
+<img src="" align="middle" style="border: 1px solid black" width="600px" /> 
 
 
 # System Requirements
