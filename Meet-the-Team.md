@@ -2,7 +2,8 @@ Minerva is being developed in the [Laboratory for Systems Pharmacology](https://
 
 # Principal Investigators
 
-<img src="https://user-images.githubusercontent.com/31513137/77260994-996e6d80-6c61-11ea-9e6d-61bebadad5c4.jpg" align="middle" style="border: 1px solid black" height="200px" /> <img src="https://user-images.githubusercontent.com/31513137/77261164-e43cb500-6c62-11ea-9659-a43f699970ba.png" align="middle" style="border: 1px solid black" height="200px"/>
+<img src="https://user-images.githubusercontent.com/31513137/77260994-996e6d80-6c61-11ea-9e6d-61bebadad5c4.jpg" align="middle" style="border: 1px solid black" height="200px" /> 
+<img src="https://user-images.githubusercontent.com/31513137/77261164-e43cb500-6c62-11ea-9659-a43f699970ba.png" align="middle" style="border: 1px solid black" height="200px"/>
 
 # Minerva Minions
 <img src="https://user-images.githubusercontent.com/31513137/77261222-70e77300-6c63-11ea-9c9c-6495bfb51743.jpg" align="middle" style="border: 1px solid black" height="200px"/>
