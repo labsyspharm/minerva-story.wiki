@@ -73,7 +73,7 @@ Finish by adjusting the channel contrast using the slide bar.
 
 * create waypoints
 
-Now it's time to add narrative text and annotate the image.
+Now it's time to add narrative text and annotate the image. Select the "Edit Story" tab.
 
 Start by selecting the channel group you want displayed at this waypoint.
 <img src="https://user-images.githubusercontent.com/31513137/77324251-da5f9400-6cec-11ea-9b32-166062bdff76.png" align="middle" style="border: 1px solid black" width="600px" /> 
