@@ -76,13 +76,17 @@ Once you have created all desired channel groups, click the save button. This wi
 * create waypoints
 
 Now it's time to add narrative text and annotate the image.
+
+Start by selecting the channel group you want displayed at this waypoint.
 <img src="" align="middle" style="border: 1px solid black" width="600px" /> 
 
-
+Then enter the title and narrative description for the waypoint.
 <img src="" align="middle" style="border: 1px solid black" width="600px" /> 
 
-
+You can change the zoom, pan, and add annotations such as boxes and arrows to the image.
 <img src="" align="middle" style="border: 1px solid black" width="600px" /> 
+
+Once you have completed authoring the waypoints, click save. This will generate a out.yaml file. This is the configuration file.
 
 
 # System Requirements
