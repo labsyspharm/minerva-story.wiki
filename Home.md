@@ -21,9 +21,9 @@ We are actively developing the Minerva suite of tools. Stay tuned for exciting a
 <table>
     <thead>
         <tr>
-            <th style="width:10%">
+            <th style="width:100%">
 
-|  	        | Concept | Requirements Review | Production | Documentation | Rollout | Publication |
+|  	        | Concept | Req. Review | Production | Documentation | Rollout | Publication |
 | :---        |     :---:      |     :---:     |     :---:      |     :---:    |     :---:      |     :---:     |
 | **Minerva Story**   |:heavy_check_mark:|:heavy_check_mark:|:heavy_check_mark:|:heavy_check_mark:|:heavy_check_mark:  |.    |
 | **Minerva Author**   |:heavy_check_mark:| :heavy_check_mark:|:heavy_check_mark: |:heavy_check_mark:|:heavy_check_mark:|. |
