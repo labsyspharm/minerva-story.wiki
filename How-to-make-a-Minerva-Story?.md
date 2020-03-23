@@ -30,15 +30,15 @@ This will open a terminal on your computer and begin running the program
 * Enter the file path to an OME-TIFF image
 
 This is the image you wish to create a Minerva Story for. It must be in OME-TIFF file format. Future releases of Minerva may accommodate other image file standards.
-
+<!---
 <img src="https://user-images.githubusercontent.com/31513137/77268561-bc5a4b00-6c7c-11ea-96e3-c85a6c83dad5.png" align="middle" style="border: 1px solid black" width="600px" /> 
-
+--->
 * Enter the file path to a list of channel names
 
 This file must be a .csv with the following format: [example]()
-
+<!---
 <img src="https://user-images.githubusercontent.com/31513137/77268652-03e0d700-6c7d-11ea-80e0-102325f6b603.png" align="middle" style="border: 1px solid black" width="600px" /> 
-
+--->
 * Click "Import" and wait for image pyramid to be generated.
 
 Note: The duration of this step scales with size of OME-TIFF file. A ~XX MG image take XX minutes; a ~XX GB image takes XX hours.
