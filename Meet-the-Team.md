@@ -8,7 +8,7 @@ Minerva is being developed in the [Laboratory for Systems Pharmacology](https://
 # Minerva Minions
 <img src="https://user-images.githubusercontent.com/31513137/77261222-70e77300-6c63-11ea-9c9c-6495bfb51743.jpg" align="middle" style="border: 1px solid black" height="200px"/>
 <img src="https://user-images.githubusercontent.com/31513137/77261234-852b7000-6c63-11ea-82c8-fb2c6f1ddf72.jpg" align="middle" style="border: 1px solid black" height="200px"/>
-<img src="https://user-images.githubusercontent.com/31513137/77261286-d20f4680-6c63-11ea-88b7-c11fbc8c0172.jpg" align="middle" style="border: 1px solid black" width="130px" height="200px"/>
+<img src="https://user-images.githubusercontent.com/31513137/77261286-d20f4680-6c63-11ea-88b7-c11fbc8c0172.jpg" align="middle" style="border: 1px solid black" width="140px" height="200px"/>
 <img src="https://user-images.githubusercontent.com/31513137/77261313-04b93f00-6c64-11ea-8b91-a78ed4540772.jpg" align="middle" style="border: 1px solid black" height="200px"/>
 
 
