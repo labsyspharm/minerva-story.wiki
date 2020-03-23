@@ -1,4 +1,4 @@
-Minerva is being developed in the [Lab of Peter Sorger, PhD](https://sorger.med.harvard.edu/) / [Laboratory for Systems Pharmacology](https://hits.harvard.edu/the-program/laboratory-of-systems-pharmacology/about/) at Harvard Medical School.
+Minerva is being developed in the [Laboratory for Systems Pharmacology](https://hits.harvard.edu/the-program/laboratory-of-systems-pharmacology/about/) at Harvard Medical School.
 
 # Principal Investigators
 
