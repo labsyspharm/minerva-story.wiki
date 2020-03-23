@@ -15,6 +15,11 @@ This is the headquarters of Minerva Documentation. You will find here the source
 
 ![](https://user-images.githubusercontent.com/31513137/77214214-79fe0600-6ae4-11ea-9505-f6f9962f6e7d.png)
 
+# How does Minerva work?
+<img src="https://user-images.githubusercontent.com/31513137/77316330-9ade7b00-6cdf-11ea-9ba7-ceb5efb3715e.png" align="middle" style="border: 1px solid black" />
+
+
+
 ***
 # Minerva Milestones
 We are actively developing the Minerva suite of tools. Stay tuned for exciting announcements!
