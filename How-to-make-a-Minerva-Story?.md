@@ -84,7 +84,7 @@ Then enter the title and narrative description for the waypoint.
 You can change the zoom, pan, and add annotations such as boxes and arrows to the image.
 <img src="https://user-images.githubusercontent.com/31513137/77324640-738eaa80-6ced-11ea-82bc-f2c2fdf3b14f.png" align="middle" style="border: 1px solid black" width="600px" /> 
 
-Once you have created all desired channel groups and completed authoring the waypoints, click the save button. This will output 1) a folder named "out" with a subfolder for each channel group containing image pyramids (tiles saved at multiple resolutions) and 2) a out.yaml file (the configuration file) on your computer. These outputs become the inputs to Minerva Story.
+Once you have created all desired channel groups and completed authoring the waypoints, click the save button. This will output 1) a folder named "out" with a subfolder for each channel group containing image pyramids (tiles saved at multiple resolutions) and 2) a out.yaml file (the configuration file) on your computer. Congrats - you have now authored your first story! These outputs from Minerva Author will become the inputs to Minerva Story. To render your story, see [instructions on how to run Minerva Story]().
 
 
 # System Requirements
