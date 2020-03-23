@@ -18,13 +18,6 @@ Click [here]() on instructions for how to download using terminal.
 * Navigate to the **src** folder
 * Double click on **app.py** to run the executive file
 
-Click [here]() on instructions for how to download using terminal.
-
-## System Requirements
-* Python version XXX 
-* XX-bit processor
-* XX GB RAM
-* XX MB hard disk space
 
 # 2. Install Minerva Author
 
@@ -44,17 +37,3 @@ python src/app.py
 ```
 
 * Open a browser to `localhost:2020`
-
-* Enter the file path to an OME-TIFF image
-
-This is the image you wish to create a Minerva Story for. It must be in OME-TIFF file format. Future releases of Minerva may accommodate other image file standards.
-
-* Enter the file path to a list of channel names
-
-This file must be a .csv for the following format: [example] ()
-
-* Click "Import" and wait for image pyramid to be generated.
-
-Note: The duration of this step scales with size of OME-TIFF file. A ~XX MG image take XX minutes; a ~XX GB image takes XX hours.
-
-* 
