@@ -62,7 +62,7 @@ Then, select the channels you want to assign to the channel group.
 
 <img src="https://user-images.githubusercontent.com/31513137/77320917-c4030980-6ce7-11ea-8691-fae49cfa1c97.png" align="middle" style="border: 1px solid black" width="600px" /> 
 
-Next, change change the color for each channel.
+Next, change the color for each channel.
 
 <img src="https://user-images.githubusercontent.com/31513137/77320947-cebd9e80-6ce7-11ea-8a49-bac1f76e8c69.png" align="middle" style="border: 1px solid black" width="600px" /> 
 
