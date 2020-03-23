@@ -70,16 +70,18 @@ Finish by adjust the channel contrast using the slide bar.
 
 <img src="https://user-images.githubusercontent.com/31513137/77320188-7fc33980-6ce6-11ea-8798-f8be4f4e4912.png" align="middle" style="border: 1px solid black" width="600px" /> 
 
-
+Once you have created all desired channel groups, click the save button. This will output a folder called "out" with a subfolder for each channel group with image pyramids (tiles saved at multiple resolutions) on your computer.
 
 
 * create waypoints
+
+Now it's time to add narrative text and annotate the image.
 <img src="" align="middle" style="border: 1px solid black" width="600px" /> 
 
-*
+
 <img src="" align="middle" style="border: 1px solid black" width="600px" /> 
 
-*
+
 <img src="" align="middle" style="border: 1px solid black" width="600px" /> 
 
 
