@@ -19,4 +19,14 @@ This is the headquarters of Minerva Documentation. You will find here the source
 # Minerva Milestones
 We are actively developing the Minerva suite of tools. Stay tuned for exciting announcements!
 
-[dev table here]
+|  	        | Concept | Requirements Review | Production | Documentation | Rollout | Publication |
+| :---        |     :---:      |     :---:     |     :---:      |     :---:    |     :---:      |     :---:     |
+| **Minerva Story**   | :heavy_check_mark:    | git status    |  git status    | git status   |  git status   |  git status   |
+| **Minerva Author**   | git status     | git status    |  git status    | git status   |  git status   |  git status   |
+| **Minerva Cloud**   | git status     | git status    |  git status    | git status   |  git status   |  git status   |
+| **Minerva Analysis**   | git status     | git status    |  git status    | git status   |  git status   |  git status   |
+| **Minerva Atlas**   | git status     | git status    |  git status    | git status   |  git status   |  git status   |
+
+
+
+
