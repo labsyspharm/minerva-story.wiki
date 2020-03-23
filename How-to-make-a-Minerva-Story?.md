@@ -2,7 +2,7 @@
 
 Below are step-by-step instructions on how to download, install, and get started using Minerva Author. Click [here](https://github.com/labsyspharm/minerva-story/wiki/How-to-make-a-Minerva-Story%3F-(using-terminal)) for instructions on how to download using terminal.
 
-You can follow along using this [example dataset]().
+You can follow along using this [example dataset](https://github.com/labsyspharm/minerva-story/wiki/Example-Dataset).
 
 # 1. Download Minerva Author 
 
@@ -35,7 +35,7 @@ This is the image you wish to create a Minerva Story for. It must be in OME-TIFF
 --->
 * Enter the file path to a list of channel names
 
-This file must be a .csv with the following format: [example]()
+This file must be a .csv with the following format: [example](https://github.com/labsyspharm/minerva-story/wiki/Example-Dataset)
 <!---
 <img src="https://user-images.githubusercontent.com/31513137/77268652-03e0d700-6c7d-11ea-80e0-102325f6b603.png" align="middle" style="border: 1px solid black" width="600px" /> 
 --->
