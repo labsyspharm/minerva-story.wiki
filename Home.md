@@ -26,7 +26,7 @@ Minerva follows a client-server format for delivering content. Images in OME-TIF
 
 ***
 # Minerva Milestones
-We are actively developing the Minerva suite of tools. Stay tuned for exciting announcements!
+We are actively developing the Minerva suite of tools to transform large image data viewing and sharing. Stay tuned for exciting announcements!
 <table>
     <thead>
         <tr>
