@@ -28,5 +28,10 @@ We are actively developing the Minerva suite of tools. Stay tuned for exciting a
 | **Minerva Atlas**   |:heavy_check_mark:|:heavy_check_mark:| | | |  |
 
 
-
+<style>
+table:nth-of-type(1) {
+    display:table;
+    width:100%;
+}
+</style>
 
