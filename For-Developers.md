@@ -1,4 +1,4 @@
-# How does Minerva work?
+# Client-Server-Model
 
 Minerva follows a client-server format for delivering content. Images in OME-TIFF format are imported into Minerva Author where a user sets image settings and annotations. Minerva author then renders image pyramids and a configuration file that is read my Minerva Story to deliver the content to clients.
 
