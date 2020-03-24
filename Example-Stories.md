@@ -20,7 +20,7 @@ In this Minerva story, several H&E stained sections from a patient who suffered 
 ![](https://user-images.githubusercontent.com/31513137/77216448-cbac8d80-6af0-11ea-84d4-960469b825be.png)
 
 
-# [4. Colon Adenocarcinoma](https://johnhoffer-cycif-org.netlify.com/data/tnp-2020/osd-colon-case-1#s=0#w=0#g=0#m=-1#a=-100_-100#v=0.5_0.5_0.5#o=-100_-100_1_1#p=Q)
+# [4. Colorectal Adenocarcinoma](https://johnhoffer-cycif-org.netlify.com/data/tnp-2020/osd-colon-case-1#s=0#w=0#g=0#m=-1#a=-100_-100#v=0.5_0.5_0.5#o=-100_-100_1_1#p=Q)
 
 The Minerva story below is being used to communicate between collaborators in a multi-institutional project within the Human Tumor Atlas Network (HTAN) aimed at testing and optimizing the reproducibility, interpretability, and accessibility of data acquired from various imaging technologies.
 
