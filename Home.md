@@ -10,6 +10,9 @@ This is the headquarters of Minerva Documentation. You will find here the source
 # Minerva Story
 [Video here]
 
+<video src="video.mp4" width="320" height="200" controls preload></video>
+<video src="video.mp4" poster="poster.jpg" width="320" height="200" controls preload></video>
+
 <img src="https://user-images.githubusercontent.com/31513137/77214214-79fe0600-6ae4-11ea-9505-f6f9962f6e7d.png" align="middle" style="border: 1px solid black" width="800px" />
 
 # Minerva Author
