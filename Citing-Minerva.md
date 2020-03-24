@@ -1,3 +1,3 @@
 Citing Minerva
 
-[BiorXiv pre-print here]()
+[BioRxiv pre-print here]()
