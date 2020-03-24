@@ -10,7 +10,7 @@
 
 [For Developers](https://github.com/labsyspharm/minerva-story/wiki/For-Developers)
 
-* [Infovis Charts Extensions](https://github.com/labsyspharm/minerva-story/wiki/Infovis-Charts-Extensions)
+* [Infovis Charts](https://github.com/labsyspharm/minerva-story/wiki/Infovis-Charts-Extensions)
 
 [Minerva News](https://github.com/labsyspharm/minerva-story/wiki/Minerva-News)
 
