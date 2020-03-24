@@ -36,13 +36,14 @@ We are actively developing the Minerva suite of tools to transform large image d
         <tr>
             <th style="width:100%">
 
-|  	        | Concept | Req. Review | Production | Documentation | Rollout | Publication |
-| :---        |     :---:      |     :---:     |     :---:      |     :---:    |     :---:      |     :---:     |
-| **Minerva Story**   |:heavy_check_mark:|:heavy_check_mark:|:heavy_check_mark:|:heavy_check_mark:|:heavy_check_mark:  |.    |
-| **Minerva Author**   |:heavy_check_mark:| :heavy_check_mark:|:heavy_check_mark: |:heavy_check_mark:|:heavy_check_mark:|. |
-| **Minerva Cloud**   |:heavy_check_mark:|:heavy_check_mark:|:heavy_check_mark:| | | |
-| **Minerva Analysis**   |:heavy_check_mark:|:heavy_check_mark:| | | ||
-| **Minerva Atlas**   |:heavy_check_mark:|:heavy_check_mark:| | | |  |
+|  	        | Concept | Req. Review | Production | Documentation |  Stage  | Rollout | Publication |
+| :---        |     :---:      |     :---:     |     :---:      |     :---:    |     :---:      |     :---:     |     :---:     |
+| **Minerva Story**   |:heavy_check_mark:|:heavy_check_mark:|:heavy_check_mark:     |:heavy_check_mark:|beta|v1.0.0  |.    |
+| **Minerva Author**   |:heavy_check_mark:| :heavy_check_mark:| :heavy_check_mark:   |:heavy_check_mark: |beta|v1.0.0|. |
+| **Minerva Cloud**   |:heavy_check_mark:|:heavy_check_mark:| :heavy_check_mark:   |:heavy_check_mark:| | | |
+| **Minerva Analysis**   |:heavy_check_mark:|:heavy_check_mark:| :heavy_check_mark:   | | | ||
+| **Minerva Atlas**   |:heavy_check_mark:|:heavy_check_mark:| :heavy_check_mark:    || | |  |
+
 
 
 </table>
