@@ -10,11 +10,12 @@ This is the headquarters of Minerva Documentation. You will find here the source
 # Minerva Story
 [Video here]
 
+<img src="https://user-images.githubusercontent.com/31513137/77214214-79fe0600-6ae4-11ea-9505-f6f9962f6e7d.png" align="middle" style="border: 1px solid black" width="800px" />
+
 # Minerva Author
 [Video here]
 
-<img src="https://user-images.githubusercontent.com/31513137/77214214-79fe0600-6ae4-11ea-9505-f6f9962f6e7d.png" align="middle" style="border: 1px solid black" width="800px" />
-
+<img src="https://user-images.githubusercontent.com/31513137/77324286-e8151980-6cec-11ea-9184-7820c8c0b676.png" align="middle" style="border: 1px solid black" width="600px" /> 
 
 # How does Minerva work?
 
