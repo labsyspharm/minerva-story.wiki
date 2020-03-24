@@ -4,7 +4,7 @@ Minerva follows a client-server format for delivering content. Images in OME-TIF
 
 <img src="https://user-images.githubusercontent.com/31513137/77316330-9ade7b00-6cdf-11ea-9ba7-ceb5efb3715e.png" align="middle" style="border: 1px solid black" />
 
-# More of Minerva Story
+# More on Minerva Story
 
 Minerva Story is a javascript web application based on Openseadragon. In addition to the navigation of large zoomable tiled images provided by Openseadragon, Minerva Story allows the display of text and figures that correspond to specific views of the image. The series of annotated image waypoints defines a story that guides users through a large image with many features otherwise noticable only to experts.
 
