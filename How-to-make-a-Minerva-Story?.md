@@ -88,7 +88,7 @@ Once you have created all desired channel groups and completed authoring the way
 <img src="https://user-images.githubusercontent.com/31513137/77325538-e3516500-6cee-11ea-98ae-31ee86250f3f.png" align="middle" style="border: 1px solid black" width="600px" /> 
 
 
-Congrats - you have now authored your first story! These outputs from Minerva Author will become the inputs to Minerva Story. To render your story, see [instructions on how to run Minerva Story]().
+Congrats - you have now authored your first story! These outputs from Minerva Author will become the inputs to Minerva Story. To render your story, see [instructions on how to run Minerva Story](https://github.com/labsyspharm/minerva-story/wiki/How-to-deploy-Minerva-Story%3F).
 
 
 # System Requirements
