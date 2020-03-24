@@ -71,7 +71,7 @@ Finish by adjusting the channel contrast using the slide bar.
 <img src="https://user-images.githubusercontent.com/31513137/77320188-7fc33980-6ce6-11ea-8798-f8be4f4e4912.png" align="middle" style="border: 1px solid black" width="600px" /> 
 
 
-* create waypoints
+* Create waypoints
 
 Now it's time to add narrative text and annotate the image. Select the "Edit Story" tab.
 
