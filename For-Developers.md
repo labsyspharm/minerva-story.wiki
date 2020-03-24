@@ -12,6 +12,11 @@ Minerva Story is designed for large-scale microscopy images. It is specifically 
 
 The application runs only as client-side javascript in a web browser. The code is built as a jekyll application to allow convenient binding of the configuration files and serving from github pages. The images must be served as a tiled image pyramid from an external web host such as a public bucket on AWS S3.
 
+Minerva Story's code is split into two repositories:
+
+* [minerva-story](https://github.com/labsyspharm/minerva-story): Jekyll website template for deploying the server-side static resources.
+* [minerva-browser](https://github.com/labsyspharm/minerva-browser): The client-side JavaScript code. Also available through NPM as `minerva-story`. This has been split into its own package for reuse in other applications and websites.
+
 # More on Minerva Author
 
 Minerva Author is a javascript web application based on Openseadragon that runs locally on your computer. Using a lightweight python (flask) backend, it opens an OME TIFF file in a viewer that allows you to group channels to render together with colors and ranges per channel. You can set the name of each channel as well as the name of each channel group.
@@ -27,9 +32,6 @@ Once you’ve set up renderable channel groups, you can begin to write the story
 * XX MB hard disk space
 
 ## Minerva Story
-* Python version XXX 
-* XX-bit processor
-* XX GB RAM
-* XX MB hard disk space
+You don't need to install anything yourself as Minerva Story can be edited and deployed entirely through GitHub. If you want to perform local content editing and testing or deploy to a different web host, you will need to install [Ruby](https://www.ruby-lang.org/) and follow the instructions in the README at the [minerva-story repository](https://github.com/labsyspharm/minerva-story).
 
 # Dependencies
