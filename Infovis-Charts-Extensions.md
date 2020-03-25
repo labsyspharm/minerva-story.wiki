@@ -31,6 +31,8 @@ The matrix chart allows to plot aggregated channel information and groups such a
 
 ![image](https://user-images.githubusercontent.com/31503434/77568320-d07d9280-6e9e-11ea-82ad-8fb6ae237bd1.png)
 
+Chart creation is not yet part of the authoring tool but authors can easily add a chart to the yaml file that contains the story descriptions.
+
 ```
 - Name: K-means Clustering
       Group: Structural Components
