@@ -8,7 +8,7 @@ https://www.synapse.org/#!Synapse:syn21815856/files/
 
 
 ## Read More
-This example data is described in the following publications. Check them out to learn more about this data.
+This example dataset is described in the following publications. Check them out to learn more about this data.
 
 [Rashid et al., Scientific Data, 2019](https://www.nature.com/articles/s41597-019-0332-y)
 
