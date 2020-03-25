@@ -7,7 +7,7 @@ The scatterplot chart allows showing any two metric dimensions up to a few thous
 
 ![image](https://user-images.githubusercontent.com/31503434/77563097-36661c00-6e97-11ea-9452-79ce506a635a.png)
 
-Chart creation is not yet part of the authoring tool but authors can add a chart directly to the yaml file that contains the story descriptions.
+Chart creation is not yet part of the authoring tool but authors can add a chart directly to the `yaml` file that contains the story descriptions.
 
 ```
 - Name: UMAP
@@ -35,6 +35,25 @@ displays the data:
 ```
 where `UMAP_D1` and `UMAP_D2` are set as axes and `X_position` and `Y_position` to link to the cell position in image space. 
 
+### Canvas Scatterplot
+
+To display larger datasets the CanvasScatteplot allows to zoom and pan in the plot using mouse dragging and mouse wheel.
+
+![image](https://user-images.githubusercontent.com/31503434/77576937-60760900-6eac-11ea-94fb-47cb67ab64ad.png)
+
+The implementation renders the data points on an html5 canvas instead as scalable vector graphics (svgs) and thus allows to render up to 150,000 data points interactively, depending on the client device. The `yaml` code is similar to the normal satterplot:
+
+```
+      VisCanvasScatterplot:
+        data: /assets/visdata/LUNG-3-PR_scatter_data_20200207.csv
+        clusters:
+          labels: Tumor,Other,Immune,Stromal
+          colors: e41a1c,984ea3,4daf4a,377eb8
+          reorder: Tumor,Stromal,Immune,Other
+        axes:
+          x: ASMA
+          y: CD45
+```
 
 ## Matrix
 
@@ -42,7 +61,7 @@ The matrix chart allows to plot aggregated channel information and groups such a
 
 ![image](https://user-images.githubusercontent.com/31503434/77568320-d07d9280-6e9e-11ea-82ad-8fb6ae237bd1.png)
 
-Chart creation is not yet part of the authoring tool but authors can easily add a chart to the yaml file that contains the story descriptions.
+Chart creation is not yet part of the authoring tool but authors can easily add a chart to the `yaml` file that contains the story descriptions.
 
 ```
 - Name: K-means Clustering
@@ -63,11 +82,11 @@ Other,-0.296644655,-0.317059176,-0.043042572
 
 ## Barchart
 
-Bar charts can be added by only adding one line in the yaml file that links to the csv data and display as many bars as data rows in the dataset. 
+Bar charts can be added by only adding one line in the `yaml` file that links to the `csv` data and display as many bars as data rows in the dataset. 
 
 ![image](https://user-images.githubusercontent.com/31503434/77571084-27856680-6ea3-11ea-8e74-f1cd249497f9.png)
 
-Chart creation is not yet part of the authoring tool but authors can easily add a chart to the yaml file that contains the story descriptions. Click events on a bar, e.g., `Stroma`, can trigger to show a respective image overlay.
+Chart creation is not yet part of the authoring tool but authors can easily add a chart to the `yaml` file that contains the story descriptions. Click events on a bar, e.g., `Stroma`, can trigger to show a respective image overlay.
 
 ```
     - Name: K-means Clustering
@@ -99,7 +118,7 @@ infovis.boxPlot= function(wid_waypoint, id, visdata, events, eventHandler){
 }
 ```
 
-where `wid_waypoint` is the parent element to add the infovis chart to, `id` is the `div's` or `svg's` id, `visdata` is the csvdata to visualize, `events` is an easy event handler for click events, and `eventhandler` is an advanced global event handler with more customizable event functions, allowing to receive events and throw one of the defined events, e.g., to trigger zooming or certain overlays.
+where `wid_waypoint` is the parent element to add the infovis chart to, `id` is the `div's` or `svg's` id, `visdata` is the `csv` data to visualize, `events` is an easy event handler for click events, and `eventhandler` is an advanced global event handler with more customizable event functions, allowing to receive events and throw one of the defined events, e.g., to trigger zooming or certain overlays.
 
 Next we need to register the plot in [render.js](https://github.com/labsyspharm/minerva-browser/blob/master/render.js):
 (part of the [Minerva Browser Repository](https://github.com/labsyspharm/minerva-browser) ).
