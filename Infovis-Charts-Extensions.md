@@ -27,7 +27,7 @@ Chart creation is not yet part of the authoring tool but authors can easily add 
 
 # Matrix
 
-![image](https://user-images.githubusercontent.com/31503434/77560287-a4104900-6e93-11ea-9dd2-b8ef2ae8937d.png)
+![image](https://user-images.githubusercontent.com/31503434/77568320-d07d9280-6e9e-11ea-82ad-8fb6ae237bd1.png)
 # Barchart
 
 # Extensions
