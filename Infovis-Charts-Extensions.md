@@ -85,3 +85,16 @@ Other,28000
 ```
 
 # Extensions
+
+Developers can implement a new infovis chart type by adding a respective function to `_includes/infovis.js`.
+Assuming we want to implement a boxplot we would add a new `boxplot` function as follows:
+
+```
+infovis.boxPlot= function(wid_waypoint, id, visdata, events, eventHandler){
+    return d3.csv(visdata)
+        .then(function(data) {
+          //do sth. here
+}
+```
+
+where wid_waypoint is the parent element to add the infovis chart to, id is the `div's` or `svg's` id, `visdata` is the csvdata to visualize, `events` is an easy event handler for click events, and `eventhandler` is an advanced global event handler with more customizable event functions, allowing to throw one of the defined events, e.g., to trigger zooming or certain overlays.
