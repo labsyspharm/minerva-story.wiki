@@ -89,7 +89,7 @@ Other,28000
 Developers can implement a new infovis chart type by adding a respective function to `_includes/infovis.js`.
 Assuming we want to implement a boxplot we would add a new `boxplot` function as follows:
 
-```
+```javascript
 infovis.boxPlot= function(wid_waypoint, id, visdata, events, eventHandler){
     return d3.csv(visdata)
         .then(function(data) {
@@ -101,9 +101,11 @@ where wid_waypoint is the parent element to add the infovis chart to, id is the 
 
 Next we need to register the plot in `_includes/exhibit/render.js`:
 
-`const allVis = ['VisMatrix', 'VisBarChart', 'VisScatterplot', "VisCanvasScatterplot", "BoxPlot"];`
+```javascript
+const allVis = ['VisMatrix', 'VisBarChart', 'VisScatterplot', "VisCanvasScatterplot", "BoxPlot"];
+```
 
-and set the new plot as one of the rendering options. In addition, we need to define the clickHandler, i.e., a click event should trigger an image mask/overlay, channel, or arrow function:
+and set the new plot function as one of the rendering options. In addition, we need to define the clickHandler, i.e., a click event should trigger an image mask/overlay, channel, or arrow function:
 
 ```javascript
  const renderer = {
@@ -111,10 +113,11 @@ and set the new plot as one of the rendering options. In addition, we need to de
         'VisBarChart': infovis.renderBarChart,
         'VisScatterplot': infovis.renderScatterplot,
         'VisCanvasScatterplot': infovis.renderCanvasScatterplot
+        'VisBoxPlot': infovis.renderBoxPlot
       }[visType]
       const clickHandler = {
         'VisMatrix': chanAndMaskHandler,
         'VisBarChart': maskHandler,
         'VisScatterplot': arrowHandler,
-        'VisCanvasScatterplot': arrowHandler
+        'VisBoxPlot': maskHandler
 ```
