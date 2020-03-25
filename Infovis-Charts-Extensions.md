@@ -39,7 +39,7 @@ where `UMAP_D1` and `UMAP_D2` are set as axes and `X_position` and `Y_position` 
 
 To display larger datasets the CanvasScatteplot allows to zoom and pan in the plot using mouse dragging and mouse wheel.
 
-![image](https://user-images.githubusercontent.com/31503434/77576937-60760900-6eac-11ea-94fb-47cb67ab64ad.png)
+![image](https://user-images.githubusercontent.com/31503434/77577512-50aaf480-6ead-11ea-9a6c-09d056115021.png)
 
 The implementation renders the data points on an html5 canvas instead as scalable vector graphics (svgs) and thus allows to render up to 150,000 data points interactively, depending on the client device. The `yaml` code is similar to the normal satterplot:
 
