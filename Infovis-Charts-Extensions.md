@@ -7,7 +7,7 @@ The scatterplot chart allows showing any two metric dimensions up to a few thous
 
 ![image](https://user-images.githubusercontent.com/31503434/77563097-36661c00-6e97-11ea-9452-79ce506a635a.png)
 
-Chart creation is not yet part of the authoring tool but authors can easily add a chart to the yaml file
+Chart creation is not yet part of the authoring tool but authors can easily add a chart to the yaml file that contains the story descriptions.
 
 ```
 - Name: UMAP
