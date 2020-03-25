@@ -65,5 +65,16 @@ Other,-0.296644655,-0.317059176,-0.043042572
 
 ![image](https://user-images.githubusercontent.com/31503434/77571084-27856680-6ea3-11ea-8e74-f1cd249497f9.png)
 
+Chart creation is not yet part of the authoring tool but authors can easily add a chart to the yaml file that contains the story descriptions.
+
+```
+    - Name: K-means Clustering
+      Group: Structural Components
+      Audio: /assets/audio/speech_20190918201156545.mp3
+      VisBarChart: /assets/visdata/cellCounts.csv
+```
+
+displays the data:
+
 
 # Extensions
