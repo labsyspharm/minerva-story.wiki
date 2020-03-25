@@ -22,6 +22,7 @@ You will see a "done" message in the terminal once cloning is complete and a fol
 
 # 2. Add your story content.
 
+Next, 
 ```
 git add 
 ```
