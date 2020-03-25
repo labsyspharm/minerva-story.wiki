@@ -63,4 +63,7 @@ Other,-0.296644655,-0.317059176,-0.043042572
 
 # Barchart
 
+![image](https://user-images.githubusercontent.com/31503434/77571084-27856680-6ea3-11ea-8e74-f1cd249497f9.png)
+
+
 # Extensions
