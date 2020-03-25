@@ -63,6 +63,8 @@ Other,-0.296644655,-0.317059176,-0.043042572
 
 ## Barchart
 
+The bar chart 
+
 ![image](https://user-images.githubusercontent.com/31503434/77571084-27856680-6ea3-11ea-8e74-f1cd249497f9.png)
 
 Chart creation is not yet part of the authoring tool but authors can easily add a chart to the yaml file that contains the story descriptions. Click events on a bar, e.g., `Stroma`, can trigger to show a respective image overlay.
