@@ -33,7 +33,7 @@ displays the data:
 "2",45008,2,12242.1417910448,5073.0223880597,1.82707837009708,0.713481790466293
 "3",80565,4,7418.20614035088,8242.4649122807,-2.86151483486962,-1.49183606602466
 ```
-where `UMAP_D1` and `UMAP_D2` are set as axes and `X_position` and `Y_position` to link to the cell position in image space.
+where `UMAP_D1` and `UMAP_D2` are set as axes and `X_position` and `Y_position` to link to the cell position in image space. 
 
 
 ## Matrix
