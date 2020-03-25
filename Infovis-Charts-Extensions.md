@@ -1,1 +1,7 @@
-Infovis Charts Extensions
+# Scatterplot
+
+# Matrix
+
+# Barchart
+
+# Extensions
