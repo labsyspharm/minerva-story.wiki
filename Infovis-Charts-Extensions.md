@@ -30,7 +30,6 @@ Chart creation is not yet part of the authoring tool but authors can easily add 
 The matrix chart allows to plot aggregated channel information and groups such as phenotype clusters against each other and to visualize correlations. Charts adapt automatically to the number of rows and columns in the dataset. Click events on a matrix column, e.g., `CD45`, can trigger to show a respective image overlay.
 
 ![image](https://user-images.githubusercontent.com/31503434/77568320-d07d9280-6e9e-11ea-82ad-8fb6ae237bd1.png)
-# Barchart
 
 ```
 - Name: K-means Clustering
@@ -53,6 +52,6 @@ The matrix chart allows to plot aggregated channel information and groups such a
         3) a cluster of immune cells with high `CD45` expression, and 
         4) a cluster of cells with low expression of all three markers.
 ```
-
+# Barchart
 
 # Extensions
