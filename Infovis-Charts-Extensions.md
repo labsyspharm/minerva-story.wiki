@@ -38,21 +38,6 @@ Chart creation is not yet part of the authoring tool but authors can easily add 
       Group: Structural Components
       Audio: /assets/audio/speech_20190918201156545.mp3
       VisMatrix: /assets/visdata/clust4hpdat_LUNG-3-PR.csv
-      VisBarChart: /assets/visdata/cellCounts.csv
-      clusters:
-        labels: Tumor,Other,Immune,Stromal
-        colors: e41a1c,377eb8,4daf4a,984ea3
-        reorder: Tumor,Stromal,Immune,Other
-      axes:
-        x: KERATIN
-        y: CD45
-      Description: |
-        When single cells are clustered based on their expression of `Keratin`, `a-SMA`, and `CD45` 
-        using the k-means algorithm, the cells fall into four cardinal clusters `:` 
-        1) A cluster of tumor cells with high keratin expression, 
-        2) a cluster of stromal cells with high `a-SMA` expression, 
-        3) a cluster of immune cells with high `CD45` expression, and 
-        4) a cluster of cells with low expression of all three markers.
 ```
 # Barchart
 
