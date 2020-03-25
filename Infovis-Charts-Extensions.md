@@ -1,5 +1,5 @@
 # Infovis Charts
-Minerva allows adding interactive charts to story points. These visualizations give the viewer additional data statistics. In the current version, the user can choose between bar charts, matrices, and scatterplots. The charts can be linked to the image space. User interactions within the chart can trigger overlays, panning and zooming, as well as pointing to specific cells and regions in the image browser.
+Minerva allows adding interactive charts to story points. These visualizations give the viewer additional data statistics. In the current version, the user can choose between bar charts, matrices, and scatterplots. The charts can also be linked to the image space. User interactions within the chart can trigger overlays, panning and zooming, as well as pointing to specific cells and regions in the image browser.
 
 # Scatterplot
 
@@ -7,7 +7,7 @@ The scatterplot chart allows showing any two metric dimensions up to a few thous
 
 ![image](https://user-images.githubusercontent.com/31503434/77563097-36661c00-6e97-11ea-9452-79ce506a635a.png)
 
-Chart creation is not yet part of the authoring tool but authors can easily add a chart to the yaml file that contains the story descriptions.
+Chart creation is not yet part of the authoring tool but authors can add a chart directly to the yaml file that contains the story descriptions.
 
 ```
 - Name: UMAP
