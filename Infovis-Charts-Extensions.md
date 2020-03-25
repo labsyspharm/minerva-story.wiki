@@ -86,7 +86,7 @@ Other,28000
 
 ## Extensions
 
-Developers can implement a new infovis chart type by adding a respective function to `_includes/infovis.js`.
+Developers can implement a new infovis chart type by adding a respective function to [infovis.js](https://github.com/labsyspharm/minerva-browser/blob/master/infovis.js).
 Assuming we want to implement a boxplot we would add a new `boxplot` function as follows:
 
 ```javascript
