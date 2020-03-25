@@ -25,6 +25,17 @@ Chart creation is not yet part of the authoring tool but authors can easily add 
       Description: Description here</code>
 ```
 
+displays the data:
+
+```
+"","Cell_ID","clust_ID","X_position","Y_position","UMAP_D1","UMAP_D2"
+"1",57804,3,14242.6545454546,4537.25454545455,2.20106819588499,2.97097283790507
+"2",45008,2,12242.1417910448,5073.0223880597,1.82707837009708,0.713481790466293
+"3",80565,4,7418.20614035088,8242.4649122807,-2.86151483486962,-1.49183606602466
+```
+where `UMAP_D1` and `UMAP_D2` are set as axes and `X_position` and `Y_position` to link to the cell position in image space.
+
+
 # Matrix
 
 The matrix chart allows to plot aggregated channel information and groups such as phenotype clusters against each other and to visualize correlations. Charts adapt automatically to the number of rows and columns in the dataset. Click events on a matrix column, e.g., `CD45`, can trigger to show a respective image overlay.
