@@ -76,5 +76,12 @@ Chart creation is not yet part of the authoring tool but authors can easily add 
 
 displays the data:
 
+```
+type,frequency
+Tumor,23000
+Stroma,25000
+Immune,32000
+Other,28000
+```
 
 # Extensions
