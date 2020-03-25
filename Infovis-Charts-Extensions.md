@@ -36,7 +36,7 @@ displays the data:
 where `UMAP_D1` and `UMAP_D2` are set as axes and `X_position` and `Y_position` to link to the cell position in image space.
 
 
-# Matrix
+## Matrix
 
 The matrix chart allows to plot aggregated channel information and groups such as phenotype clusters against each other and to visualize correlations. Charts adapt automatically to the number of rows and columns in the dataset. Click events on a matrix column, e.g., `CD45`, can trigger to show a respective image overlay.
 
@@ -61,7 +61,7 @@ Immune,-0.304689947,-0.119950697,0.445621169
 Other,-0.296644655,-0.317059176,-0.043042572
 ```
 
-# Barchart
+## Barchart
 
 ![image](https://user-images.githubusercontent.com/31503434/77571084-27856680-6ea3-11ea-8e74-f1cd249497f9.png)
 
@@ -84,7 +84,7 @@ Immune,32000
 Other,28000
 ```
 
-# Extensions
+## Extensions
 
 Developers can implement a new infovis chart type by adding a respective function to `_includes/infovis.js`.
 Assuming we want to implement a boxplot we would add a new `boxplot` function as follows:
