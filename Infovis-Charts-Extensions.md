@@ -17,7 +17,7 @@ Chart creation is not yet part of the authoring tool but authors can easily add 
         data: /assets/visdata/LUNG_3_UMAP_data_20200218.csv
         clusters:
           labels: Tumor,Other,Immune,Stromal
-          colors: e41a1c,377eb8,4daf4a,984ea3
+          colors: e41a1c, 377eb8, 4daf4a, 984ea3
           reorder: Tumor,Stromal,Immune,Other
         axes:
           x: UMAP_D1
