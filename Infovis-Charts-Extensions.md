@@ -105,7 +105,7 @@ Next we need to register the plot in `_includes/exhibit/render.js`:
 const allVis = ['VisMatrix', 'VisBarChart', 'VisScatterplot', "VisCanvasScatterplot", "BoxPlot"];
 ```
 
-and set the new plot function as one of the rendering options. In addition, we need to define the clickHandler, i.e., a click event should trigger an image mask/overlay, channel, or arrow function:
+and set the new plot function as one of the rendering options. In addition, we need to define the clickHandler, i.e., if a click event should trigger an image mask/overlay, channel, or arrow function:
 
 ```javascript
  const renderer = {
