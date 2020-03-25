@@ -121,3 +121,5 @@ and set the new plot function as one of the rendering options. In addition, we n
         'VisScatterplot': arrowHandler,
         'VisBoxPlot': maskHandler
 ```
+
+For more details, the yet implemented plots serve as easy examples.
