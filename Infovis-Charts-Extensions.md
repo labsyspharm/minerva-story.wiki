@@ -7,6 +7,22 @@ The scatterplot chart allows showing any two metric dimensions up to a few thous
 
 ![image](https://user-images.githubusercontent.com/31503434/77563097-36661c00-6e97-11ea-9452-79ce506a635a.png)
 
+Chart creation is not yet part of the authoring tool but authors can easily add a chart to the yaml file
+
+`- Name: UMAP
+      Group: Structural Components
+      Audio: /assets/audio/speech_20190918201156545.mp3
+      VisScatterplot:
+        data: /assets/visdata/LUNG_3_UMAP_data_20200218.csv
+        clusters:
+          labels: Tumor,Other,Immune,Stromal
+          colors: e41a1c,377eb8,4daf4a,984ea3
+          reorder: Tumor,Stromal,Immune,Other
+        axes:
+          x: UMAP_D1
+          y: UMAP_D2
+      Description: Description here`
+
 # Matrix
 
 ![image](https://user-images.githubusercontent.com/31503434/77560287-a4104900-6e93-11ea-9dd2-b8ef2ae8937d.png)
