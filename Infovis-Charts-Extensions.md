@@ -9,8 +9,8 @@ The scatterplot chart allows showing any two metric dimensions up to a few thous
 
 Chart creation is not yet part of the authoring tool but authors can easily add a chart to the yaml file
 
-<code>- Name: UMAP<br />
-      Group: Structural Components<br />
+<code>- Name: UMAP    
+      Group: Structural Components    
       Audio: /assets/audio/speech_20190918201156545.mp3
       VisScatterplot:
         data: /assets/visdata/LUNG_3_UMAP_data_20200218.csv
