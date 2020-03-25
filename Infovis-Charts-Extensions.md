@@ -3,6 +3,8 @@ Minerva allows adding interactive charts to story points. These visualizations g
 
 # Scatterplot
 
+![image](https://user-images.githubusercontent.com/31503434/77562869-f141ea00-6e96-11ea-9edc-8a8623cc8140.png)
+
 # Matrix
 
 ![image](https://user-images.githubusercontent.com/31503434/77560287-a4104900-6e93-11ea-9dd2-b8ef2ae8937d.png)
