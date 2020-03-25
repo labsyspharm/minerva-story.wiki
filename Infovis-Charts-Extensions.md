@@ -98,3 +98,23 @@ infovis.boxPlot= function(wid_waypoint, id, visdata, events, eventHandler){
 ```
 
 where wid_waypoint is the parent element to add the infovis chart to, id is the `div's` or `svg's` id, `visdata` is the csvdata to visualize, `events` is an easy event handler for click events, and `eventhandler` is an advanced global event handler with more customizable event functions, allowing to throw one of the defined events, e.g., to trigger zooming or certain overlays.
+
+Next we need to register the plot in `_includes/exhibit/render.js`:
+
+`const allVis = ['VisMatrix', 'VisBarChart', 'VisScatterplot', "VisCanvasScatterplot", "BoxPlot"];`
+
+and set the new plot as one of the rendering options. In addition, we need to define the clickHandler, i.e., a click event should trigger an image mask/overlay, channel, or arrow function:
+
+```javascript
+ const renderer = {
+        'VisMatrix': infovis.renderMatrix,
+        'VisBarChart': infovis.renderBarChart,
+        'VisScatterplot': infovis.renderScatterplot,
+        'VisCanvasScatterplot': infovis.renderCanvasScatterplot
+      }[visType]
+      const clickHandler = {
+        'VisMatrix': chanAndMaskHandler,
+        'VisBarChart': maskHandler,
+        'VisScatterplot': arrowHandler,
+        'VisCanvasScatterplot': arrowHandler
+```
