@@ -40,7 +40,7 @@ Chart creation is not yet part of the authoring tool but authors can easily add 
       VisMatrix: /assets/visdata/clust4hpdat_LUNG-3-PR.csv
 ```
 
-displays the data:
+displays (left matrix in image) the data:
 
 ```
 ClustName,KERATIN,ASMA,CD45
