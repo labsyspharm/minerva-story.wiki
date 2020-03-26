@@ -4,7 +4,7 @@ Now that you have authored a story using [Minerva Author](https://github.com/lab
 
 Below are step-by-step instructions on how to serve Minerva Story locally from your computer. Click [here]() for instructions on how to serve it as a Jekyll application from Github.
 
-# 1. Clone Minerva Story
+# 1. Clone Minerva Story Repository
 * Clone the Minerva Story repository to your computer.
 
 First open terminal on your computer, navigate to the appropriate folder, and enter the following code.
@@ -20,7 +20,7 @@ You will see a "done" message in the terminal once cloning is complete and a fol
 <img src="https://user-images.githubusercontent.com/31513137/77660953-5e658600-6f50-11ea-9fb1-7f99e362a879.png" align="middle" style="border: 1px solid black" width="800px" /> 
 
 
-# 2. Add your story content.
+# 2. Add your story content
 
 * Add your yaml file to the repository
 
@@ -35,6 +35,13 @@ Copy and paste the rendered image pyramids outputted by Minerva Author in the **
 Note you can rename the yaml file and out folder as you wish as long as you adjust for the changes in the subsequent steps.
 
 <img src="https://user-images.githubusercontent.com/31513137/77662617-7c33ea80-6f52-11ea-9465-408ec5f949b1.png" align="middle" style="border: 1px solid black" width="800px" /> 
+
+* Add an index file to the repository.
+
+Start by making a copy of the **index.md** file and renaming it to match your data. 
+
+<img src="https://user-images.githubusercontent.com/31513137/77663587-99b58400-6f53-11ea-966b-36789954c6ae.png" align="middle" style="border: 1px solid black" width="800px" /> 
+
 
 
 
