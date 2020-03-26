@@ -22,9 +22,13 @@ You will see a "done" message in the terminal once cloning is complete and a fol
 
 # 2. Add your story content.
 
-Next, 
-```
-git add 
-```
+* Add your yaml file to the repository
+
+Copy and paste the yaml file that was outputted by Minerva Author into the **_data** folder. It is ok to create subfolders.
+
+<img src="https://user-images.githubusercontent.com/31513137/77661576-3296d000-6f51-11ea-84eb-5f63d016e9d6.png" align="middle" style="border: 1px solid black" width="800px" /> 
+
+* 
+
 
 # 3. Deploy
