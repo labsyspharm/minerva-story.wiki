@@ -60,5 +60,40 @@ Set the "figure" to the name of your yaml file.
 
 <img src="https://user-images.githubusercontent.com/31513137/77666069-dafb6300-6f56-11ea-8916-40f488562332.png" align="middle" style="border: 1px solid black" width="800px" /> 
 
+Good job -- you are now ready to deploy minerva story on a local server!
+
 
 # 3. Deploy
+
+* Install dependencies.
+
+In terminal, navigate to the **minerva-story** folder and install the jekyll bundler using the following code:
+
+```
+gem install jekyll bundler
+bundle install
+```
+
+* Run development server.
+
+Next, run Minerva Story by entering the following code into the terminal
+
+```
+bundle exec jekyll serve
+```
+
+You will see the following in your terminal once ready:
+
+<img src="https://user-images.githubusercontent.com/31513137/77668405-bfde2280-6f59-11ea-8f7e-a82ade3b4426.png" align="middle" style="border: 1px solid black" width="800px" /> 
+
+* Launch Minerva Story.
+
+Now it's time to launch Minerva Story in your browser! Open a browser and enter `localhost:4000/index_out` into the address bar.
+
+<img src="https://user-images.githubusercontent.com/31513137/77669781-ae961580-6f5b-11ea-9957-71a8d22e695a.png" align="middle" style="border: 1px solid black" width="800px" /> 
+
+Congrats! You have now launch Minerva Story locally on your computer and should see the following screen. 
+
+<img src="https://user-images.githubusercontent.com/31513137/77670077-10567f80-6f5c-11ea-9ed8-899d1515732e.png" align="middle" style="border: 1px solid black" width="800px" /> 
+
+You can keep editing the yaml file (or anything in your local minerva-story repository and the changes will be updated in the browser in real-time).
