@@ -6,7 +6,7 @@
 
 [Create a Minerva Story](https://github.com/labsyspharm/minerva-story/wiki/How-to-make-a-Minerva-Story%3F)
 
-[Deploy Minerva Story]()
+[Deploy Minerva Story](https://github.com/labsyspharm/minerva-story/wiki/How-to-run-Minerva-Story-locally%3F)
 
 * [Locally](https://github.com/labsyspharm/minerva-story/wiki/How-to-run-Minerva-Story-locally%3F)
 
