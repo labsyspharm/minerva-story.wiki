@@ -8,9 +8,9 @@
 
 [Deploy Minerva Story]()
 
-* [Deploy Locally](https://github.com/labsyspharm/minerva-story/wiki/How-to-run-Minerva-Story-locally%3F)
+* [Locally](https://github.com/labsyspharm/minerva-story/wiki/How-to-run-Minerva-Story-locally%3F)
 
-* [Deploy via GitHub]()
+* [Via GitHub]()
 
 [Releases and Bugs](https://github.com/labsyspharm/minerva-story/wiki/Releases-and-Bug-Fixes)
 
