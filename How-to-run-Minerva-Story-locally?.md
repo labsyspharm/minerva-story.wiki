@@ -28,7 +28,14 @@ Copy and paste the yaml file that was outputted by Minerva Author into the **_da
 
 <img src="https://user-images.githubusercontent.com/31513137/77661576-3296d000-6f51-11ea-84eb-5f63d016e9d6.png" align="middle" style="border: 1px solid black" width="800px" /> 
 
-* 
+* Add rendered image pyramids to the repository.
+
+Copy and paste the rendered image pyramids outputted by Minerva Author in the **out** folder into the **images** folder of the minerva-story repository.
+
+Note you can rename the yaml file and out folder as you wish as long as you adjust for the changes in the subsequent steps.
+
+<img src="https://user-images.githubusercontent.com/31513137/77662617-7c33ea80-6f52-11ea-9465-408ec5f949b1.png" align="middle" style="border: 1px solid black" width="800px" /> 
+
 
 
 # 3. Deploy
