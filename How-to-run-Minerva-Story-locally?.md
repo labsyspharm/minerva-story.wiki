@@ -26,21 +26,22 @@ You will see a "done" message in the terminal once cloning is complete and a fol
 
 Copy and paste the rendered image pyramids outputted by Minerva Author in the **out** folder into the **images** folder of the minerva-story repository.
 
-Note you can rename the yaml file and out folder as you wish as long as you adjust for the changes in the subsequent steps.
 
 <img src="https://user-images.githubusercontent.com/31513137/77662617-7c33ea80-6f52-11ea-9465-408ec5f949b1.png" align="middle" style="border: 1px solid black" width="800px" /> 
 
-* Add your yaml file to the repository
+* Add your yaml file to the repository.
 
 Copy and paste the yaml file that was outputted by Minerva Author into the **_data** folder. It is ok to create subfolders.
 
 <img src="https://user-images.githubusercontent.com/31513137/77661576-3296d000-6f51-11ea-84eb-5f63d016e9d6.png" align="middle" style="border: 1px solid black" width="800px" /> 
 
+Note you can rename the yaml file and out folder as you wish as long as you adjust for the changes in the subsequent steps.
+
 * Edit the yaml file to indicate the location of the rendered image pyramids. 
 
-Begin by opening the yaml file in a text editor such as Visual Studio Code, TeXShop, etc. Here, it is opened using Visual Studio Code.
+Begin by opening the yaml file in a text editor such as Visual Studio Code, TeXShop, etc. Here, it is opened using Visual Studio Code. Then, change the 
 
-
+<img src="" align="middle" style="border: 1px solid black" width="800px" /> 
 
 
 * Add an index file to the repository.
