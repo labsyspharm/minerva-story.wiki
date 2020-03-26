@@ -11,7 +11,7 @@ This is the headquarters of Minerva Documentation. You will find here the source
 [Video here]
 
 
-[![IMAGE ALT TEXT HERE](https://user-images.githubusercontent.com/31513137/77214214-79fe0600-6ae4-11ea-9505-f6f9962f6e7d.png)](https://www.youtube.com/watch?v=MH3HSx_jsEg&feature=youtu.be)
+[![IMAGE ALT TEXT HERE](https://user-images.githubusercontent.com/31513137/77679123-8660e380-6f68-11ea-951e-cd58f99b2277.png)](https://www.youtube.com/watch?v=MH3HSx_jsEg&feature=youtu.be)
 
 
 
