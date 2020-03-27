@@ -14,7 +14,7 @@
 
 > **2020.03.24** Pre-print of Minerva available on BioRxiv! [www.linktopreprinthere.com]()
 
-> **2020.03.27** Rumana Rashid and John Hoffer host a tutorial for beta users.
+> **2020.03.27** Rumana Rashid and John Hoffer host a virtual tutorial for beta users composed of a mix of basic biologists, clinicians, and computationalists.
 
 <!--- 
 > **2020.03.25** XXX presents a Minerva story of XXX at the XXX meeting. [www.linktospecificminervastoryhere.com]()
