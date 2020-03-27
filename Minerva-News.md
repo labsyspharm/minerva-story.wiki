@@ -8,7 +8,7 @@
 --->
 ### February
 
-> **2020.02.08** Director of the Breast Immunology Laboratory at Dana Farber WCP, Jennifer Guerriero, PhD, presents a Minerva story on BRCA mutated tumors at the ASCO-SITC meeting. [https://cycif.org/BRCATNBC](https://cycif.org/BRCATNBC)
+> **2020.02.06** Director of the Breast Immunology Laboratory at Dana Farber WCP, Jennifer Guerriero, PhD, presents a Minerva story on BRCA mutated tumors at the ASCO-SITC meeting. [https://cycif.org/BRCATNBC](https://cycif.org/BRCATNBC)
 
 ### March
 
