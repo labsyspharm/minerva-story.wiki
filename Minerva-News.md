@@ -1,4 +1,4 @@
-Follow [@Minerva]() on Twitter
+<!--- Follow [@Minerva]() on Twitter --->
 
 ## 2020
 
