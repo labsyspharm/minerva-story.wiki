@@ -10,7 +10,7 @@ You can follow along using this [example dataset](https://github.com/labsyspharm
 * Download this zip file [for MacOS](https://minerva-author-test.s3.us-east-2.amazonaws.com/macos_minerva_author_v1_0_0.zip)
 
 ### Windows
-* Download this zip file [for Windows](https://minerva-author-test.s3.us-east-2.amazonaws.com/windows_minerva_author_v0_1_0.zip)
+* Download this zip file [for Windows](https://minerva-author-test.s3.us-east-2.amazonaws.com/windows_minerva_author_v1_0_0.zip)
 
 
 # 2. Run Minerva Author
