@@ -41,7 +41,7 @@ This file must be a .csv with the following format: [example](https://github.com
 --->
 * Click "Import" and wait for image pyramid to be generated.
 
-Note: The duration of this step scales with size of OME-TIFF file. A ~XX MG image take XX minutes; a ~XX GB image takes XX hours.
+Note: The duration of this step scales with size of OME-TIFF file.
 
 <img src="https://user-images.githubusercontent.com/31513137/77268817-7baf0180-6c7d-11ea-810c-adb3a37511ef.png" align="middle" style="border: 1px solid black" width="600px" /> 
 
