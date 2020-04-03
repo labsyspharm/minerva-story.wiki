@@ -39,7 +39,7 @@ Note you can rename the yaml file and out folder as you wish as long as you adju
 
 * Edit the yaml file to indicate the location of the rendered image pyramids. 
 
-Begin by opening the yaml file in a text editor such as Visual Studio Code, TeXShop, etc. Here, it is opened using Visual Studio Code. Then, change the "Path" of the images to the directory in your local repository where the rendered image pyramids, or the **out** folder, is located.
+Begin by opening the yaml file in a text editor such as Visual Studio Code, TeXShop, etc. Here, it is opened using Visual Studio Code. Then, change the "Path" of the images to the relative path to the directory in your local repository where the rendered image pyramids, or the **out** folder, is located.
 
 <img src="https://user-images.githubusercontent.com/31513137/77667220-4b56b400-6f58-11ea-9edb-f513a6286315.png" align="middle" style="border: 1px solid black" width="800px" /> 
 
