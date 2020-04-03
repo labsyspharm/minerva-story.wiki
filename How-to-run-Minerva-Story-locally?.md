@@ -31,7 +31,7 @@ Copy and paste the rendered image pyramids outputted by Minerva Author in the **
 
 * Add your yaml file to the repository.
 
-Copy and paste the yaml file that was outputted by Minerva Author into the **_data** folder. It is ok to create subfolders.
+Copy and paste the yaml file that was outputted by Minerva Author into a subfolder of the **_data** folder. You can use the existing **example** subfolder or create your own.
 
 <img src="https://user-images.githubusercontent.com/31513137/77661576-3296d000-6f51-11ea-84eb-5f63d016e9d6.png" align="middle" style="border: 1px solid black" width="800px" /> 
 
