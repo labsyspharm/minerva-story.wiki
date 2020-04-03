@@ -84,6 +84,8 @@ gpg --keyserver hkp://pool.sks-keyservers.net --recv-keys 409B6B1796C275462A1703
 ```
 rvm use 2.7.0
 ```
+Then close and reopen the terminal window.
+
 ### Install Jekyll and Bundler
 
 In terminal, navigate to the **minerva-story** folder and install  jekyll and bundler using the following code:
