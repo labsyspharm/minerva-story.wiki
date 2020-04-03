@@ -53,7 +53,7 @@ Start by making a copy of the **index.md** file and renaming it to match your da
 Then, open your new index file in a text editor.
 
 
-Set the "paper" to the name of the **subfolder of _data** containing your yaml file.
+Set the "paper" to the name of the subfolder of _data, or **example** folder, containing your yaml file.
 
 
 Set the "figure" to the name of your yaml file.
