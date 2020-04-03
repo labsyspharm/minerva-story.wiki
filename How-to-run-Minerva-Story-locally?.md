@@ -82,7 +82,9 @@ gpg --keyserver hkp://pool.sks-keyservers.net --recv-keys 409B6B1796C275462A1703
 \curl -sSL https://get.rvm.io | bash -s stable --ruby
 ```
 
-In terminal, navigate to the **minerva-story** folder and install the jekyll bundler using the following code:
+### Install Jekyll and Bundler
+
+In terminal, navigate to the **minerva-story** folder and install  jekyll and bundler using the following code:
 
 ```
 gem install jekyll bundler
