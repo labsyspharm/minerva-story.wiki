@@ -81,10 +81,12 @@ gpg --keyserver hkp://pool.sks-keyservers.net --recv-keys 409B6B1796C275462A1703
 ```
 \curl -sSL https://get.rvm.io | bash -s stable --ruby
 ```
+
+Then close and reopen the terminal window before running the next command.
+
 ```
 rvm use 2.7.0
 ```
-Then close and reopen the terminal window.
 
 ### Install Jekyll and Bundler
 
