@@ -1,3 +1,3 @@
-Citing Minerva
+If you find Minerva useful to your work, please cite our preprint in BioRxiv:
 
-[BioRxiv pre-print here]()
+**Rashid R, Chen YA, Hoffer J, Muhlich JL, Lin JR, Krueger R, Pfister H, Mitchell R, Santagata S, and Sorger PK. Interpretative guides for interacting with tissue atlas and digital pathology data using the Minerva browser. _BioRxiv_. (2020)** [https://doi.org/10.1101/2020.03.27.001834](https://doi.org/10.1101/2020.03.27.001834)
