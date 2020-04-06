@@ -11,7 +11,7 @@ This is the headquarters of Minerva Documentation. You will find here the source
 [Video here]
 
 
-[![IMAGE ALT TEXT HERE](https://user-images.githubusercontent.com/31513137/78591800-006b5500-7812-11ea-883c-719a27c4f90e.png)](https://www.youtube.com/watch?v=MH3HSx_jsEg&feature=youtu.be)
+[![IMAGE ALT TEXT HERE](https://user-images.githubusercontent.com/31513137/78613583-3de3d880-783a-11ea-81fb-bd3253eb15da.png)](https://www.youtube.com/watch?v=MH3HSx_jsEg&feature=youtu.be)
 
 
 
@@ -21,13 +21,13 @@ This is the headquarters of Minerva Documentation. You will find here the source
 # Minerva Author
 [Video here]
 
-<img src="https://user-images.githubusercontent.com/31513137/77324286-e8151980-6cec-11ea-9184-7820c8c0b676.png" align="middle" style="border: 1px solid black" width="800px" /> 
+<img src="https://user-images.githubusercontent.com/31513137/78613655-68359600-783a-11ea-85fa-5e653a78a811.png" align="middle" style="border: 1px solid black" width="800px" /> 
 
 # How does Minerva work?
 
 Minerva follows a client-server model for delivering content. Images in OME-TIFF format are imported into Minerva Author where a user sets image settings and annotations. Minerva author then renders image pyramids and a configuration file that is read by Minerva Story to deliver the content to clients.
 
-<img src="https://user-images.githubusercontent.com/31513137/77316330-9ade7b00-6cdf-11ea-9ba7-ceb5efb3715e.png" align="middle" style="border: 1px solid black" />
+<img src="https://user-images.githubusercontent.com/31513137/78613719-87ccbe80-783a-11ea-8fe0-22cb2aa7c929.png" align="middle" style="border: 1px solid black" />
 
 
 
