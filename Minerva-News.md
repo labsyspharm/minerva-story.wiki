@@ -12,7 +12,7 @@
 
 ### March
 
-> **2020.03.24** Pre-print of Minerva available on BioRxiv! [www.linktopreprinthere.com]()
+> **2020.03.30** Pre-print of Minerva available on BioRxiv! [https://www.biorxiv.org/content/10.1101/2020.03.27.001834v1](https://www.biorxiv.org/content/10.1101/2020.03.27.001834v1)
 
 > **2020.03.27** Rumana Rashid and John Hoffer host a virtual tutorial for beta users composed of a mix of basic biologists, clinicians, and computationalists.
 
