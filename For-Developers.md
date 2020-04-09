@@ -25,11 +25,13 @@ Once you’ve set up renderable channel groups, you can begin to write the story
 
 # System Requirements
 
+<!---
 ## Minerva Author
 * Python version XXX 
 * XX-bit processor
 * XX GB RAM
 * XX MB hard disk space
+--->
 
 ## Minerva Story
 You don't need to install anything yourself as Minerva Story can be edited and deployed entirely through GitHub. If you want to perform local content editing and testing or deploy to a different web host, you will need to install [Ruby](https://www.ruby-lang.org/) and follow the instructions in the README at the [minerva-story repository](https://github.com/labsyspharm/minerva-story).
