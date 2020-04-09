@@ -4,6 +4,8 @@ Below are step-by-step instructions on how to download, install, and get started
 
 You can follow along using this [example dataset](https://github.com/labsyspharm/minerva-story/wiki/Example-Dataset).
 
+Note: Minerva Author runs on Google Chrome and Firefox. It may not be optimized for other browsers such as Safari.
+
 # 1. Download Minerva Author 
 
 ### Mac
