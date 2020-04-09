@@ -88,9 +88,10 @@ Once you have created all desired channel groups and completed authoring the way
 
 Congrats - you have now authored your first story! These outputs from Minerva Author will become the inputs to Minerva Story. To render your story, see [instructions on how to run Minerva Story](https://github.com/labsyspharm/minerva-story/wiki/How-to-run-Minerva-Story-locally%3F).
 
-
+<!---
 # System Requirements
 * Python version XXX 
 * XX-bit processor
 * XX GB RAM
 * XX MB hard disk space
+--->
