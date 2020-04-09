@@ -7,7 +7,9 @@ Below are step-by-step instructions on how to serve Minerva Story locally from y
 # 1. Clone Minerva Story Repository
 * Clone the Minerva Story repository to your computer.
 
-First open terminal on your computer, navigate to the appropriate folder, and enter the following code.
+First open terminal on your computer, navigate to the appropriate folder, and enter the following code. 
+
+Note: make sure this is a new terminal window that is separate from the terminal window you used for Minerva Author.
 
 ```
 git clone https://github.com/labsyspharm/minerva-story.git
