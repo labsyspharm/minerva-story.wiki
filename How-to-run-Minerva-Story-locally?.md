@@ -97,9 +97,7 @@ gem install jekyll bundler
 bundle install
 ```
 
-* Run development server.
-
-Next, run Minerva Story by entering the following code into the terminal
+* Run development server for Minerva Story by entering the following code into the terminal
 
 ```
 bundle exec jekyll serve
