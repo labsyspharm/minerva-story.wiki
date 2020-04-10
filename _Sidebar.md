@@ -8,7 +8,7 @@
 
 * [Infovis Charts](https://github.com/labsyspharm/minerva-story/wiki/Infovis-Charts-Extensions)
 
-* [Custom Layouts]()
+* [Custom Layouts](https://github.com/labsyspharm/minerva-story/wiki/Custom-Layouts)
 
 [Deploy Minerva Story](https://github.com/labsyspharm/minerva-story/wiki/How-to-run-Minerva-Story-locally%3F)
 
