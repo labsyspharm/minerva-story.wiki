@@ -4,6 +4,7 @@ Minerva Story has the flexibility to allow you to display multiple images in one
 
 <img src="https://user-images.githubusercontent.com/31513137/78998771-4d537200-7b17-11ea-8b99-c1418d375ebe.png" align="middle" style="border: 1px solid black" width="600px" /> 
 
+
 In your configuration YAML file, add a list of images under the **Images** key.
 
 <img src="https://user-images.githubusercontent.com/31513137/79001172-01ef9280-7b1c-11ea-89e1-ff1382befb49.png" align="middle" style="border: 1px solid black" width="600px" /> 
