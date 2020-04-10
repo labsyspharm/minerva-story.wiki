@@ -6,6 +6,10 @@
 
 [Create a Minerva Story](https://github.com/labsyspharm/minerva-story/wiki/How-to-make-a-Minerva-Story%3F)
 
+* [Infovis Charts](https://github.com/labsyspharm/minerva-story/wiki/Infovis-Charts-Extensions)
+
+* [Custom Layouts]()
+
 [Deploy Minerva Story](https://github.com/labsyspharm/minerva-story/wiki/How-to-run-Minerva-Story-locally%3F)
 
 * [Locally](https://github.com/labsyspharm/minerva-story/wiki/How-to-run-Minerva-Story-locally%3F)
@@ -15,8 +19,6 @@
 [Releases and Bugs](https://github.com/labsyspharm/minerva-story/wiki/Releases-and-Bug-Fixes)
 
 [For Developers](https://github.com/labsyspharm/minerva-story/wiki/For-Developers)
-
-* [Infovis Charts](https://github.com/labsyspharm/minerva-story/wiki/Infovis-Charts-Extensions)
 
 [Minerva News](https://github.com/labsyspharm/minerva-story/wiki/Minerva-News)
 
