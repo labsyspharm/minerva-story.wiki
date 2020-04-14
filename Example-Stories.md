@@ -4,7 +4,7 @@ Browse the following examples of Minerva Stories.
 
 This Minerva Story allows interactive viewing of whole slides images from a publication on antibody qualification and immune profiling of the tumor microenvironment using multiplexed immunofluorescence images.
 
-![](https://user-images.githubusercontent.com/31513137/78613874-f1e56380-783a-11ea-9fba-13f79bc138da.png)
+![](https://user-images.githubusercontent.com/31513137/79218406-5c3f6a80-7e1e-11ea-8201-211911a1b750.png)
 
 # [2. Lung Cancer (Data Analysis)](https://johnhoffer-cycif-org.netlify.com/featured-paper/du-lin-rashid-2019/figures/osd-lung_3_data#s=0#w=0#g=0#m=-1#a=-100_-100#v=0.5_0.5_0.5#o=-100_-100_1_1#p=Q)
 
