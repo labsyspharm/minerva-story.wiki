@@ -39,7 +39,7 @@ We are actively developing the Minerva suite of tools to transform large image d
         <tr>
             <th style="width:100%">
 
-|  	        | Concept | Req. Review | Production | Documentation |  Stage  | Rollout | Publication |
+|  	        | Concept | Req. Review | Development | Documentation |  Stage  | Rollout | Publication |
 | :---        |     :---:      |     :---:     |     :---:      |     :---:    |     :---:      |     :---:     |     :---:     |
 | **Minerva Story**   |:heavy_check_mark:|:heavy_check_mark:|:heavy_check_mark:     |:heavy_check_mark:|beta|v1.0.0  |.    |
 | **Minerva Author**   |:heavy_check_mark:| :heavy_check_mark:| :heavy_check_mark:   |:heavy_check_mark: |beta|v1.0.0|. |
