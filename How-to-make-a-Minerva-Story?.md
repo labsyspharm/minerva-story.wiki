@@ -1,6 +1,6 @@
 **Minerva Author** is the tool that helps you easily author your own Minerva story. 
 
-Below are step-by-step instructions on how to download, install, and get started using Minerva Author. Click [here](https://github.com/labsyspharm/minerva-story/wiki/How-to-make-a-Minerva-Story%3F-(using-terminal)) for instructions on how to download using terminal.
+Below are step-by-step instructions on how to download, install, and get started using Minerva Author. 
 
 You can follow along using this [example dataset](https://github.com/labsyspharm/minerva-story/wiki/Example-Dataset).
 
@@ -14,6 +14,8 @@ Note: Minerva Author runs on Google Chrome and Firefox. It may not be optimized 
 ### Windows
 * Download this zip file [for Windows](https://minerva-author-test.s3.us-east-2.amazonaws.com/windows_minerva_author_v1_0_0.zip)
 
+
+Click [here](https://github.com/labsyspharm/minerva-story/wiki/How-to-make-a-Minerva-Story%3F-(using-terminal)) for instructions on how to download using terminal.
 
 # 2. Run Minerva Author
 
