@@ -20,7 +20,7 @@ Click [here](https://github.com/labsyspharm/minerva-story/wiki/How-to-make-a-Min
 # 2. Run Minerva Author
 
 * Unzip the downloaded file
-* Double click on the executable file minerva_author.exe. 
+* Double click on the executable file **minerva_author.exe**. 
 
 This will open a terminal on your computer and begin running the program
 <img src="https://user-images.githubusercontent.com/31513137/78614058-83ed6c00-783b-11ea-83da-8c80c519b483.png" align="middle" style="border: 1px solid black" width="600px" /> 
