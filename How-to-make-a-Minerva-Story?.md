@@ -25,25 +25,33 @@ Click [here](https://github.com/labsyspharm/minerva-story/wiki/How-to-make-a-Min
 This will open a terminal on your computer and begin running the program
 <img src="https://user-images.githubusercontent.com/31513137/78614058-83ed6c00-783b-11ea-83da-8c80c519b483.png" align="middle" style="border: 1px solid black" width="600px" /> 
 
-* Open a browser and enter `localhost:2020` into the address bar
+It will also launch the program on your browser
+
+<img src="https://user-images.githubusercontent.com/31513137/80242843-08a9f980-8634-11ea-9142-cc86f582d0da.png" align="middle" style="border: 1px solid black" width="600px" /> 
+
+If the program does not automatically launch, then open a browser and enter `localhost:2020` into the address bar
 <img src="https://user-images.githubusercontent.com/31513137/78614082-98316900-783b-11ea-89f3-7bc8fbbbb0d1.png" align="middle" style="border: 1px solid black" width="600px" /> 
 
 
 # 3. Import Data
 
-* Enter the file path to an OME-TIFF image
+* Select the OME-TIFF file you wish to create a Minerva Story for. 
 
 This is the image you wish to create a Minerva Story for. It must be in OME-TIFF file format. Future releases of Minerva may accommodate other image file standards.
+
+Alternatively, if you have already started authoring a story want to return to it, select the dat file from the previous session.
 
 * Enter the file path to a list of channel names
 
 This file must be a .csv with the following format: [example](https://github.com/labsyspharm/minerva-story/wiki/Example-Dataset)
 
+* Enter an output name (e.g. LUNG-3-PR) for this story. This string will be used in the output filenames. Avoid spaces and special characters. Underscores and dashes are ok.
+
 * Click "Import" and wait for image pyramid to be generated.
 
 Note: The duration of this step scales with size of OME-TIFF file.
 
-<img src="https://user-images.githubusercontent.com/31513137/78614117-aed7c000-783b-11ea-9aca-850e0f4c91fb.png" align="middle" style="border: 1px solid black" width="600px" /> 
+<img src="https://user-images.githubusercontent.com/31513137/80243351-16ac4a00-8635-11ea-852e-bed8eccc13a5.png" align="middle" style="border: 1px solid black" width="600px" /> 
 
 
 
