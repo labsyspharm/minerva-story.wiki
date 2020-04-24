@@ -27,4 +27,4 @@ Please use the GitHub "**Issues**" feature to report any software bugs and submi
 
 To track the status of your reported issue, check out the ["Resolving Issues" board](https://github.com/labsyspharm/minerva-story/projects/1) in the project tab.
 
-<img src="https://user-images.githubusercontent.com/31513137/80250450-e7e8a080-8641-11ea-8c6e-4fcc9dfe4882.png" style="border: 1px solid black" width="500px" />
+<img src="https://user-images.githubusercontent.com/31513137/80250450-e7e8a080-8641-11ea-8c6e-4fcc9dfe4882.png" style="border: 1px solid black" width="800px" />
