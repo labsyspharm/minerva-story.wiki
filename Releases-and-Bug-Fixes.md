@@ -1,10 +1,8 @@
 # Releases
 
-> ### Check out our latest releases and bug fixes on the [**release page**](https://github.com/labsyspharm/minerva-story/releases).
+> ### Current version of Minerva Story: [v1.0.0]()
 
-Current version of Minerva Story: [v1.0.0]()
-
-Current version of Minerva Author: [v1.0.0]()
+> ### Current version of Minerva Author: [v1.1.0]()
 
 
  
@@ -23,3 +21,10 @@ Please use the GitHub "**Issues**" feature to report any software bugs and submi
 
 ### 3. Fill out a bug report. Example below.
 <img src="https://user-images.githubusercontent.com/31513137/78615115-95844300-783e-11ea-9d19-bb8ed8a6b488.png" style="border: 1px solid black" width="500px" />
+
+
+# Tracking Issues
+
+To track the status of your reported issue, check out the ["Resolving Issues" board](https://github.com/labsyspharm/minerva-story/projects/1) in the project tab.
+
+<img src="https://user-images.githubusercontent.com/31513137/80250450-e7e8a080-8641-11ea-8c6e-4fcc9dfe4882.png" style="border: 1px solid black" width="500px" />
