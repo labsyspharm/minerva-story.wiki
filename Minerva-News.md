@@ -16,6 +16,12 @@
 
 > **2020.03.27** Rumana Rashid and John Hoffer host a virtual tutorial for beta users composed of a mix of basic biologists, clinicians, and computationalists.
 
+### April
+
+> **2020.04.16** Congratulations to Danae Argyropoulou for winning the "Best Story" Award among beta user tutorial participants!
+
+> **2020.04.24** New version (v1.1.0) of Minerva Author with significantly improved UI and many bug fixes released today!
+
 <!--- 
 > **2020.03.25** XXX presents a Minerva story of XXX at the XXX meeting. [www.linktospecificminervastoryhere.com]()
 
