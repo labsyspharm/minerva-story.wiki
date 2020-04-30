@@ -78,6 +78,8 @@ Stromal,-0.345658946,0.213412916,-0.206773617
 Immune,-0.304689947,-0.119950697,0.445621169
 Other,-0.296644655,-0.317059176,-0.043042572
 
+```
+
 #### ..the matrix can also be specified in this way, allowing for more options:
       VisMatrix:
         data: /assets/visdata/clust7hpdat_LUNG-3-PR.csv
@@ -94,7 +96,6 @@ Specifies the data location
 ##### colorTicks
 The number of bins/ticks of the discrete colormap can be set between 3 and 9. All other values will be up or downgraded to 9 or 3 respectively.
 
-```
 
 ## Barchart
 
