@@ -77,6 +77,23 @@ Tumor,0.356225098,-0.454998929,-0.085779064
 Stromal,-0.345658946,0.213412916,-0.206773617
 Immune,-0.304689947,-0.119950697,0.445621169
 Other,-0.296644655,-0.317059176,-0.043042572
+
+#### ..the matrix can also be specified in this way, allowing for more options:
+      VisMatrix:
+        data: /assets/visdata/clust7hpdat_LUNG-3-PR.csv
+        colormapInvert: true
+        colorTicks: 8
+
+##### data
+Specifies the data location
+
+##### colormapInvert
+`colormapInvert: false` specifies to have a bright color for low expression and dark color for high explression
+`colormapInvert: true` specifies to have a dark color for low expression and bright color for high explression
+
+##### colorTicks
+The number of bins/ticks of the discrete colormap can be set between 3 and 9. All other values will be up or downgraded to 9 or 3 respectively.
+
 ```
 
 ## Barchart
