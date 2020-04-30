@@ -90,8 +90,8 @@ The matrix can also be specified in this way, allowing for more options:
 Specifies the data location
 
 ##### colormapInvert
-`colormapInvert: false` specifies to have a bright color for low expression and dark color for high explression
-`colormapInvert: true` specifies to have a dark color for low expression and bright color for high explression
+`colormapInvert: false` specifies to have a bright color for low expression and dark color for high expression
+`colormapInvert: true` specifies to have a dark color for low expression and bright color for high expression
 
 ##### colorTicks
 The number of bins/ticks of the discrete colormap can be set between 3 and 9. All other values will be up or downgraded to 9 or 3 respectively.
