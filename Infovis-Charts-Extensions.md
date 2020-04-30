@@ -80,7 +80,7 @@ Other,-0.296644655,-0.317059176,-0.043042572
 
 ```
 
-#### ..the matrix can also be specified in this way, allowing for more options:
+The matrix can also be specified in this way, allowing for more options:
       VisMatrix:
         data: /assets/visdata/clust7hpdat_LUNG-3-PR.csv
         colormapInvert: true
