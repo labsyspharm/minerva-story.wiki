@@ -9,10 +9,10 @@ Note: Minerva Author runs on Google Chrome and Firefox. It may not be optimized 
 # 1. Download Minerva Author 
 
 ### Mac
-* Download this zip file [for MacOS](https://minerva-author-test.s3.us-east-2.amazonaws.com/macos_minerva_author_v1_1_0.zip)
+* Download this zip file [for MacOS](https://minerva-author-test.s3.us-east-2.amazonaws.com/macos_minerva_author_v1_2_0.zip)
 
 ### Windows
-* Download this zip file [for Windows](https://minerva-author-test.s3.us-east-2.amazonaws.com/windows_minerva_author_v1_1_0.zip)
+* Download this zip file [for Windows](https://minerva-author-test.s3.us-east-2.amazonaws.com/windows_minerva_author_v1_2_0.zip)
 
 
 Click [here](https://github.com/labsyspharm/minerva-story/wiki/How-to-make-a-Minerva-Story%3F-(using-terminal)) for instructions on how to download using terminal.
