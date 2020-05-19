@@ -67,7 +67,11 @@ Good job -- you are now ready to deploy minerva story on a local server!
 
 # 3. Deploy
 
-* Install dependencies.
+## Install Ruby
+
+### Installing Ruby on Windows
+
+[Run RubyInstaller.](https://rubyinstaller.org/)
 
 ### Installing Ruby On MacOS
 In terminal, run the following commands:
@@ -90,7 +94,7 @@ Then close and reopen the terminal window before running the next command.
 rvm use 2.7.0
 ```
 
-### Install Jekyll and Bundler
+## Install Jekyll and Bundler
 
 In terminal, navigate to the **minerva-story** folder and install  jekyll and bundler using the following code:
 
