@@ -4,7 +4,36 @@ Now that you have authored a story using [Minerva Author](https://github.com/lab
 
 Below are step-by-step instructions on how to serve Minerva Story locally from your computer. Click [here]() for instructions on how to serve it as a Jekyll application from Github.
 
-# 1. Clone Minerva Story Repository
+# 1. Install Dependencies
+
+### Installing Git and Ruby on Windows
+
+[Run Git Installer.](https://gitforwindows.org/)
+
+[Run RubyInstaller.](https://rubyinstaller.org/)
+
+### Installing Ruby On MacOS
+In terminal, run the following commands:
+```
+/bin/bash -c "$(curl -fsSL https://raw.githubusercontent.com/Homebrew/install/master/install.sh)"
+```
+```
+brew install gnupg
+```
+```
+gpg --keyserver hkp://pool.sks-keyservers.net --recv-keys 409B6B1796C275462A1703113804BB82D39DC0E3 7D2BAF1CF37B13E2069D6956105BD0E739499BDB
+```
+```
+\curl -sSL https://get.rvm.io | bash -s stable --ruby
+```
+
+Then close and reopen the terminal window before running the next command.
+
+```
+rvm use 2.7.0
+```
+
+# 2. Clone Minerva Story Repository
 * Clone the Minerva Story repository to your computer.
 
 First open terminal on your computer, navigate to the appropriate folder, and enter the following code. 
@@ -22,7 +51,7 @@ You will see a "done" message in the terminal once cloning is complete and a fol
 <img src="https://user-images.githubusercontent.com/31513137/78614779-92d51e00-783d-11ea-9034-4fe80b9d98fa.pngg" align="middle" style="border: 1px solid black" width="800px" /> 
 
 
-# 2. Add your story content
+# 3. Add your story content
 
 * Add rendered image pyramids to the repository.
 
@@ -65,34 +94,7 @@ Set the "figure" to the name of your yaml file.
 Good job -- you are now ready to deploy minerva story on a local server!
 
 
-# 3. Deploy
-
-## Install Ruby
-
-### Installing Ruby on Windows
-
-[Run RubyInstaller.](https://rubyinstaller.org/)
-
-### Installing Ruby On MacOS
-In terminal, run the following commands:
-```
-/bin/bash -c "$(curl -fsSL https://raw.githubusercontent.com/Homebrew/install/master/install.sh)"
-```
-```
-brew install gnupg
-```
-```
-gpg --keyserver hkp://pool.sks-keyservers.net --recv-keys 409B6B1796C275462A1703113804BB82D39DC0E3 7D2BAF1CF37B13E2069D6956105BD0E739499BDB
-```
-```
-\curl -sSL https://get.rvm.io | bash -s stable --ruby
-```
-
-Then close and reopen the terminal window before running the next command.
-
-```
-rvm use 2.7.0
-```
+# 4. Deploy
 
 ## Install Jekyll and Bundler
 
