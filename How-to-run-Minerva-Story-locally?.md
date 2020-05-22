@@ -12,7 +12,7 @@ Below are step-by-step instructions on how to serve Minerva Story locally from y
 
 - [Install Ruby 2.6.6 with Devkit.](https://github.com/oneclick/rubyinstaller2/releases/download/RubyInstaller-2.6.6-1/rubyinstaller-devkit-2.6.6-1-x64.exe)
 
-- Run the `ridk install` step on the last stage of the Ruby Installation wizard
+  - Run the `ridk install` step on the last stage of the Ruby Installation wizard
 
 - Open a new command prompt window and run `ridk enable`
 
