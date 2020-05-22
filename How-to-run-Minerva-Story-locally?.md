@@ -87,7 +87,7 @@ Then, open your new index file in a text editor.
 Set the "paper" to the name of the subfolder of _data, in this case the **example** folder, containing your yaml file.
 
 
-Set the "figure" to the name of your yaml file.
+Set the "figure" to the name of your yaml file without the file extension.
 
 <img src="https://user-images.githubusercontent.com/31513137/78614951-1727a100-783e-11ea-8323-cee050bbbf7e.png" align="middle" style="border: 1px solid black" width="800px" /> 
 
