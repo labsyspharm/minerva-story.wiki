@@ -10,7 +10,7 @@ Below are step-by-step instructions on how to serve Minerva Story locally from y
 
 [Run Git Installer.](https://gitforwindows.org/)
 
-[Run RubyInstaller.](https://rubyinstaller.org/)
+[Run RubyInstaller.](https://rubyinstaller.org/) Install version 2.6.6.
 
 ### Installing Ruby On MacOS
 In terminal, run the following commands:
