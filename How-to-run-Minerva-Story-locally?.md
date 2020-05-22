@@ -8,7 +8,7 @@ Below are step-by-step instructions on how to serve Minerva Story locally from y
 
 ### Installing Git and Ruby on Windows
 
-[Run Git Installer.](https://gitforwindows.org/)
+- [Run Git Installer.](https://gitforwindows.org/)
 
 - [Install Ruby 2.6.6 with Devkit.](https://github.com/oneclick/rubyinstaller2/releases/download/RubyInstaller-2.6.6-1/rubyinstaller-devkit-2.6.6-1-x64.exe)
 
