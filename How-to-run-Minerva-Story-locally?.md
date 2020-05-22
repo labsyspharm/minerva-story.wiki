@@ -10,7 +10,11 @@ Below are step-by-step instructions on how to serve Minerva Story locally from y
 
 [Run Git Installer.](https://gitforwindows.org/)
 
-[Run RubyInstaller.](https://rubyinstaller.org/) Install version 2.6.6.
+- [Install Ruby 2.6.6 with Devkit.](https://github.com/oneclick/rubyinstaller2/releases/download/RubyInstaller-2.6.6-1/rubyinstaller-devkit-2.6.6-1-x64.exe)
+
+- Run the `ridk install` step on the last stage of the Ruby Installation wizard
+
+- Open a new command prompt window and run `ridk enable`
 
 ### Installing Ruby On MacOS
 In terminal, run the following commands:
