@@ -8,8 +8,6 @@ This is the headquarters of Minerva Documentation. You will find here the source
 ***
 
 # Minerva Story
-[Video here]
-
 
 [![IMAGE ALT TEXT HERE](https://user-images.githubusercontent.com/31513137/78613583-3de3d880-783a-11ea-81fb-bd3253eb15da.png)](https://www.youtube.com/watch?v=MH3HSx_jsEg&feature=youtu.be)
 
@@ -19,7 +17,6 @@ This is the headquarters of Minerva Documentation. You will find here the source
 <!--- <img src="https://user-images.githubusercontent.com/31513137/77214214-79fe0600-6ae4-11ea-9505-f6f9962f6e7d.png" align="middle" style="border: 1px solid black" width="800px" /> --->
 
 # Minerva Author
-[Video here]
 
 <img src="https://user-images.githubusercontent.com/31513137/78613655-68359600-783a-11ea-85fa-5e653a78a811.png" align="middle" style="border: 1px solid black" width="800px" /> 
 
