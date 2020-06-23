@@ -18,6 +18,7 @@ Below are step-by-step instructions on how to serve Minerva Story locally from y
 
 ### Installing Ruby On MacOS
 In terminal, run the following commands:
+<!--
 ```
 /bin/bash -c "$(curl -fsSL https://raw.githubusercontent.com/Homebrew/install/master/install.sh)"
 ```
@@ -36,7 +37,19 @@ Then close and reopen the terminal window before running the next command.
 ```
 rvm use 2.7.0
 ```
-
+-->
+```
+/usr/bin/ruby -e "$(curl -fsSL https://raw.githubusercontent.com/Homebrew/install/master/install)"
+```
+```
+brew install ruby
+```
+```
+echo 'export PATH="/usr/local/opt/ruby/bin:$PATH"' >> ~/.bash_profile
+```
+```
+source ~/.bash_profile
+```
 # 2. Clone Minerva Story Repository
 * Clone the Minerva Story repository to your computer.
 
