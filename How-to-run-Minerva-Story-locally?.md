@@ -17,8 +17,9 @@ Below are step-by-step instructions on how to serve Minerva Story locally from y
 - Open a new command prompt window and run `ridk enable`
 
 ### Installing Ruby On MacOS
+#### Ruby installation method version #1
 In terminal, run the following commands:
-<!--
+
 ```
 /bin/bash -c "$(curl -fsSL https://raw.githubusercontent.com/Homebrew/install/master/install.sh)"
 ```
@@ -37,7 +38,9 @@ Then close and reopen the terminal window before running the next command.
 ```
 rvm use 2.7.0
 ```
--->
+
+#### Ruby installation method version #2
+In terminal, run the following commands:
 ```
 /usr/bin/ruby -e "$(curl -fsSL https://raw.githubusercontent.com/Homebrew/install/master/install)"
 ```
