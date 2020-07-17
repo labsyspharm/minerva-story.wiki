@@ -1,8 +1,8 @@
 [Home](https://github.com/labsyspharm/minerva-story/wiki)
 
-[Features](https://github.com/labsyspharm/minerva-story/wiki/Minerva-Story-Features)
-
 [Example Stories](https://github.com/labsyspharm/minerva-story/wiki/Example-Stories)
+
+[Tutorial Videos](https://github.com/labsyspharm/minerva-story/wiki/Tutorial-Videos)
 
 [Create a Minerva Story](https://github.com/labsyspharm/minerva-story/wiki/How-to-make-a-Minerva-Story%3F)
 
