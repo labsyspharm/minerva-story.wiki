@@ -1,4 +1,4 @@
-Below you will find instructional videos on using and authoring Minerva stories. Also check out the Create a Minerva Story and Deploy Minerva Story pages for written instructions.
+Below you will find instructional videos on viewing and authoring Minerva stories. Also check out the [Create a Minerva Story](https://github.com/labsyspharm/minerva-story/wiki/How-to-make-a-Minerva-Story%3F) and [Deploy Minerva Story](https://github.com/labsyspharm/minerva-story/wiki/How-to-run-Minerva-Story-locally%3F) pages for written instructions.
 
 #  
 
