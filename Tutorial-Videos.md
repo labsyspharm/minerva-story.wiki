@@ -10,7 +10,7 @@ Below you will find instructional videos on using and authoring Minerva stories.
 # Minerva Story
 
 <div align="center">
-  <a href="https://vimeo.com/438718744"><img src="https://user-images.githubusercontent.com/31513137/87883079-c2fe9200-c9d2-11ea-859d-03171d2bd2e6.png" style="border: 1px solid black" width="800px" </a>
+  <a href="https://vimeo.com/438718744"><img src="https://user-images.githubusercontent.com/31513137/87883079-c2fe9200-c9d2-11ea-859d-03171d2bd2e6.png" align="left" style="border: 1px solid black" width="800px" </a>
 </div>
 
 
