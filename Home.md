@@ -28,7 +28,7 @@ This is the headquarters of Minerva Documentation. You will find here the source
 
 Minerva follows a client-server model for delivering content. Images in OME-TIFF format are imported into Minerva Author where a user sets image settings and annotations. Minerva author then renders image pyramids and a configuration file that is read by Minerva Story to deliver the content to clients.
 
-<img src="https://user-images.githubusercontent.com/31513137/78613719-87ccbe80-783a-11ea-8fe0-22cb2aa7c929.png" align="middle" style="border: 1px solid black" />
+<img src="https://user-images.githubusercontent.com/31513137/78613719-87ccbe80-783a-11ea-8fe0-22cb2aa7c929.png" align="middle" style="border: 1px solid black" width="1000px" />
 
 
 
