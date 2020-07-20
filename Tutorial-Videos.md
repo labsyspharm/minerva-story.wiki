@@ -3,7 +3,9 @@ Below you will find instructional videos on viewing and authoring Minerva storie
 #  
 
 <div align="left">
-<iframe  title="YouTube video player" width="480" height="390" src="http://player.vimeo.com/video/438339590" frameborder="0" allowfullscreen></iframe>
+<video width="320" height="240" controls>
+  <source src="http://player.vimeo.com/video/438339590">
+</video>
 </div>
    
 #  
