@@ -4,7 +4,8 @@ Below you will find instructional videos on viewing and authoring Minerva storie
 
 <div align="left">
 <video width="320" height="240" controls>
-  <source src="http://player.vimeo.com/video/438339590">
+    <source type="video/mp4" 
+    src="https://player.vimeo.com/external/438339590">
 </video>
 </div>
    
