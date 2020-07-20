@@ -5,20 +5,24 @@ This is the headquarters of Minerva Documentation. You will find here the source
 # What is Minerva?
 **Minerva** is a suite of software tools for tissue atlases and digital pathology that enables interactive viewing and fast sharing of large image data. It comprises of **Minerva Story**, a narrative, web-based image viewer, and **Minerva Author**, a tool that lets you easily create Minerva stories.
 
+<div align="left">
+  <a href="https://vimeo.com/showcase/7365094/video/439974633"><img src="https://user-images.githubusercontent.com/31513137/87954283-25f73400-ca7a-11ea-84b4-272aaf4deddf.png" style="border: 1px solid black" </a>
+</div>
+
+
 ***
 
+<!---
 # Minerva Story
 
 [![IMAGE ALT TEXT HERE](https://user-images.githubusercontent.com/31513137/78613583-3de3d880-783a-11ea-81fb-bd3253eb15da.png)](https://www.youtube.com/watch?v=MH3HSx_jsEg&feature=youtu.be)
 
 
-
-
-<!--- <img src="https://user-images.githubusercontent.com/31513137/77214214-79fe0600-6ae4-11ea-9505-f6f9962f6e7d.png" align="middle" style="border: 1px solid black" width="800px" /> --->
-
 # Minerva Author
 
 <img src="https://user-images.githubusercontent.com/31513137/78613655-68359600-783a-11ea-85fa-5e653a78a811.png" align="middle" style="border: 1px solid black" width="800px" /> 
+
+--->
 
 # How does Minerva work?
 
