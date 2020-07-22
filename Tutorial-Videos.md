@@ -13,6 +13,8 @@ Below you will find instructional videos on viewing and authoring Minerva storie
 </div>
 
 
+
+[See all](https://vimeo.com/showcase/7365094)
 #  
 
 <div align="left">
