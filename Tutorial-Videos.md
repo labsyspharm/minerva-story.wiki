@@ -18,3 +18,10 @@ Below you will find instructional videos on viewing and authoring Minerva storie
 <div align="left">
 	  <a href="https://vimeo.com/438341665?autoplay=1" target="_blank"><img src="https://user-images.githubusercontent.com/31513137/87883085-d27ddb00-c9d2-11ea-9890-62b97c6f90eb.png" style="border: 1px solid black" width="700px"> </a>
 </div>
+
+
+#  
+
+<div align="left">
+	  <a href="https://vimeo.com/440727327" target="_blank"><img src="https://user-images.githubusercontent.com/31513137/88223841-1e7c8a00-cc36-11ea-882b-adff886e5220.png" style="border: 1px solid black" width="700px"> </a>
+</div>
