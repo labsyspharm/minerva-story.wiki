@@ -56,6 +56,8 @@ source ~/.bash_profile
 # 2. Clone Minerva Story Repository
 * Clone the Minerva Story repository to your computer.
 
+Note: if you are using Minerva Author version 1.3.0 or later, the Minerva Story repo will already be in the "out" folder within the executable folder, so you can skip step #2 and the first two bullets of step #3.
+
 First open terminal on your computer, navigate to the appropriate folder, and enter the following code. 
 
 Note: make sure this is done in a new terminal window that is separate from the terminal window you used for Minerva Author.
