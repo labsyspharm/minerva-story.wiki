@@ -21,17 +21,10 @@ Minerva Story's code is split into two repositories:
 
 Minerva Author is a javascript web application based on Openseadragon that runs locally on your computer. Using a lightweight python (flask) backend, it opens an OME TIFF file in a viewer that allows you to group channels to render together with colors and ranges per channel. You can set the name of each channel as well as the name of each channel group.
 
-Once you’ve set up renderable channel groups, you can begin to write the story. You can write a sequence of points in the story each with a name, a description, rectangular overlays, arrow overlays, and a specific view of a given channel group. Once you hit “save”, the application will output a configuration file and tiled image pyramid compatible with Minerva Story.
+Once you’ve set up renderable channel groups, you can begin to write the story. You can write a sequence of points in the story each with a name, a description, rectangular overlays, arrow overlays, and a specific view of a given channel group. Once you hit “save”, the application will output a standalone instance of Minerva Story, containing the configuration file and tiled image pyramid.
 
-# System Requirements
-
-<!---
-## Minerva Author
-* Python version XXX 
-* XX-bit processor
-* XX GB RAM
-* XX MB hard disk space
---->
+Minerva Author's source code is available in here:
+* [minerva-author](https://github.com/labsyspharm/minerva-author): Minerva Author Github repository
 
 ## Minerva Story
 You don't need to install anything yourself as Minerva Story can be edited and deployed entirely through GitHub. If you want to perform local content editing and testing or deploy to a different web host, you will need to install [Ruby](https://www.ruby-lang.org/) and follow the instructions in the README at the [minerva-story repository](https://github.com/labsyspharm/minerva-story).
