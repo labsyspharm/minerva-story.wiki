@@ -2,7 +2,7 @@
 
 > ### Current version of Minerva Story: [v1.0.0]()
 
-> ### Current version of Minerva Author: [v1.3.0]()
+> ### Current version of Minerva Author: [v1.3.0](https://github.com/labsyspharm/minerva-author/releases/latest)
 
 
  
