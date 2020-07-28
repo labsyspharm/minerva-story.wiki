@@ -15,7 +15,7 @@ The application runs only as client-side javascript in a web browser. The code i
 Minerva Story's code is split into two repositories:
 
 * [minerva-story](https://github.com/labsyspharm/minerva-story): Jekyll website template for deploying the server-side static resources.
-* [minerva-browser](https://github.com/labsyspharm/minerva-browser): The client-side JavaScript code. Also available through NPM as `minerva-story`. This has been split into its own package for reuse in other applications and websites.
+* [minerva-browser](https://github.com/labsyspharm/minerva-browser): The client-side JavaScript code. Also available through NPM as `minerva-browser`. This has been split into its own package for reuse in other applications and websites.
 
 # More on Minerva Author
 
