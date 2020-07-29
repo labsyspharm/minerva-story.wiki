@@ -14,7 +14,7 @@
 
 * [Locally](https://github.com/labsyspharm/minerva-story/wiki/How-to-run-Minerva-Story-locally%3F)
 
-* [Via GitHub]()
+* [Via GitHub](https://github.com/labsyspharm/minerva-story/wiki/Hosting-Minerva-Story-on-GitHub)
 
 [Releases and Bugs](https://github.com/labsyspharm/minerva-story/wiki/Releases-and-Bug-Fixes)
 
