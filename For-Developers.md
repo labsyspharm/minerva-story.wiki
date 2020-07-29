@@ -23,7 +23,7 @@ Minerva Author is a tool which allows users to create stories around images. It 
 
 Once you’ve set up renderable channel groups, you can begin to write the story. You can write a sequence of points in the story each with a name, a description, rectangular overlays, arrow overlays, and a specific view of a given channel group. Once you hit “save”, the application will generate a standalone instance of Minerva Story, containing the configuration file and tiled image pyramid.
 
-Minerva Author's source code is available in here:
+Minerva Author source code is available in GitHub. There is also instructions how to set up local development environment and how to run the automated test suite.
 * [minerva-author](https://github.com/labsyspharm/minerva-author): Minerva Author Github repository
 
 
