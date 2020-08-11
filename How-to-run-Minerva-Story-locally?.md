@@ -75,7 +75,7 @@ You will see a "done" message in the terminal once cloning is complete and a fol
 
 # 3. Add your story content
 
-** NOTE: If you are using Minerva Author 1.3.0 or greater, this step can be skipped.
+** NOTE: If you are using Minerva Author 1.3.0 or greater, this step can be skipped. **
 
 * Add rendered image pyramids to the repository.
 
