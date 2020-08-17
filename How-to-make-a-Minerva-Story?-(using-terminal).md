@@ -8,11 +8,9 @@ You can follow along using this [example dataset]().
 # 1. Download Minerva Author
 ## For Mac
 * Clone **[this repository](https://github.com/labsyspharm/minerva-author)** to your local computer
-* Navigate to the **src** folder
 
 ## For Windows
 * Clone **[this repository](https://github.com/labsyspharm/minerva-author)** to your local computer
-* Navigate to the **src** folder
 
 # 2. Install Minerva Author
 
@@ -24,8 +22,6 @@ pip install -r requirements.txt
 ```
 
 # 3. Run Minerva Author
-
-* Run Minerva Author by double clicking on app.py or run from terminal
 
 ```
 python src/app.py
