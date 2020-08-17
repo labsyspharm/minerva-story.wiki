@@ -14,7 +14,7 @@ Note: Minerva Author runs on Google Chrome and Firefox. It requires WebGL 2 supp
 * Download this zip file [for Windows](https://minerva-author-test.s3.us-east-2.amazonaws.com/windows_minerva_author_v1_3_0.zip)
 
 
-Click [here](https://github.com/labsyspharm/minerva-story/wiki/How-to-make-a-Minerva-Story%3F-(using-terminal)) for instructions on how to download using terminal.
+Click [here](https://github.com/labsyspharm/minerva-story/wiki/How-to-make-a-Minerva-Story%3F-(using-terminal)) for instructions on how to run from source code.
 
 # 2. Run Minerva Author
 
