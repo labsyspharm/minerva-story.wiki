@@ -9,14 +9,10 @@ You can follow along using this [example dataset]().
 ## For Mac
 * Clone **[this repository](https://github.com/labsyspharm/minerva-author)** to your local computer
 * Navigate to the **src** folder
-* Double click on **app.py** to run the executive file
-
 
 ## For Windows
 * Clone **[this repository](https://github.com/labsyspharm/minerva-author)** to your local computer
 * Navigate to the **src** folder
-* Double click on **app.py** to run the executive file
-
 
 # 2. Install Minerva Author
 
