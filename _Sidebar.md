@@ -4,6 +4,8 @@
 
 [Tutorial Videos](https://github.com/labsyspharm/minerva-story/wiki/Tutorial-Videos)
 
+[Contribution Guidelines](https://github.com/labsyspharm/minerva-story/wiki/Contribution-Guidelines)
+
 [Create a Minerva Story](https://github.com/labsyspharm/minerva-story/wiki/How-to-make-a-Minerva-Story%3F)
 
 * [Infovis Charts](https://github.com/labsyspharm/minerva-story/wiki/Infovis-Charts-Extensions)
