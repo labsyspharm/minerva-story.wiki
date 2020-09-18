@@ -18,7 +18,9 @@ After you clone your fork to your local computer, create a feature branch with a
 
 ## Reporting issues or problems with the software
 
-If you observe an issue or problem with any aspect of Minerva, please open an issue in the relevant repository. Issues with a deployment of Minerva should be opened either at [Minerva Story](https://github.com/labsyspharm/minerva-story) or [Minerva Browser](https://github.com/labsyspharm/minerva-browesr). Issues with the authoring tool should be opened either at [Minerva Author](https://github.com/labsyspharm/minerva-author) or [Minerva Author UI](https://github.com/labsyspharm/minerva-author).
+If you observe an issue or problem with any aspect of Minerva, please open an issue in the relevant repository. Issues with a deployment of Minerva Story should be opened either at [Minerva Story](https://github.com/labsyspharm/minerva-story) or [Minerva Browser](https://github.com/labsyspharm/minerva-browesr). Issues with a packaged version of Minerva Author should be opened either at [Minerva Author](https://github.com/labsyspharm/minerva-author) or [Minerva Author UI](https://github.com/labsyspharm/minerva-author).
+
+Please mention either in the title or body of your issue whether you are submitting a bug (a problem where an existing feature fails to work as expected) or a feature request (a problem where a needed feature does not exist). Please note the actual behavior of the application when you attempt to trigger the missing behavior. If you are submitting a bug request, also carefully note the steps to reproduce the issue; note whether you have observed the issue multiple times trying one or more methods to reproduce the issue. Please note the version of the Minerva Story or Minerva Author that you are using as well as your operating system and web browser. Please describe the desired behavior of the application. If you are submitting a feature request, please explain why your situation would benefit from the added feature.
 
 ## Seeking support
 
