@@ -72,11 +72,7 @@ Note: make sure this is done in a new terminal window that is separate from the 
 git clone https://github.com/labsyspharm/minerva-story.git
 ```
 
-You will see a "done" message in the terminal once cloning is complete and a folder named "minerva-story" with the following contents.
-
-<img src="https://user-images.githubusercontent.com/31513137/78614766-881a8900-783d-11ea-845c-f5816e9cebdd.png" align="middle" style="border: 1px solid black" width="800px" /> 
-
-<img src="https://user-images.githubusercontent.com/31513137/78614779-92d51e00-783d-11ea-9034-4fe80b9d98fa.png" align="middle" style="border: 1px solid black" width="800px" /> 
+You will see a "done" message in the terminal once cloning is complete and a folder named "minerva-story".
 
 # 2. Deploy
 
