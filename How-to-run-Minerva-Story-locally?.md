@@ -5,7 +5,7 @@ Now that you have authored a story using [Minerva Author](https://github.com/lab
 Below are step-by-step instructions on how to serve Minerva Story locally from your computer. Click [here]() for instructions on how to serve it as a Jekyll application from Github.
 
 # 1. Install Dependencies
-
+<!--- 
 ### Installing Git and Ruby on Windows
 
 - [Run Git Installer.](https://gitforwindows.org/)
@@ -53,7 +53,11 @@ echo 'export PATH="/usr/local/opt/ruby/bin:$PATH"' >> ~/.bash_profile
 ```
 source ~/.bash_profile
 ```
-# 2. Clone Minerva Story Repository
+-->
+
+
+
+# 1. Clone Minerva Story Repository
 * Clone the Minerva Story repository to your computer.
 
 **Note: if you are using Minerva Author version 1.3.0 or later, the Minerva Story repo will already be in the "out" folder within the executable folder, so you can skip step #2 and step #3.**
@@ -73,7 +77,7 @@ You will see a "done" message in the terminal once cloning is complete and a fol
 <img src="https://user-images.githubusercontent.com/31513137/78614779-92d51e00-783d-11ea-9034-4fe80b9d98fa.png" align="middle" style="border: 1px solid black" width="800px" /> 
 
 
-# 3. Add your story content
+# 2. Add your story content
 
 **NOTE: If you are using Minerva Author 1.3.0 or greater, step 3 can be skipped. Go directly to step 4.**
 
