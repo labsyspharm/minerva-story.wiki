@@ -4,8 +4,10 @@ Now that you have authored a story using [Minerva Author](https://github.com/lab
 
 Below are step-by-step instructions on how to serve Minerva Story locally from your computer. Click [here]() for instructions on how to serve it as a Jekyll application from Github.
 
-# 1. Install Dependencies
 <!--- 
+
+# 1. Install Dependencies
+
 ### Installing Git and Ruby on Windows
 
 - [Run Git Installer.](https://gitforwindows.org/)
