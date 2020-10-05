@@ -8,21 +8,9 @@
 
 <img width="361" src="https://user-images.githubusercontent.com/9781588/88822600-1078bd00-d192-11ea-9bba-6783c491be6b.png">
 
-## Modifying your fork
-
 - Open a new Terminal or Command Prompt.
 
     - Enter `git clone` followed by the pasted URL for your fork.
-
-- Navigate to your fork's minerva-story directory in Finder or File Explorer.
-
-    - Copy all `.md` files to your fork from a minerva-story directory output by Minerva Author.
-
-    - Copy the `_data` directory to your fork from a minerva-story directory output by Minerva Author.
-
-    - Modify the `.yaml` files in `_data` to point to image directory URLs uploaded to a hosting provider such as AWS S3.
-
-        - Each `Path` within `Images` should reference a full URL pointing to the root directory that contains the channel groups.
 
 ## Uploading your changes
 
