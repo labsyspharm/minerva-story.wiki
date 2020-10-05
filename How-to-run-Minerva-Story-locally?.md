@@ -62,7 +62,7 @@ source ~/.bash_profile
 # 1. Clone Minerva Story Repository
 * Clone the Minerva Story repository to your computer.
 
-**Note: if you are using Minerva Author version 1.3.0 or later, the Minerva Story repo will already be in the "out" folder within the executable folder, so you can skip step #2 and step #3.**
+**Note: if you are using Minerva Author version 1.3.0 or later, the Minerva Story repo will already be in the "out" folder within the executable folder, so you can skip step #1 and step #2.**
 
 First open terminal on your computer, navigate to the appropriate folder, and enter the following code. 
 
@@ -81,12 +81,11 @@ You will see a "done" message in the terminal once cloning is complete and a fol
 
 # 2. Add your story content
 
-**NOTE: If you are using Minerva Author 1.3.0 or greater, step 3 can be skipped. Go directly to step 4.**
+**NOTE: If you are using Minerva Author 1.3.0 or greater, step 2 can be skipped. Go directly to step 3.**
 
 * Add rendered image pyramids to the repository.
 
 Copy and paste the rendered image pyramids outputted by Minerva Author in the **out** folder into the **images** folder of the minerva-story repository.
-
 
 <img src="https://user-images.githubusercontent.com/31513137/78614793-9ff20d00-783d-11ea-8b14-aabc83c7f174.png" align="middle" style="border: 1px solid black" width="800px" /> 
 
