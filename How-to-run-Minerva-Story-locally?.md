@@ -132,19 +132,6 @@ Good job -- you are now ready to deploy minerva story on a local server!
 npx http-server -p 8000
 ```
 
-You will see the following in your terminal once ready:
-
-<img src="https://user-images.githubusercontent.com/31513137/78614973-2ad30780-783e-11ea-9acc-30a43c04295b.png" align="middle" style="border: 1px solid black" width="800px" /> 
-
 * Launch Minerva Story.
 
-Now it's time to launch Minerva Story in your browser! Open a browser and enter `localhost:4000` into the address bar.
-(On Minerva Author versions older than 1.3.0, the address to use will be: `localhost:4000/index_out`)
-
-<img src="https://user-images.githubusercontent.com/31513137/78614995-3a525080-783e-11ea-898f-db66fabefc7a.png" align="middle" style="border: 1px solid black" width="800px" /> 
-
-Congrats! You have now launch Minerva Story locally on your computer and should see the following screen. 
-
-<img src="https://user-images.githubusercontent.com/31513137/78615004-476f3f80-783e-11ea-8181-b05d5c752abd.png" align="middle" style="border: 1px solid black" width="800px" /> 
-
-You can keep editing the yaml file (or anything in your local minerva-story repository and the changes will be updated in the browser in real-time).
+Now it's time to launch Minerva Story in your browser! Open a browser and enter `localhost:8000` into the address bar.
