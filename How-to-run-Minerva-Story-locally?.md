@@ -62,7 +62,7 @@ source ~/.bash_profile
 # 1. Clone Minerva Story Repository
 * Clone the Minerva Story repository to your computer.
 
-**Note: if you are using Minerva Author version 1.3.0 or later, the Minerva Story repo will already be in the "out" folder within the executable folder, so you can skip step #1 and step #2.**
+**Note: if you are using Minerva Author version 1.3.0 or later, the Minerva Story repo will already be in the "out" folder within the executable folder, so you can skip step #1.**
 
 First open terminal on your computer, navigate to the appropriate folder, and enter the following code. 
 
@@ -78,52 +78,7 @@ You will see a "done" message in the terminal once cloning is complete and a fol
 
 <img src="https://user-images.githubusercontent.com/31513137/78614779-92d51e00-783d-11ea-9034-4fe80b9d98fa.png" align="middle" style="border: 1px solid black" width="800px" /> 
 
-
-# 2. Add your story content
-
-**NOTE: If you are using Minerva Author 1.3.0 or greater, step 2 can be skipped. Go directly to step 3.**
-
-* Add rendered image pyramids to the repository.
-
-Copy and paste the rendered image pyramids outputted by Minerva Author in the **out** folder into the **images** folder of the minerva-story repository.
-
-<img src="https://user-images.githubusercontent.com/31513137/78614793-9ff20d00-783d-11ea-8b14-aabc83c7f174.png" align="middle" style="border: 1px solid black" width="800px" /> 
-
-* Add your yaml file to the repository.
-
-Copy and paste the yaml file that was outputted by Minerva Author into a subfolder of the **_data** folder. You can use the existing **example** subfolder or create your own.
-
-<img src="https://user-images.githubusercontent.com/31513137/78614827-bac48180-783d-11ea-8992-232661c76686.png" align="middle" style="border: 1px solid black" width="800px" /> 
-
-Note you can rename the yaml file and out folder as you wish as long as you adjust for the changes in the subsequent steps.
-
-* Edit the yaml file to indicate the location of the rendered image pyramids. 
-
-Begin by opening the yaml file in a text editor such as Visual Studio Code, TeXShop, etc. Here, it is opened using Visual Studio Code. Then, change the "Path" of the images to the relative path to the directory in your local repository where the rendered image pyramids, or the **out** folder, is located.
-
-<img src="https://user-images.githubusercontent.com/31513137/78614891-e9daf300-783d-11ea-9c4f-7675f4d5673a.png" align="middle" style="border: 1px solid black" width="800px" /> 
-
-
-* Add an index file to the repository.
-
-Start by making a copy of the **index.md** file and renaming it to match your data. Here, it has been renamed as index_out.md.
-
-<img src="https://user-images.githubusercontent.com/31513137/78614911-f8290f00-783d-11ea-89fa-56b463566525.png" align="middle" style="border: 1px solid black" width="800px" /> 
-
-Then, open your new index file in a text editor.
-
-
-Set the "paper" to the name of the subfolder of _data, in this case the **example** folder, containing your yaml file.
-
-
-Set the "figure" to the name of your yaml file without the file extension.
-
-<img src="https://user-images.githubusercontent.com/31513137/78614951-1727a100-783e-11ea-8323-cee050bbbf7e.png" align="middle" style="border: 1px solid black" width="800px" /> 
-
-Good job -- you are now ready to deploy minerva story on a local server!
-
-
-# 3. Deploy
+# 2. Deploy
 
 * Run development server for Minerva Story by entering the following code into the terminal
 
