@@ -2,7 +2,7 @@
 
 [Example Stories](https://github.com/labsyspharm/minerva-story/wiki/Example-Stories)
 
-[Tutorial Videos](https://github.com/labsyspharm/minerva-story/wiki/Tutorial-Videos)
+<!-- [Tutorial Videos](https://github.com/labsyspharm/minerva-story/wiki/Tutorial-Videos) -->
 
 [Contribution Guidelines](https://github.com/labsyspharm/minerva-story/wiki/Contribution-Guidelines)
 
