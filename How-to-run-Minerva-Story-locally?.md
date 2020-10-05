@@ -124,21 +124,12 @@ Set the "figure" to the name of your yaml file without the file extension.
 Good job -- you are now ready to deploy minerva story on a local server!
 
 
-# 4. Deploy
-
-## Install Jekyll and Bundler
-
-In terminal, navigate to the **minerva-story** folder and install  jekyll and bundler using the following code:
-
-```
-gem install jekyll bundler
-bundle install
-```
+# 3. Deploy
 
 * Run development server for Minerva Story by entering the following code into the terminal
 
 ```
-bundle exec jekyll serve
+npx http-server -p 8000
 ```
 
 You will see the following in your terminal once ready:
