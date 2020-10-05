@@ -109,7 +109,7 @@ Add as many waypoints as you would like. You can change the zoom, pan, and add a
 <img src="https://user-images.githubusercontent.com/31513137/80246929-3ba3bb80-863b-11ea-88ee-f6ed44ef6ca9.png" align="middle" style="border: 1px solid black" width="600px" /> 
 
 Once you have created all desired channel groups and completed authoring the waypoints, click the save button. You will see the load bar reach 100% once it is done saving. 
-
+<!---
 <img src="https://user-images.githubusercontent.com/31513137/80247105-86bdce80-863b-11ea-9aae-d1df59dc5b03.png" align="middle" style="border: 1px solid black" width="600px" /> 
 
 This will output:
@@ -120,6 +120,7 @@ This will output:
 
 
 Congrats - you have now authored your first story! These outputs from Minerva Author will become the inputs to Minerva Story. To render your story, see [instructions on how to run Minerva Story](https://github.com/labsyspharm/minerva-story/wiki/How-to-run-Minerva-Story-locally%3F).
+--->
 
 <!---
 # System Requirements
