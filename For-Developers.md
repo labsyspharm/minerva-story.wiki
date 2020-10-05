@@ -10,11 +10,11 @@ Minerva Story is a Javascript web application based on Openseadragon viewer. In 
 
 Minerva Story is designed for large-scale microscopy images. It is specifically targeted towards multichannel microsocpy images where there are more image channels than can be rendered simultaneously to the screen. Each point in a story corresponds to a rendered group of channels overlaid with one or more segmentation masks.
 
-The application runs only as client-side Javascript in a web browser. The web page is built as a Jekyll application to allow convenient binding of the configuration files and serving from GitHub Pages. The images must be served as a tiled image pyramid from an external web host such as a public bucket on AWS S3.
+The application runs only as client-side Javascript in a web browser. The images must be served as a tiled image pyramid from an external web host such as a public bucket on AWS S3.
 
 Minerva Story's code is split into two repositories:
 
-* [minerva-story](https://github.com/labsyspharm/minerva-story): Jekyll website template for deploying the server-side static resources.
+* [minerva-story](https://github.com/labsyspharm/minerva-story): website template for deploying the server-side static resources.
 * [minerva-browser](https://github.com/labsyspharm/minerva-browser): The client-side JavaScript code. Also available through NPM as `minerva-browser`. This has been split into its own package for reuse in other applications and websites.
 
 # More on Minerva Author
