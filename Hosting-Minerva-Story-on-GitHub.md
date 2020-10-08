@@ -1,30 +1,48 @@
-## Forking Minerva Story
+## Creating a Github repo
 
-- Click the "Fork" button in the upper-right corner of [Minerva Story's Github Page](https://github.com/labsyspharm/minerva-story).
+- Navigate to [github.com/new](https://github.com/new)
 
-- On the main page for your fork:
-    - Click the green "Code" button.
-    - Then copy the URL for your fork.
+    - Fill out the Repository name
 
-<img width="361" src="https://user-images.githubusercontent.com/9781588/88822600-1078bd00-d192-11ea-9bba-6783c491be6b.png">
+    - Click "Create repository"
 
-- Open a new Terminal or Command Prompt.
+![quick_setup](https://user-images.githubusercontent.com/9781588/95468724-cd368980-094c-11eb-81aa-bfa50419b433.png)
 
-    - Enter `git clone` followed by the pasted URL for your fork.
+- In the new repository, click the "Clipboard" icon to copy the URL to your repository.
+
+## Connect your Github repo
+
+- Open a terminal or command prompt to the Minerva Story folder output by Minerva Author.
+
+  - The folder should have the following contents:
+
+```
+bundle.js       exhibit.json    images          index.html
+```
+
+  -  In the terminal or command prompt, enter the following commands (replace YOUR_URL with the copied URL from the previous step):
+
+```
+git init
+git remote add origin YOUR_URL
+git add -A
+git commit -m 'initial commit'
+git push --set-upstream origin master
+```
 
 ## Uploading your changes
 
-- In the Terminal or Command Prompt type `cd minerva-story` to navigate to your fork's directory.
+- Open a Terminal or Command Prompt navigated to your Minerva Story directory.
 
     - Type `git add -A` to add new files to the Git Staging area.
 
-    - Type `git commit -m "update md and yaml"` (you may use your own message instead of "update md and yaml").
+    - Type `git commit -m "custom message"` with any "custom message".
 
     - Type `git push` to upload your files to your fork on Github.
 
 ## Activating GitHub Pages
 
-- In a web browser, navigate to the main page of your fork.
+- In a web browser, navigate to your Github repository.
 
     - Click the "Settings" tab.
 
