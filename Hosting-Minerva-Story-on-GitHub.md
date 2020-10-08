@@ -1,4 +1,4 @@
-## Creating a Github repo
+# Creating a Github repo
 
 - Navigate to [github.com/new](https://github.com/new)
 
@@ -10,8 +10,21 @@
 
 - In the new repository, click the "Clipboard" icon to copy the URL to your repository.
 
-## Connect your Github repo
+# Updating your Github repo
 
+Follow either Option #1 or Option #2
+
+### Option #1 (Drag and Drop)
+
+- Click the "uploading an existing file" link under Quick Setup in your new repository.
+
+![drag_files_here](https://user-images.githubusercontent.com/9781588/95474422-14277d80-0953-11eb-9c82-8e5f887c8e4a.png)
+
+- Drag files from your Minerva Story folder output by Minerva Author.
+
+  - Click "Commit changes"
+
+### Option #2 (Command Line)
 - Open a terminal or command prompt to the Minerva Story folder output by Minerva Author.
 
   - The folder should have the following contents:
@@ -27,12 +40,10 @@ git init
 git remote add origin YOUR_URL
 git add -A
 git commit -m 'initial commit'
-git push --set-upstream origin master
+git push --set-upstream origin main
 ```
 
-## Uploading your changes
-
-- Open a Terminal or Command Prompt navigated to your Minerva Story directory.
+- After you change files in your minerva story directory, run the following commands:
 
     - Type `git add -A` to add new files to the Git Staging area.
 
@@ -40,7 +51,7 @@ git push --set-upstream origin master
 
     - Type `git push` to upload your files to your fork on Github.
 
-## Activating GitHub Pages
+# Activating GitHub Pages
 
 - In a web browser, navigate to your Github repository.
 
@@ -50,6 +61,6 @@ git push --set-upstream origin master
 
     - Click the "None" dropdown under the Source subsection.
 
-    - Select the "master" branch to publish to Github pages.
+    - Select the "main" branch to publish to Github pages.
 
 <img width="956" src="https://user-images.githubusercontent.com/9781588/88827170-99462780-d197-11ea-93aa-6f4f56db1ac8.png">
