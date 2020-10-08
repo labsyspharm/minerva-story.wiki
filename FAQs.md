@@ -32,15 +32,11 @@ Yes.
 
 Yes.
 
-**9. How do I cite Minerva?**
-
-_Coming soon._
-
-**10. Where can I store my images?**
+**9. Where can I store my images?**
 
 We recommend a cloud based storage space such as Amazon Web Services S3.
 
-**11. I am interested in developing Minerva. Who do I contact?**
+**10. I am interested in developing Minerva. Who do I contact?**
 
 Contact PI: Peter Sorger, PhD peter_sorger@hms.harvard.edu
 
