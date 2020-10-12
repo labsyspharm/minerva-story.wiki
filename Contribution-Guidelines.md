@@ -5,7 +5,7 @@ We welcome those wishing to be a part of Minerva development to fork any of the 
 - [Minerva Story](https://github.com/labsyspharm/minerva-story)
   - for custom deployments of a minerva story website
   - for changes to the template for deploying a minerva story website
-- [Minerva Browser](https://github.com/labsyspharm/minerva-browesr)
+- [Minerva Browser](https://github.com/labsyspharm/minerva-browser)
   - for changes to the state and display logic of minerva story
 
 - [Minerva Author](https://github.com/labsyspharm/minerva-author)
