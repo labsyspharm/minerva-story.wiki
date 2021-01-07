@@ -17,7 +17,7 @@ cd minerva-author
 
 
 ```
-conda create --name author python=3.6
+conda create --name author python=3.8
 
 pip install -r requirements.txt
 ```
