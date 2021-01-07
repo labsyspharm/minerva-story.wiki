@@ -6,10 +6,7 @@ You can follow along using this [example dataset]().
 
 
 # 1. Download Minerva Author
-## For Mac
-* Clone **[this repository](https://github.com/labsyspharm/minerva-author)** to your local computer
 
-## For Windows
 * Clone **[this repository](https://github.com/labsyspharm/minerva-author)** to your local computer
 
 # 2. Install Minerva Author
