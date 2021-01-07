@@ -7,7 +7,11 @@ You can follow along using this [example dataset]().
 
 # 1. Download Minerva Author
 
-* Clone **[this repository](https://github.com/labsyspharm/minerva-author)** to your local computer
+* Clone **[minerva author](https://github.com/labsyspharm/minerva-author)** to your local computer:
+```
+git clone https://github.com/labsyspharm/minerva-author.git
+cd minerva-author
+```
 
 # 2. Install Minerva Author
 
