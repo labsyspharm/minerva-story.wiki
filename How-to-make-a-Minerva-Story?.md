@@ -15,10 +15,10 @@ Note: Minerva Author runs on Google Chrome and Firefox. It requires WebGL 2 supp
 # 1. Download Minerva Author 
 
 ### Mac
-* Download this zip file [for MacOS](https://github.com/labsyspharm/minerva-author/releases/download/v1.4.2/minerva_author_v1_4_2_macos.zip)
+* Download this zip file [for MacOS](https://github.com/labsyspharm/minerva-author/releases/download/v1.4.3/minerva_author_v1_4_3_macos.zip)
 
 ### Windows
-* Download this zip file [for Windows](https://github.com/labsyspharm/minerva-author/releases/download/v1.4.2/minerva_author_v1_4_2_windows.zip)
+* Download this zip file [for Windows](https://github.com/labsyspharm/minerva-author/releases/download/v1.4.3/minerva_author_v1_4_3_windows.zip)
 
 
 Click [here](https://github.com/labsyspharm/minerva-story/wiki/How-to-run-Minerva-Author%3F-(from-source-code)) for instructions on how to run from source code.
