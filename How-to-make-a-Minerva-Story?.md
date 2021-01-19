@@ -6,6 +6,8 @@ You can follow along using this [example dataset](https://github.com/labsyspharm
 
 Note: Minerva Author runs on Google Chrome and Firefox. It requires WebGL 2 support and thus will not run in Safari or Internet Explorer.
 
+Once you have created a Minerva Story, you can manually edit the exhibit json file, which follows [this schema](https://labsyspharm.github.io/minerva-story/json-schema/exhibit/build/).
+
 #  
 
 <div align="left">
