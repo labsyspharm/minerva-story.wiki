@@ -2,7 +2,7 @@
 
 Below are step-by-step instructions on how to download, install, and get started using Minerva Author. 
 
-You can follow along using this [example dataset](https://github.com/labsyspharm/minerva-story/wiki/Example-Dataset).
+You can follow along using this [example dataset](https://github.com/labsyspharm/minerva-story/wiki/Example-Dataset). When loading your own OME-TIFF files, ensure that the image channels are stored as unsigned 8-bit integers or unsigned 16-bit integers, as output by the [MCMicro pipeline](https://labsyspharm.github.io/mcmicro/running-mcmicro.html#running-mcmicro).
 
 Note: Minerva Author runs on Google Chrome and Firefox. It requires WebGL 2 support and thus will not run in Safari or Internet Explorer.
 
