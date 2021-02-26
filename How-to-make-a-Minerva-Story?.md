@@ -47,7 +47,7 @@ If the program does not automatically launch, then open a browser and enter `loc
 
 This is the image you wish to create a Minerva Story for. It must be in OME-TIFF file format. Future releases of Minerva may accommodate other image file standards.
 
-Alternatively, if you have already started authoring a story want to return to it, select the dat file from the previous session.
+Alternatively, if you have already started authoring a story want to return to it, select the top-level .json file saved from the previous session.
 
 * Enter the file path to a list of channel names
 
