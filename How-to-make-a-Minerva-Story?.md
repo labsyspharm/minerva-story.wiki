@@ -104,14 +104,14 @@ Now it's time to add narrative text and annotate the image. Select the "Edit Sto
 
 
 ### Start by selecting the channel group you want displayed at this waypoint.
-<img src="https://user-images.githubusercontent.com/9781588/110496682-bd6dcd80-80c3-11eb-960a-f7e468a02078.png" align="middle" style="border: 1px solid black" width="800px" /> 
+<img src="https://user-images.githubusercontent.com/9781588/110497942-e478cf00-80c4-11eb-8dbe-9b3cd8682be6.png" align="middle" style="border: 1px solid black" width="800px" /> 
 
 ### Then enter the title and narrative description for the waypoint.
 <img src="https://user-images.githubusercontent.com/9781588/110496681-bcd53700-80c3-11eb-95b3-3923aeff347f.png" align="middle" style="border: 1px solid black" width="800px" /> 
 
 ### Add as many waypoints as you would like. You can change the zoom, pan, and add annotations such as boxes and arrows to the image.
 
-<img src="https://user-images.githubusercontent.com/9781588/110496682-bd6dcd80-80c3-11eb-960a-f7e468a02078.png" align="middle" style="border: 1px solid black" width="800px" /> 
+<img src="https://user-images.githubusercontent.com/9781588/110497718-b5faf400-80c4-11eb-98c9-48a93fbaac01.png" align="middle" style="border: 1px solid black" width="800px" /> 
 
 ---
 
