@@ -103,19 +103,21 @@ Now it's time to add narrative text and annotate the image. Select the "Edit Sto
 
 
 
-Start by selecting the channel group you want displayed at this waypoint.
-<img src="https://user-images.githubusercontent.com/31513137/80246795-04350f00-863b-11ea-9d56-6d174752a5e3.png" align="middle" style="border: 1px solid black" width="600px" /> 
+### Start by selecting the channel group you want displayed at this waypoint.
+<img src="https://user-images.githubusercontent.com/9781588/110496682-bd6dcd80-80c3-11eb-960a-f7e468a02078.png" align="middle" style="border: 1px solid black" width="800px" /> 
 
-Then enter the title and narrative description for the waypoint.
-<img src="https://user-images.githubusercontent.com/31513137/80246856-1c0c9300-863b-11ea-8428-60b4a35470e9.png" align="middle" style="border: 1px solid black" width="600px" /> 
+### Then enter the title and narrative description for the waypoint.
+<img src="https://user-images.githubusercontent.com/9781588/110496681-bcd53700-80c3-11eb-95b3-3923aeff347f.png" align="middle" style="border: 1px solid black" width="800px" /> 
 
-Add as many waypoints as you would like. You can change the zoom, pan, and add annotations such as boxes and arrows to the image.
+### Add as many waypoints as you would like. You can change the zoom, pan, and add annotations such as boxes and arrows to the image.
 
-<img src="https://user-images.githubusercontent.com/31513137/80246929-3ba3bb80-863b-11ea-88ee-f6ed44ef6ca9.png" align="middle" style="border: 1px solid black" width="600px" /> 
+<img src="https://user-images.githubusercontent.com/31513137/80246929-3ba3bb80-863b-11ea-88ee-f6ed44ef6ca9.png" align="middle" style="border: 1px solid black" width="800px" /> 
 
-Once you have created all desired channel groups and completed authoring the waypoints, click the save button. You will see the load bar reach 100% once it is done saving. 
+Periodically while writing your story, you'll want to click the "Save" button to write your story's progress to a file that can later be reopened in Minerva Author to continue writing your story. Once you have created all desired channel groups and completed authoring the waypoints, click the "Publish" button. You will see the load bar reach 100% once it is done saving. 
+
+
 <!---
-<img src="https://user-images.githubusercontent.com/31513137/80247105-86bdce80-863b-11ea-9aae-d1df59dc5b03.png" align="middle" style="border: 1px solid black" width="600px" /> 
+<img src="https://user-images.githubusercontent.com/9781588/110496682-bd6dcd80-80c3-11eb-960a-f7e468a02078.png" align="middle" style="border: 1px solid black" width="800px" /> 
 
 This will output:
 1) A folder with a subfolder for each channel group containing image pyramids (tiles saved at multiple resolutions). These image pyramids are displayed in Minerva Story and the pyramid format allows for fast rendering on the web.
