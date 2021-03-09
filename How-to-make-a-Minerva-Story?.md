@@ -80,11 +80,11 @@ A channel group is a predefined group of image channels and rendering settings (
 
 Click the "Add Group" button and enter a name for the channel group.
 
-<img src="https://user-images.githubusercontent.com/9781588/110492383-205d6580-80c0-11eb-8159-2b39cb12f02e.png" align="middle" style="border: 1px solid black" width="600px" /> 
+<img src="https://user-images.githubusercontent.com/9781588/110492383-205d6580-80c0-11eb-8159-2b39cb12f02e.png" align="middle" style="border: 1px solid black" width="800px" /> 
 
 Then, select the channels you want to assign to the channel group.
 
-<img src="https://user-images.githubusercontent.com/9781588/110492550-4be05000-80c0-11eb-981b-15f1e127ab84.png" align="middle" style="border: 1px solid black" width="600px" /> 
+<img src="https://user-images.githubusercontent.com/9781588/110492550-4be05000-80c0-11eb-981b-15f1e127ab84.png" align="middle" style="border: 1px solid black" width="800px" /> 
 
 Next, change the color for each channel.
 
