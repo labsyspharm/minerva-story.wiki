@@ -111,6 +111,12 @@ Now it's time to add narrative text and annotate the image. Select the "Edit Sto
 
 ### Add as many waypoints as you would like. You can change the zoom, pan, and add annotations such as boxes and arrows to the image.
 
+- Click the small white "arrow" icon on the right of the control pane to create an arrow.
+    - Then click anywhere on the image to place an arrow.
+    - Click the name of the arrow at the bottom of the control pane to rename or rotate the arrow.
+- Click the small white "crosshairs" icon on the right of the control pane to make a rectangular overlay.
+    - Then click and drag anywhere on the image to place an overlay.
+
 <img src="https://user-images.githubusercontent.com/9781588/110498441-53562800-80c5-11eb-9225-4e5a46808688.png" align="middle" style="border: 1px solid black" width="800px" /> 
 
 ---
