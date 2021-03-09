@@ -58,7 +58,7 @@ This file must be a .csv with the following format: [example](https://github.com
 
 Note: The duration of this step scales with size of OME-TIFF file.
 
-<img src="https://user-images.githubusercontent.com/31513137/80243351-16ac4a00-8635-11ea-852e-bed8eccc13a5.png" align="middle" style="border: 1px solid black" width="600px" /> 
+<img src="hhttps://user-images.githubusercontent.com/9781588/110489394-5c42fb80-80bd-11eb-8929-e0c1f4a62bbf.png" align="middle" style="border: 1px solid black" width="600px" /> 
 
 
 
