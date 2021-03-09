@@ -63,7 +63,7 @@ Note: The duration of this step scales with size of OME-TIFF file.
 
 # 4. Start Authoring!
 
-* Enter sample info.
+## 4.1 Enter sample info.
 
 ### Begin by giving your sample a title and a description. 
 
@@ -74,7 +74,7 @@ Note: The duration of this step scales with size of OME-TIFF file.
 <img src="https://user-images.githubusercontent.com/31513137/80245108-16617e00-8638-11ea-8145-c34a31358080.png" align="middle" style="border: 1px solid black" width="600px" /> 
 
 
-* Create channel groups
+## 4.2 Create channel groups
 
 A channel group is a predefined group of image channels and rendering settings (color, contrast, etc.) that will be displayed at each waypoint of the Minerva story and that the users can toggle between.
 
@@ -96,7 +96,7 @@ A channel group is a predefined group of image channels and rendering settings (
 
 Create as many channel groups as you would like. You can always come back to this tab to add more.
 
-* Create waypoints
+## 4.3 Create waypoints
 
 Now it's time to add narrative text and annotate the image. Select the "Edit Story" tab.
 
