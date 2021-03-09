@@ -65,11 +65,11 @@ Note: The duration of this step scales with size of OME-TIFF file.
 
 * Enter sample info.
 
-Begin by giving your sample a title and a description. 
+### Begin by giving your sample a title and a description. 
 
 <img src="https://user-images.githubusercontent.com/9781588/110490758-9fea3500-80be-11eb-98dd-332d1c894d8b.png" align="middle" style="border: 1px solid black" width="600px" /> 
 
-This information will be displayed in the table of contents page in the Minerva Story.
+### This information will be displayed in the table of contents page in the Minerva Story.
 
 <img src="https://user-images.githubusercontent.com/31513137/80245108-16617e00-8638-11ea-8145-c34a31358080.png" align="middle" style="border: 1px solid black" width="600px" /> 
 
@@ -78,19 +78,19 @@ This information will be displayed in the table of contents page in the Minerva 
 
 A channel group is a predefined group of image channels and rendering settings (color, contrast, etc.) that will be displayed at each waypoint of the Minerva story and that the users can toggle between.
 
-Click the "Add Group" button and enter a name for the channel group.
+### Click the "Add Group" button and enter a name for the channel group.
 
 <img src="https://user-images.githubusercontent.com/9781588/110492383-205d6580-80c0-11eb-8159-2b39cb12f02e.png" align="middle" style="border: 1px solid black" width="800px" /> 
 
-Then, select the channels you want to assign to the channel group.
+### Then, select the channels you want to assign to the channel group.
 
 <img src="https://user-images.githubusercontent.com/9781588/110492550-4be05000-80c0-11eb-981b-15f1e127ab84.png" align="middle" style="border: 1px solid black" width="800px" /> 
 
-Next, change the color for each channel.
+### Next, change the color for each channel.
 
 <img src="https://user-images.githubusercontent.com/9781588/110493613-c90bc500-80c0-11eb-87b9-2b97f83e59e5.png" align="middle" style="border: 1px solid black" width="800px" /> 
 
-Finish by adjusting the channel contrast using the slide bar.
+### Finish by adjusting the channel contrast using the slide bar.
 
 <img src="https://user-images.githubusercontent.com/9781588/110493617-ca3cf200-80c0-11eb-9229-768c4da8783e.png" align="middle" style="border: 1px solid black" width="800px" /> 
 
