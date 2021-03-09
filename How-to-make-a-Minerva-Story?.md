@@ -35,10 +35,9 @@ This will open a terminal on your computer and begin running the program
 
 It will also launch the program on your browser
 
-<img src="https://user-images.githubusercontent.com/31513137/80242843-08a9f980-8634-11ea-9142-cc86f582d0da.png" align="middle" style="border: 1px solid black" width="600px" /> 
+<img src="https://user-images.githubusercontent.com/9781588/110488281-54cf2280-80bc-11eb-978b-3c6f660b3ba8.png" align="middle" style="border: 1px solid black" width="600px" /> 
 
 If the program does not automatically launch, then open a browser and enter `localhost:2020` into the address bar
-<img src="https://user-images.githubusercontent.com/31513137/78614082-98316900-783b-11ea-89f3-7bc8fbbbb0d1.png" align="middle" style="border: 1px solid black" width="600px" /> 
 
 
 # 3. Import Data
