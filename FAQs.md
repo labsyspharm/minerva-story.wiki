@@ -6,7 +6,7 @@ Minerva Story is the browser that let's you view and share stories. Minerva Auth
 
 **2. What image formats are supported by Minerva?**
 
-Any image (single-channel, multi-channel, fluorescence, brightfield, etc.) in standard OME-TIFF format is supported by Minerva. Future releases may accommodate other standard file formats.
+Any image (single-channel, multi-channel, fluorescence, brightfield, etc.) in 16-bit or 8-bit OME-TIFF format is supported for import into Minerva. For segmentation masks, Minerva Author also supports the import of 32-bit TIFF or OME-TIFF files.
 
 **3. I'm not a programmer. Can I create a Minerva Story?**
 
