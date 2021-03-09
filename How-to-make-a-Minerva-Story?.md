@@ -67,7 +67,7 @@ Note: The duration of this step scales with size of OME-TIFF file.
 
 Begin by giving your sample a title and a description. 
 
-<img src="https://user-images.githubusercontent.com/31513137/80244410-dcdc4300-8636-11ea-9f9c-06599fe4b5cc.png" align="middle" style="border: 1px solid black" width="600px" /> 
+<img src="https://user-images.githubusercontent.com/9781588/110490758-9fea3500-80be-11eb-98dd-332d1c894d8b.png" align="middle" style="border: 1px solid black" width="600px" /> 
 
 This information will be displayed in the table of contents page in the Minerva Story.
 
