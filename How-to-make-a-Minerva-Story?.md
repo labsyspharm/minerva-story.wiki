@@ -111,7 +111,7 @@ Now it's time to add narrative text and annotate the image. Select the "Edit Sto
 
 ### Add as many waypoints as you would like. You can change the zoom, pan, and add annotations such as boxes and arrows to the image.
 
-<img src="https://user-images.githubusercontent.com/31513137/80246929-3ba3bb80-863b-11ea-88ee-f6ed44ef6ca9.png" align="middle" style="border: 1px solid black" width="800px" /> 
+<img src="https://user-images.githubusercontent.com/9781588/110496682-bd6dcd80-80c3-11eb-960a-f7e468a02078.png" align="middle" style="border: 1px solid black" width="800px" /> 
 
 Periodically while writing your story, you'll want to click the "Save" button to write your story's progress to a file that can later be reopened in Minerva Author to continue writing your story. Once you have created all desired channel groups and completed authoring the waypoints, click the "Publish" button. You will see the load bar reach 100% once it is done saving. 
 
