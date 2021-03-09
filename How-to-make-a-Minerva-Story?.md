@@ -88,11 +88,11 @@ Then, select the channels you want to assign to the channel group.
 
 Next, change the color for each channel.
 
-<img src="https://user-images.githubusercontent.com/31513137/80246583-a4d6ff00-863a-11ea-8184-b857e9befe73.png" align="middle" style="border: 1px solid black" width="600px" /> 
+<img src="https://user-images.githubusercontent.com/9781588/110493613-c90bc500-80c0-11eb-87b9-2b97f83e59e5.png" align="middle" style="border: 1px solid black" width="800px" /> 
 
 Finish by adjusting the channel contrast using the slide bar.
 
-<img src="https://user-images.githubusercontent.com/31513137/80246667-c89a4500-863a-11ea-9b08-35ab1c11b9ef.png" align="middle" style="border: 1px solid black" width="600px" /> 
+<img src="https://user-images.githubusercontent.com/9781588/110493617-ca3cf200-80c0-11eb-9229-768c4da8783e.png" align="middle" style="border: 1px solid black" width="800px" /> 
 
 Create as many channel groups as you would like. You can always come back to this tab to add more.
 
