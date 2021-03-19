@@ -123,6 +123,24 @@ Now it's time to add narrative text and annotate the image. Select the "Edit Sto
 
 Periodically while writing your story, you'll want to click the "Save" button to write your story's progress to a file that can later be reopened in Minerva Author to continue writing your story. Once you have created all desired channel groups and completed authoring the waypoints, click the "Publish" button to export a Minerva Story that's ready to serve publicly. You will see the load bar reach 100% once it is done saving. 
 
+## 4.4 import data visualizations
+
+### Add scatter plots
+
+You should have a CSV file available with the following headings:
+
+| clust_ID | X_position | Y_position | **  | *** |
+|----------|------------|------------|-----|-----|
+| ...      | ...        | ...        | ... | ... |
+| ...      | ...        | ...        | ... | ... |
+
+Each row should represent a specific cell, with the `clust_ID` column set to a positive whole number identifying the cluster assigned to each cell. The `X_position` and `Y_position` should give the position of each cell in image pixels.
+
+The column labels `**` and `***` should be replaced with the columns for the X axis and Y axis of your scatterplot. For the example below, `**` is `KERATIN` and `***` is `CD45`.
+
+![Scatterplot](https://user-images.githubusercontent.com/9781588/111822148-d0e61900-88b9-11eb-9cd1-8c3a19f50c61.png)
+
+For the above example, the only values in the `clust_ID` column are 1,2,3, or 4. Using the Minerva Author UI, it is possible to assign names and colors to each of the four clusters. The above example produces the below scatterplot when paired with the scatterplot.csv from the [Example Dataset](https://github.com/labsyspharm/minerva-story/wiki/Example-Dataset) page.
 
 <!---
 <img src="https://user-images.githubusercontent.com/9781588/110496682-bd6dcd80-80c3-11eb-960a-f7e468a02078.png" align="middle" style="border: 1px solid black" width="800px" /> 
