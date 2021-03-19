@@ -9,7 +9,7 @@ https://www.synapse.org/#!Synapse:syn21815856/files/
 
 ## Example Infovis scatterplot
 
-Download [scatterplot.csv](https://gist.githubusercontent.com/thejohnhoffer/f08eac0a9e15ad50eeb21f84276c93e4/raw/scatterplot.csv!
+Download [scatterplot.csv](https://gist.githubusercontent.com/thejohnhoffer/f08eac0a9e15ad50eeb21f84276c93e4/raw/scatterplot.csv)!
 
 ## Read More
 This example dataset is described in the following publications. Check them out to learn more about this data.
