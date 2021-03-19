@@ -134,15 +134,30 @@ You should have a CSV file available with the following headings:
 | ...      | ...        | ...        | ... | ... |
 | ...      | ...        | ...        | ... | ... |
 
-Each row should represent a specific cell, with the `clust_ID` column set to a positive whole number identifying the cluster assigned to each cell. The `X_position` and `Y_position` should give the position of each cell in image pixels.
+Each row should represent a specific cell, with the `clust_ID` column set to a positive whole number identifying the cluster assigned to each cell. The `X_position` and `Y_position` should give the position of each cell in image pixels. The remaining two columns should contain positive numerical values in each row, as they will form the X and Y position of your scatterplot.
 
-The column labels `**` and `***` should be replaced with the columns for the X axis and Y axis of your scatterplot. For the example below, `**` is `KERATIN` and `***` is `CD45`.
+The column headings `**` and `***` should be replaced with the labels for the X axis and Y axis of your scatterplot. For the below example, `**` is `KERATIN` and `***` is `CD45`.
 
 ![Scatterplot](https://user-images.githubusercontent.com/9781588/111822148-d0e61900-88b9-11eb-9cd1-8c3a19f50c61.png)
 
-For the above example, the only values in the `clust_ID` column are 1,2,3, or 4. Using the Minerva Author UI, it is possible to assign names and colors to each of the four clusters. The above example produces the below scatterplot when paired with the [`scatterplot.csv`](https://gist.githubusercontent.com/thejohnhoffer/f08eac0a9e15ad50eeb21f84276c93e4/raw/scatterplot.csv) from the [Example Dataset](https://github.com/labsyspharm/minerva-story/wiki/Example-Dataset) page.
+For the above example, the only values in the `clust_ID` column are 1,2,3, or 4. Using the Minerva Author UI, it is possible to assign names and colors to each of the four clusters. The above example produces the below scatterplot in Minerva Story when paired with the [`scatterplot.csv`](https://gist.githubusercontent.com/thejohnhoffer/f08eac0a9e15ad50eeb21f84276c93e4/raw/scatterplot.csv) from the [Example Dataset](https://github.com/labsyspharm/minerva-story/wiki/Example-Dataset) page.
 
 ![Scatterplot output](https://user-images.githubusercontent.com/9781588/111824750-faed0a80-88bc-11eb-9ae7-f248db3500f9.png)
+
+### Add matrix plots (heatmaps)
+
+You should have a CSV file available where the first heading is `ClustName`:
+| ClustName | **  | *** | **** | ***** | ****** |
+|-----------|-----|-----|------|-------|--------|
+| ...       | ... | ... | ...  | ...   | ...    |
+| ...       | ... | ... | ...  | ...   | ...    |
+| ...       | ... | ... | ...  | ...   | ...    |
+
+The number of additional headings marked `**`, `***`, ... `******` determines the number of columns in your matrix plot. Typically, the headings should match marker names in your dataset. The number of rows in the CSV file determines the number of rows in your matrix plot. Typically, the names in the `ClustName` column should match clusters of cells in your dataset. The remaining values should be numerical averages of marker intensity for each given cluster. The below example shows the matrix plot UI in Minerva Author and the output in Minerva Story when paired with the [`matrix.csv`](https://gist.githubusercontent.com/thejohnhoffer/f08eac0a9e15ad50eeb21f84276c93e4/raw/matrix.csv) from the [Example Dataset](https://github.com/labsyspharm/minerva-story/wiki/Example-Dataset) page.
+
+| Minerva Author | Minerva Story  |
+|-----------|-----|
+| ![Matrix](https://user-images.githubusercontent.com/9781588/111826503-21ac4080-88bf-11eb-99f7-f70a21bcadd0.png) | ![Matrix output](https://user-images.githubusercontent.com/9781588/111827106-e3635100-88bf-11eb-88c4-c8f9ef8dd0d0.png) |
 
 
 <!---
