@@ -133,6 +133,7 @@ You should have a CSV file available with the following headings:
 |----------|------------|------------|-----|-----|
 | ...      | ...        | ...        | ... | ... |
 | ...      | ...        | ...        | ... | ... |
+| ...      | ...        | ...        | ... | ... |
 
 Each row should represent a specific cell, with the `clust_ID` column set to a positive whole number identifying the cluster assigned to each cell. The `X_position` and `Y_position` should give the position of each cell in image pixels. The remaining two columns should contain positive numerical values in each row, as they will form the X and Y position of your scatterplot.
 
@@ -164,6 +165,7 @@ You should have a CSV file available with the headings `type` and `frequency`:
 
 | type | frequency |
 |------|-----------|
+| ...  | ...       |
 | ...  | ...       |
 | ...  | ...       |
 
