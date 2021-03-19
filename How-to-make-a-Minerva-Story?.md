@@ -171,7 +171,7 @@ Typically, the names in the `type` column should match clusters of cells in your
 
 | Minerva Author | Minerva Story  |
 |-----------|-----|
-| ![Barchart](https://user-images.githubusercontent.com/9781588/111828823-3e964300-88c2-11eb-8bcf-7cf42831cfd2.png) | ![Barchart output](https://user-images.githubusercontent.com/9781588/111828824-3fc77000-88c2-11eb-93aa-1a6f41b634cd.png |
+| ![Barchart](https://user-images.githubusercontent.com/9781588/111828823-3e964300-88c2-11eb-8bcf-7cf42831cfd2.png) | ![Barchart output](https://user-images.githubusercontent.com/9781588/111828824-3fc77000-88c2-11eb-93aa-1a6f41b634cd.png) |
 
 
 <!---
