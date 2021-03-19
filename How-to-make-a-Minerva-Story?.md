@@ -140,7 +140,10 @@ The column labels `**` and `***` should be replaced with the columns for the X a
 
 ![Scatterplot](https://user-images.githubusercontent.com/9781588/111822148-d0e61900-88b9-11eb-9cd1-8c3a19f50c61.png)
 
-For the above example, the only values in the `clust_ID` column are 1,2,3, or 4. Using the Minerva Author UI, it is possible to assign names and colors to each of the four clusters. The above example produces the below scatterplot when paired with the scatterplot.csv from the [Example Dataset](https://github.com/labsyspharm/minerva-story/wiki/Example-Dataset) page.
+For the above example, the only values in the `clust_ID` column are 1,2,3, or 4. Using the Minerva Author UI, it is possible to assign names and colors to each of the four clusters. The above example produces the below scatterplot when paired with the `scatterplot.csv` from the [Example Dataset](https://github.com/labsyspharm/minerva-story/wiki/Example-Dataset) page.
+
+![Scatterplot output](https://user-images.githubusercontent.com/9781588/111824750-faed0a80-88bc-11eb-9ae7-f248db3500f9.png)
+
 
 <!---
 <img src="https://user-images.githubusercontent.com/9781588/110496682-bd6dcd80-80c3-11eb-960a-f7e468a02078.png" align="middle" style="border: 1px solid black" width="800px" /> 
