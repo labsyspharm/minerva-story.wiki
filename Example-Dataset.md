@@ -4,8 +4,8 @@ https://www.synapse.org/#!Synapse:syn17778717
 
 ## Example channel names
 
-https://www.synapse.org/#!Synapse:syn21815856/files/
-
+<!-- https://www.synapse.org/#!Synapse:syn21815856/files/ -->
+[marker_names.csv](https://gist.githubusercontent.com/thejohnhoffer/f08eac0a9e15ad50eeb21f84276c93e4/raw/marker_names.csv)
 
 ## Example Infovis charts
 
