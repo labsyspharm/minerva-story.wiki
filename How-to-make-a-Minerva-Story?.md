@@ -39,7 +39,7 @@ Alternatively, click [here](https://github.com/labsyspharm/minerva-story/wiki/Ho
 This will open a terminal on your computer and begin running the program
 <img src="https://user-images.githubusercontent.com/31513137/78614058-83ed6c00-783b-11ea-83da-8c80c519b483.png" align="middle" style="border: 1px solid black" width="600px" /> 
 
-It will also launch the program on your browser
+It will also launch the program in your browser.
 
 <img src="https://user-images.githubusercontent.com/9781588/110488689-b0011500-80bc-11eb-8c3d-7b25f97f3b08.png" align="middle" style="border: 1px solid black" width="600px" /> 
 
