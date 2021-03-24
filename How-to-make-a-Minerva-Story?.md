@@ -17,7 +17,7 @@ Before downloading Minerva Author, please be aware of the technical limitations 
 - Minerva Author only saves to the folder **where the application is launched**.
 - You ​should **close the previous Minerva Author tab** before opening a new one.
 - Minerva Author has been tested in Chrome and Firefox. It **does not support** Safari or Internet Explorer.
-- All `.story.json` files rely on the **stability of paths** to associated files (`.tif`, `.ome.tif`, `.svs`, and `.csv`).
+- All `.story.json` files require associated files (`.tif`, `.ome.tif`, `.svs`, and `.csv`) to not be moved or deleted.
 
 ## Download links
 
