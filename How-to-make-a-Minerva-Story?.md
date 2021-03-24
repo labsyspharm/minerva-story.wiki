@@ -27,7 +27,9 @@ Before downloading Minerva Author, please be aware of its current technical limi
 ### Windows
 * Download this zip file [for Windows](https://github.com/labsyspharm/minerva-author/releases/download/v1.6.3/minerva_author_v1_6_3_windows.zip).
 
-Click [here](https://github.com/labsyspharm/minerva-story/wiki/How-to-run-Minerva-Author%3F-(from-source-code)) for instructions on how to run from source code.
+## Source code
+
+Alternatively, click [here](https://github.com/labsyspharm/minerva-story/wiki/How-to-run-Minerva-Author%3F-(from-source-code)) for instructions on how to run from source code.
 
 # 2. Run Minerva Author
 
