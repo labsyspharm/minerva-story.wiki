@@ -16,12 +16,18 @@ Once you have created a Minerva Story, you can manually edit the exhibit json fi
 
 # 1. Download Minerva Author 
 
+Before downloading Minerva Author, please be aware of the technical limitations of the latest version of the tool:
+
+- Minerva Author only saves to the folder where the application is launched.
+- Only the most recently opened Minerva Author tab may be used, so you ​should **close old Minerva Author tabs** before opening a new one.
+- All `.story.json` save files rely on the **stability of paths** to associated file types such as `.tif`, `.ome.tif`, `.svs`, and `.csv`.
+- Minerva Author's UI **does not support** Safari or Internet Explorer, so you should use Chrome or Firefox.
+
 ### Mac
 * Download this zip file [for MacOS](https://github.com/labsyspharm/minerva-author/releases/download/v1.6.3/minerva_author_v1_6_3_macos.zip)
 
 ### Windows
 * Download this zip file [for Windows](https://github.com/labsyspharm/minerva-author/releases/download/v1.6.3/minerva_author_v1_6_3_windows.zip)
-
 
 Click [here](https://github.com/labsyspharm/minerva-story/wiki/How-to-run-Minerva-Author%3F-(from-source-code)) for instructions on how to run from source code.
 
