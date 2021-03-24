@@ -1,13 +1,15 @@
-## Example OME-TIFF
+## Lung data (20 Gigabytes)
+
+### Example OME-TIFF
 
 https://www.synapse.org/#!Synapse:syn17778717
 
-## Example channel names
+### Example channel names
 
 <!-- https://www.synapse.org/#!Synapse:syn21815856/files/ -->
 Download [marker_names.csv](https://gist.githubusercontent.com/thejohnhoffer/f08eac0a9e15ad50eeb21f84276c93e4/raw/marker_names.csv)!
 
-## Example Infovis charts
+### Example Infovis charts
 
 Download [scatterplot.csv](https://gist.githubusercontent.com/thejohnhoffer/f08eac0a9e15ad50eeb21f84276c93e4/raw/scatterplot.csv), [matrix.csv](https://gist.githubusercontent.com/thejohnhoffer/f08eac0a9e15ad50eeb21f84276c93e4/raw/matrix.csv), and [barchart.csv](https://gist.githubusercontent.com/thejohnhoffer/f08eac0a9e15ad50eeb21f84276c93e4/raw/barchart.csv)!
 
