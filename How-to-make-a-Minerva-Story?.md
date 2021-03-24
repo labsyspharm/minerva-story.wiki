@@ -14,7 +14,7 @@ Once you have created a Minerva Story, you can manually edit the `exhibit.json` 
 
 Before downloading Minerva Author, please be aware of the technical limitations of the latest version of the tool:
 
-- Minerva Author only saves to the folder **where the application is launched**.
+- Minerva Author only saves to the folder where the application is launched.
 - You ​should **close the previous Minerva Author tab** before opening a new one.
 - Minerva Author has been tested in Chrome and Firefox. It **does not support** Safari or Internet Explorer.
 - All `.story.json` files require linked files (`.tif`, `.ome.tif`, `.svs`, and `.csv`) to not be moved or deleted.
