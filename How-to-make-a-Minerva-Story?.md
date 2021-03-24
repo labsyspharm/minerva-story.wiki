@@ -26,10 +26,10 @@ Before downloading Minerva Author, please be aware of the technical limitations 
 ## Download links
 
 ### Mac
-* Download this zip file [for MacOS](https://github.com/labsyspharm/minerva-author/releases/download/v1.6.3/minerva_author_v1_6_3_macos.zip)
+* Download this zip file [for MacOS](https://github.com/labsyspharm/minerva-author/releases/download/v1.6.3/minerva_author_v1_6_3_macos.zip).
 
 ### Windows
-* Download this zip file [for Windows](https://github.com/labsyspharm/minerva-author/releases/download/v1.6.3/minerva_author_v1_6_3_windows.zip)
+* Download this zip file [for Windows](https://github.com/labsyspharm/minerva-author/releases/download/v1.6.3/minerva_author_v1_6_3_windows.zip).
 
 Click [here](https://github.com/labsyspharm/minerva-story/wiki/How-to-run-Minerva-Author%3F-(from-source-code)) for instructions on how to run from source code.
 
@@ -54,7 +54,7 @@ If the program does not automatically launch, then open a browser and enter `loc
 
 This is the image you wish to create a Minerva Story for. It must be in OME-TIFF file format. Future releases of Minerva may accommodate other image file standards.
 
-Alternatively, if you have already started authoring a story want to return to it, select the top-level .json file saved from the previous session.
+Alternatively, if you have already started authoring a story want to return to it, select the top-level `.story.json` file saved from the previous session.
 
 * Enter the file path to a list of channel names
 
