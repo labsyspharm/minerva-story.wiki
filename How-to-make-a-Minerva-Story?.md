@@ -23,6 +23,8 @@ Before downloading Minerva Author, please be aware of the technical limitations 
 - All `.story.json` files rely on the **stability of paths** to associated files (`.tif`, `.ome.tif`, `.svs`, and `.csv`).
 - Minerva Author's UI **does not support** Safari or Internet Explorer, so you should use Chrome or Firefox.
 
+## Download links
+
 ### Mac
 * Download this zip file [for MacOS](https://github.com/labsyspharm/minerva-author/releases/download/v1.6.3/minerva_author_v1_6_3_macos.zip)
 
