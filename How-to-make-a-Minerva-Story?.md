@@ -50,7 +50,7 @@ Alternatively, if you have already started authoring a story want to return to i
 
 * Enter the file path to a list of channel names
 
-This file must be a .csv with the following format: [example](https://github.com/labsyspharm/minerva-story/wiki/Example-Dataset)
+This file must be a .csv with the [same format as the example](https://gist.githubusercontent.com/thejohnhoffer/f08eac0a9e15ad50eeb21f84276c93e4/raw/marker_names.csv)
 
 * Enter an output name (e.g. LUNG-3-PR) for this story. This string will be used in the output filenames. Avoid spaces and special characters. Underscores and dashes are ok.
 
