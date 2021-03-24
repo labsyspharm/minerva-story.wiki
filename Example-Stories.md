@@ -32,6 +32,7 @@ In this Melanoma tissue, Minerva story enables clinicians and researchers to dep
 
 ![](https://user-images.githubusercontent.com/31513137/78613958-32dd7800-783b-11ea-8231-2c2425aec4c2.png)
 
+<!--
 # 6. Glioblastoma TMA
 
 Minerva story is also compatible with tissue microarrays and a powerful visual of imaging data integrated with genomic and clinical features.
@@ -42,3 +43,4 @@ Minerva story is also compatible with tissue microarrays and a powerful visual o
 # 7. 3D Images
 
 [coming soon]
+-->
