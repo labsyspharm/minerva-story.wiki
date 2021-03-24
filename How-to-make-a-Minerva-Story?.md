@@ -12,7 +12,7 @@ Once you have created a Minerva Story, you can manually edit the `exhibit.json` 
 
 # 1. Download Minerva Author 
 
-Before downloading Minerva Author, please be aware of the technical limitations of the latest version of the tool:
+Before downloading Minerva Author, please be aware of its current technical limitations:
 
 - Minerva Author only saves to the folder where the application is launched.
 - You ​should **close the previous Minerva Author tab** before opening a new one.
