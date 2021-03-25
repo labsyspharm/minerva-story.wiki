@@ -201,7 +201,7 @@ At any time, you may use the second field to select a "cell states" csv file wit
 | ...  | ...       |
 | ...  | ...       |
 
-After the "cell states" csv file loads, you will be able to change the color and label for each cell state. Your mask interface should look something like this:
+After the "cell states" csv file loads, you can change the color and label for each cell state. Your mask interface should look something like this:
 
 ![step2](https://user-images.githubusercontent.com/9781588/112503946-b8667a80-8d61-11eb-843f-63738b33c10c.png)
 
