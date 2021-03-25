@@ -182,6 +182,37 @@ Typically, the names in the `type` column should match clusters of cells in your
 | ![Barchart](https://user-images.githubusercontent.com/9781588/111828823-3e964300-88c2-11eb-8bcf-7cf42831cfd2.png) | ![Barchart output](https://user-images.githubusercontent.com/9781588/111828824-3fc77000-88c2-11eb-93aa-1a6f41b634cd.png) |
 
 
+## 4.5 import cell segmentation masks
+
+From the "Edit Groups" tab, you will see the empty mask interface if you have not yet added cell segmentation masks to your story using Minerva Author:
+
+![empty](https://user-images.githubusercontent.com/9781588/112503952-b8ff1100-8d61-11eb-94a2-09fd0ee7097c.png)
+
+Use the first field to select a path to an OME-TIFF or a TIFF that has cell segmentation data. If you select a TIFF file, you will need to wait for Minerva Author to convert that file to an OME-TIFF. The converted OME-TIFF will be saved alongside the selected TIFF. After the mask image has loaded, your mask interface should look like this:
+
+
+![step1](https://user-images.githubusercontent.com/9781588/112503951-b8ff1100-8d61-11eb-97da-52ee16e363ba.png)
+
+At any time, you may also select a "cell states" csv file that contains two columns with `CellID` and `State` as the column headers. Each row should have a positive whole number for the `CellID` column and a text label in the `State` column. Minerva Author uses this file to create a separate cell mask for each unique state.
+
+| CellID | State |
+|------|-----------|
+| ...  | ...       |
+| ...  | ...       |
+| ...  | ...       |
+
+After the "cell states" csv file loads, you will be able to change the color and label for each cell state. Your mask interface should look something like this:
+
+![step2](https://user-images.githubusercontent.com/9781588/112503946-b8667a80-8d61-11eb-843f-63738b33c10c.png)
+
+Now, if you open the "Edit Story" tab, each waypoint will have a dropdown menu that allows you to select an arbitrary number of cell states to display when selecting the waypoint. The waypoint dropdown should look something like this:
+
+![step3](https://user-images.githubusercontent.com/9781588/112503949-b8667a80-8d61-11eb-9f73-164d9073e147.png)
+
+Now, any cell segmentation masks that you select for a given waypoint will render on top of the channels in the channel group associated with that waypoint.
+
+
+
 <!---
 <img src="https://user-images.githubusercontent.com/9781588/110496682-bd6dcd80-80c3-11eb-960a-f7e468a02078.png" align="middle" style="border: 1px solid black" width="800px" /> 
 
