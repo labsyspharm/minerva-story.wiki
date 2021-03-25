@@ -203,7 +203,7 @@ At any time, you may use the second field to select a "cell states" csv file wit
 
 After the "cell states" csv file loads, you can change the color and label for each cell state. Your mask interface should look something like this:
 
-![step2](https://user-images.githubusercontent.com/9781588/112503946-b8667a80-8d61-11eb-843f-63738b33c10c.png)
+![step2](https://user-images.githubusercontent.com/9781588/112507501-147ece00-8d65-11eb-8654-98cbb674f497.png)
 
 Now, if you open the "Edit Story" tab, each waypoint will have a dropdown menu that allows you to select an arbitrary number of cell states for the waypoint to display. The waypoint dropdown should look something like this:
 
