@@ -188,7 +188,7 @@ From the "Edit Groups" tab, you will see the empty mask interface if you have no
 
 ![empty](https://user-images.githubusercontent.com/9781588/112503952-b8ff1100-8d61-11eb-94a2-09fd0ee7097c.png)
 
-Use the first field to select a path to a cell segmentation image in either OME-TIFF or TIFF format. If you select a TIFF file, you will need to wait for Minerva Author to convert that file to an OME-TIFF. The converted OME-TIFF will be saved in the same directory as the selected TIFF. After the mask image has loaded, your mask interface should look like this:
+Use the first field to select a path to a cell segmentation image in either OME-TIFF or TIFF format. If you select a TIFF file, you will need to wait for Minerva Author to convert that file to an OME-TIFF. Minerva Author will save the OME-TIFF in the same directory as the selected TIFF. After the mask image has loaded, your mask interface should look like this:
 
 
 ![step1](https://user-images.githubusercontent.com/9781588/112503951-b8ff1100-8d61-11eb-97da-52ee16e363ba.png)
