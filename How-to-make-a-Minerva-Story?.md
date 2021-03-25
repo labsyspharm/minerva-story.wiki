@@ -205,7 +205,7 @@ After the "cell states" csv file loads, you will be able to change the color and
 
 ![step2](https://user-images.githubusercontent.com/9781588/112503946-b8667a80-8d61-11eb-843f-63738b33c10c.png)
 
-Now, if you open the "Edit Story" tab, each waypoint will have a dropdown menu that allows you to select an arbitrary number of cell states to display when selecting the waypoint. The waypoint dropdown should look something like this:
+Now, if you open the "Edit Story" tab, each waypoint will have a dropdown menu that allows you to select an arbitrary number of cell states for the waypoint to display. The waypoint dropdown should look something like this:
 
 ![step3](https://user-images.githubusercontent.com/9781588/112503949-b8667a80-8d61-11eb-9f73-164d9073e147.png)
 
