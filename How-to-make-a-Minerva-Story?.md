@@ -193,7 +193,7 @@ Use the first field to select a path to a cell segmentation image in either OME-
 
 ![step1](https://user-images.githubusercontent.com/9781588/112503951-b8ff1100-8d61-11eb-97da-52ee16e363ba.png)
 
-At any time, you may use the second field to select a "cell states" csv file with two columns with `CellID` and `State` as the column headers. Each row should have a positive whole number for the `CellID` column and a text label in the `State` column. Minerva Author uses this file to create a separate cell mask for each unique state.
+At any time, you may use the second field to select a "cell states" CSV file with two columns with `CellID` and `State` as the column headers. Each row should have a positive whole number for the `CellID` column and a text label in the `State` column. Minerva Author uses this file to create a separate cell mask for each unique state.
 
 | CellID | State |
 |------|-----------|
@@ -201,7 +201,7 @@ At any time, you may use the second field to select a "cell states" csv file wit
 | ...  | ...       |
 | ...  | ...       |
 
-After the "cell states" csv file loads, you can change the color and label for each cell state. Your mask interface should look something like this:
+After the "cell states" CSV file loads, you can change the color and label for each cell state. Your mask interface should look something like this:
 
 ![step2](https://user-images.githubusercontent.com/9781588/112507501-147ece00-8d65-11eb-8654-98cbb674f497.png)
 
