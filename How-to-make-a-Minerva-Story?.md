@@ -193,7 +193,7 @@ Use the first field to select a path to an OME-TIFF or a TIFF that has cell segm
 
 ![step1](https://user-images.githubusercontent.com/9781588/112503951-b8ff1100-8d61-11eb-97da-52ee16e363ba.png)
 
-At any time, you may also select a "cell states" csv file that contains two columns with `CellID` and `State` as the column headers. Each row should have a positive whole number for the `CellID` column and a text label in the `State` column. Minerva Author uses this file to create a separate cell mask for each unique state.
+At any time, you may use the second field to select a "cell states" csv file with two columns with `CellID` and `State` as the column headers. Each row should have a positive whole number for the `CellID` column and a text label in the `State` column. Minerva Author uses this file to create a separate cell mask for each unique state.
 
 | CellID | State |
 |------|-----------|
