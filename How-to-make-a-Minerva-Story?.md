@@ -22,10 +22,10 @@ When downloading Minerva Author, please be aware of its current technical limita
 ## Download links
 
 ### Mac
-* Download this zip file [for MacOS](https://github.com/labsyspharm/minerva-author/releases/download/v1.7.1/minerva_author_v1_7_1_macos.zip).
+* Download this zip file [for MacOS](https://github.com/labsyspharm/minerva-author/releases/download/v1.7.2/minerva_author_v1_7_2_macos.zip).
 
 ### Windows
-* Download this zip file [for Windows](https://github.com/labsyspharm/minerva-author/releases/download/v1.7.1/minerva_author_v1_7_1_windows.zip).
+* Download this zip file [for Windows](https://github.com/labsyspharm/minerva-author/releases/download/v1.7.2/minerva_author_v1_7_2_windows.zip).
 
 ## Source code
 
