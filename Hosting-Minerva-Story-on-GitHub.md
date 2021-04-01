@@ -30,7 +30,7 @@ Follow either Option #1 or Option #2
   - The folder should have the following contents:
 
 ```
-bundle.js       exhibit.json    images          index.html
+      exhibit.json.       Data    images          index.html
 ```
 
   -  In the terminal or command prompt, enter the following commands (replace YOUR_URL with the copied URL from the previous step):
