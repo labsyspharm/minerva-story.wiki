@@ -2,7 +2,7 @@
 
 # Creating a Github repo
 
-**Note**: this step only needs to happen once, if you plan to create a repository with multiple Minerva Stories in separate directories.
+**Note**: You only need to perform this step once before hosting multiple Minerva Stories in separate directories.
 
 - Navigate to [github.com/new](https://github.com/new)
 
