@@ -12,6 +12,8 @@
 
 # Updating your Github repo
 
+If the total size of your Minerva Story output exceeds 100MB, you should host the `images` directory on a paid web hosting provider such as Amazon S3. In that case, you will want to avoid uploading the `images` directory to GitHub, through a `.gitignore` file if using Option #2 (Command Line). Once the images are hosted externally, you should modify the `exhibit.json` file to reference the URL of the hosted image directory.
+
 Follow either Option #1 or Option #2
 
 ### Option #1 (Drag and Drop)
@@ -20,7 +22,7 @@ Follow either Option #1 or Option #2
 
 ![drag_files_here](https://user-images.githubusercontent.com/9781588/95474422-14277d80-0953-11eb-9c82-8e5f887c8e4a.png)
 
-- Drag files from your Minerva Story folder output by Minerva Author.
+- Drag the files and folders from your Minerva Story folder output by Minerva Author.
 
   - Click "Commit changes"
 
