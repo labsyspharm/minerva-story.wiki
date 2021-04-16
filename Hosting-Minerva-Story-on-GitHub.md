@@ -1,4 +1,8 @@
+**Note**:  this guide is for hosting your own independent Minerva Story pages.
+
 # Creating a Github repo
+
+**Note**: this step only needs to happen once, if you plan to create a repository with multiple Minerva Stories in separate directories.
 
 - Navigate to [github.com/new](https://github.com/new)
 
@@ -12,9 +16,7 @@
 
 # Updating your Github repo
 
-If the total size of your Minerva Story output exceeds 100MB, you should host the `images` directory on a paid web hosting provider such as Amazon S3. In that case, you will want to avoid uploading the `images` directory to GitHub, through a `.gitignore` file if using Option #2 (Command Line). Once the images are hosted externally, you should modify the `exhibit.json` file to reference the URL of the hosted image directory.
-
-Follow either Option #1 or Option #2
+**Note**: If the total size of your Minerva Story output exceeds 100MB, you should host the `images` directory on a paid web hosting provider such as Amazon S3. In that case, you will want to avoid uploading the `images` directory to GitHub, through a `.gitignore` file if using Option #2 (Command Line). Once the images are hosted externally, you should manually update the `Image` array in the `exhibit.json` file to reference the URL of the hosted image directory.
 
 ### Option #1 (Drag and Drop)
 
