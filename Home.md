@@ -2,7 +2,7 @@
 
 This is the headquarters of Minerva Documentation. You will find here the source code, instructions on using the Minerva browser, as well as information about our latest releases. To get started, check out our page on [Creating a Minerva Story](https://github.com/labsyspharm/minerva-story/wiki/How-to-make-a-Minerva-Story%3F).
 
-# # What is Minerva?
+## What is Minerva?
 **Minerva** is a suite of software tools for tissue atlases and digital pathology that enables interactive viewing and fast sharing of large image data. It comprises of **Minerva Author**, a tool that lets you easily create and annotate images, and **Minerva Story**, a narrative image viewer for web hosting.
 
 <div align="left">
