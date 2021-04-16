@@ -12,7 +12,7 @@
 
 <!-- * [Custom Layouts](https://github.com/labsyspharm/minerva-story/wiki/Custom-Layouts) -->
 
-[Deploy Minerva Story](https://github.com/labsyspharm/minerva-story/wiki/Hosting-Minerva-Story-on-GitHub)
+[Minerva Story Web Hosting](https://github.com/labsyspharm/minerva-story/wiki/Hosting-Minerva-Story-on-GitHub)
 
 [Releases and Bugs](https://github.com/labsyspharm/minerva-story/wiki/Releases-and-Bug-Fixes)
 
