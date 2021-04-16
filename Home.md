@@ -1,4 +1,4 @@
-# Welcome to the Minerva Wiki!
+## Welcome to the Minerva Wiki!
 
 This is the headquarters of Minerva Documentation. You will find here the source code, instructions on using the Minerva browser, as well as information about our latest releases. To get started, check out our page on [Creating a Minerva Story](https://github.com/labsyspharm/minerva-story/wiki/How-to-make-a-Minerva-Story%3F).
 
@@ -13,18 +13,18 @@ This is the headquarters of Minerva Documentation. You will find here the source
 ***
 
 <!---
-# Minerva Story
+## Minerva Story
 
 [![IMAGE ALT TEXT HERE](https://user-images.githubusercontent.com/31513137/78613583-3de3d880-783a-11ea-81fb-bd3253eb15da.png)](https://www.youtube.com/watch?v=MH3HSx_jsEg&feature=youtu.be)
 
 
-# Minerva Author
+## Minerva Author
 
 <img src="https://user-images.githubusercontent.com/31513137/78613655-68359600-783a-11ea-85fa-5e653a78a811.png" align="middle" style="border: 1px solid black" width="800px" /> 
 
 --->
 
-# How does Minerva work?
+## How does Minerva work?
 
 Minerva follows a client-server model for delivering content. Images in OME-TIFF format are imported into Minerva Author where a user sets image settings and annotations. Minerva author then renders image pyramids and a configuration file that is read by Minerva Story to deliver the content to clients.
 
@@ -33,7 +33,7 @@ Minerva follows a client-server model for delivering content. Images in OME-TIFF
 
 
 ***
-# Minerva Milestones
+## Minerva Milestones
 We are actively developing the Minerva suite of tools to transform large image data viewing and sharing. Stay tuned for exciting announcements!
 <table>
     <thead>
