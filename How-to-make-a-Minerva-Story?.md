@@ -1,15 +1,8 @@
-**Minerva Author** is the tool that helps you easily author your own Minerva story. [Click here to get started](#1-download-minerva-author).
-
-Below are step-by-step instructions on how to download, install, and get started using Minerva Author. You can follow along using this [example dataset](https://github.com/labsyspharm/minerva-story/wiki/Example-Dataset). When loading your own OME-TIFF files, ensure that the image channels are stored as unsigned 16-bit integers, as output by the [mcmicro pipeline](https://mcmicro.org/), or unsigned 8-bit integers.
-
-#  
-
-<div align="left">
-  <a href="https://vimeo.com/438339590?autoplay=1" target="_blank"><img src="https://user-images.githubusercontent.com/31513137/87883065-b5490c80-c9d2-11ea-9ea3-e7605c853a0b.png" style="border: 1px solid black" width="700px"> </a>
-</div>
+**Minerva Author** is the tool that helps you easily author your own Minerva story. Below are step-by-step instructions on how to download, install, and get started using Minerva Author. [Click here to get started](#1-download-minerva-author).
 
 Overview:
 
+- [Requirements][0]
 - [Download minerva author][1]
 - [Run minerva author][2]
 - [Import data][3]
@@ -20,6 +13,16 @@ Overview:
     - [Import data visualizations][44]
     - [Import cell segmentation masks][45]
     - [Saving and publishing][46]
+
+<div align="left">
+  <a href="https://vimeo.com/438339590?autoplay=1" target="_blank"><img src="https://user-images.githubusercontent.com/31513137/87883065-b5490c80-c9d2-11ea-9ea3-e7605c853a0b.png" style="border: 1px solid black" width="700px"> </a>
+</div>
+
+# 0. Requirements
+
+You can follow along using this [example dataset](https://github.com/labsyspharm/minerva-story/wiki/Example-Dataset). When loading your own OME-TIFF files, ensure that the image channels are stored as unsigned 16-bit integers, as output by the [mcmicro pipeline](https://mcmicro.org/), or unsigned 8-bit integers.
+
+# 1. Download Minerva Author
 
 When downloading Minerva Author, please be aware of its current technical limitations:
 
