@@ -19,11 +19,11 @@
 
 # Requirements
 
-- The file path to your `OME-TIFF` or `SVS` image.
-  - All `OME-TIFF` channels must be 16-bit integers, as output by the [mcmicro pipeline](https://mcmicro.org/), or unsigned 8-bit integers.
+- The file path to your OME-TIFF or SVS image.
+  - All OME-TIFF channels must be 16-bit integers, as output by the [mcmicro pipeline](https://mcmicro.org/), or unsigned 8-bit integers.
   - Here's an [example OME-TIFF](https://www.synapse.org/#!Synapse:syn17778717).
-- The file path to a `CSV` file with marker names, if marker names are not in the `OME-XML` metadata.
-  - Here’s an [example `CSV` file](https://gist.githubusercontent.com/thejohnhoffer/f08eac0a9e15ad50eeb21f84276c93e4/raw/marker_names.csv) with the correct “marker_names” header.
+- The file path to a CSV file with marker names, if marker names are not in the OME-XML metadata.
+  - Here’s an [example CSV file](https://gist.githubusercontent.com/thejohnhoffer/f08eac0a9e15ad50eeb21f84276c93e4/raw/marker_names.csv) with the correct “marker_names” header.
 
 # 1. Download Minerva Author
 
