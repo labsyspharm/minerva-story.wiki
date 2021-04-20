@@ -1,6 +1,4 @@
-**Minerva Author** is the tool that helps you easily author your own Minerva story. Below are step-by-step instructions on how to download, install, and get started using Minerva Author. [Click here to get started](#1-download-minerva-author).
-
-Overview:
+**Minerva Author** is the tool that helps you easily author your own Minerva story. Below are step-by-step instructions on how to download, install, and get started using Minerva Author.
 
 [Requirements][0]
 
