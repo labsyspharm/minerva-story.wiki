@@ -11,7 +11,7 @@
     3. [Create waypoints][43]
     4. [Import data visualizations][44]
     5. [Import cell segmentation masks][45]
-5. [Saving and publishing][5]
+5. [Save and publish][5]
 
 <div align="left">
   <a href="https://vimeo.com/438339590?autoplay=1" target="_blank"><img src="https://user-images.githubusercontent.com/9781588/115442489-11e68b80-a1e0-11eb-8305-de7392f39ed3.png" style="border: 1px solid black" width="700px"> </a>
@@ -234,15 +234,15 @@ Now, if you open the "Edit Story" tab, each waypoint will have a dropdown menu t
 Now, any cell segmentation masks that you select for a given waypoint will render on top of the channels in the channel group associated with that waypoint.
 
 
-# 5 Saving and publishing
+# 5 Save and Publish
 
-### Saving
+### Save
 
 Periodically while writing your story, you'll want to click the "Save" button to write your story's progress to a file that can later be reopened in Minerva Author to continue writing your story.
 
 Each time you save, Minerva Author will write to a `.story.json` file to store your waypoints and channel groups.
 
-### Publishing
+### Publish
 
 Once you have created all desired channel groups and completed authoring the waypoints, click the "Publish" button to export a Minerva Story that's ready to serve publicly. You will see the progress bar reach 100% once it is done saving. 
 
@@ -279,4 +279,4 @@ Congrats - you have now authored your first story! These outputs from Minerva Au
 [43]:#43-create-waypoints
 [44]:#44-import-data-visualizations
 [45]:#45-import-cell-segmentation-masks
-[5]:#5-saving-and-publishing
+[5]:#5-save-and-publish
