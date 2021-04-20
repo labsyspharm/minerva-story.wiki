@@ -11,9 +11,17 @@ Once you have created a Minerva Story, you can manually edit the `exhibit.json` 
 </div>
 
 Overview:
-1.
 
-# 1. Download Minerva Author 
+- [Download minerva author][1]
+- [Run minerva author][2]
+- [Import data][3]
+- [Start authoring][4]
+    - [Enter sample info][41]
+    - [Create channel groups][42]
+    - [Create waypoints][43]
+    - [Import data visualizations][44]
+    - [Import cell segmentation masks][45]
+    - [Saving and publishing][46]
 
 When downloading Minerva Author, please be aware of its current technical limitations:
 
@@ -51,7 +59,7 @@ It will also launch the program in your default browser. If your default browser
 If the program does not automatically launch, then open a browser and enter `localhost:2020` into the address bar
 
 
-# 3. Import Data
+# 3. Import data
 
 * Select the OME-TIFF file you wish to create a Minerva Story for. 
 
@@ -72,9 +80,9 @@ Note: The duration of this step scales with size of OME-TIFF file.
 <img src="https://user-images.githubusercontent.com/9781588/110489394-5c42fb80-80bd-11eb-8929-e0c1f4a62bbf.png" align="middle" style="border: 1px solid black" width="600px" /> 
 
 
-# 4. Start Authoring!
+# 4. Start authoring!
 
-## 4.1 Enter sample info.
+## 4.1 Enter sample info
 
 ### Begin by giving your sample a title and a description. 
 
@@ -129,7 +137,7 @@ Now it's time to add narrative text and annotate the image. Select the "Edit Sto
 
 ---
 
-## 4.4 import data visualizations
+## 4.4 Import data visualizations
 
 **Note**: If you have no data visualization charts to add, you may skip to the next step.
 
@@ -184,7 +192,7 @@ Typically, the names in the `type` column should match clusters of cells in your
 | ![Barchart](https://user-images.githubusercontent.com/9781588/111828823-3e964300-88c2-11eb-8bcf-7cf42831cfd2.png) | ![Barchart output](https://user-images.githubusercontent.com/9781588/111828824-3fc77000-88c2-11eb-93aa-1a6f41b634cd.png) |
 
 
-## 4.5 import cell segmentation masks
+## 4.5 Import cell segmentation masks
 
 **Note**: If you have no cell segmentation masks, you may skip to the next step.
 
@@ -216,7 +224,7 @@ Now, if you open the "Edit Story" tab, each waypoint will have a dropdown menu t
 Now, any cell segmentation masks that you select for a given waypoint will render on top of the channels in the channel group associated with that waypoint.
 
 
-## 4.6 saving and publishing
+## 4.6 Saving and publishing
 
 ### Saving
 
@@ -252,3 +260,14 @@ Congrats - you have now authored your first story! These outputs from Minerva Au
 * XX GB RAM
 * XX MB hard disk space
 --->
+
+[1]:#1-download-minerva-author
+[2]:2-run-minerva-author
+[3]:#3-import-data
+[4]:#4-start-authoring
+[41]:#41-enter-sample-info
+[42]:#42-create-channel-groups
+[43]:#43-create-waypoints
+[44]:#44-import-data-visualizations
+[45]:#45-import-cell-segmentation-masks
+[46]:#46-saving-and-publishing
