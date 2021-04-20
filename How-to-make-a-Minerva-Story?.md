@@ -129,9 +129,21 @@ Now it's time to add narrative text and annotate the image. Select the "Edit Sto
 
 ---
 
-Periodically while writing your story, you'll want to click the "Save" button to write your story's progress to a file that can later be reopened in Minerva Author to continue writing your story. Once you have created all desired channel groups and completed authoring the waypoints, click the "Publish" button to export a Minerva Story that's ready to serve publicly. You will see the progress bar reach 100% once it is done saving. 
+## 4.4 saving and publishing
 
-## 4.4 import data visualizations
+### Saving
+
+Periodically while writing your story, you'll want to click the "Save" button to write your story's progress to a file that can later be reopened in Minerva Author to continue writing your story.
+
+Each time you save, Minerva Author will write to a `.story.json` file to store your waypoints and channel groups.
+
+### Publishing
+
+Once you have created all desired channel groups and completed authoring the waypoints, click the "Publish" button to export a Minerva Story that's ready to serve publicly. You will see the progress bar reach 100% once it is done saving. 
+
+Each time you publish, Minerva Author will write an `index.html` page that loads an `exhibit.json` to display as a Minerva Story, as well as a fully rendered image pyramid for each channel group and cell state segmentation.
+
+## 4.5 import data visualizations
 
 ### Add scatter plots
 
@@ -184,7 +196,7 @@ Typically, the names in the `type` column should match clusters of cells in your
 | ![Barchart](https://user-images.githubusercontent.com/9781588/111828823-3e964300-88c2-11eb-8bcf-7cf42831cfd2.png) | ![Barchart output](https://user-images.githubusercontent.com/9781588/111828824-3fc77000-88c2-11eb-93aa-1a6f41b634cd.png) |
 
 
-## 4.5 import cell segmentation masks
+## 4.6 import cell segmentation masks
 
 From the "Edit Groups" tab, you will see the empty mask interface if you have not yet added cell segmentation masks to your story using Minerva Author:
 
