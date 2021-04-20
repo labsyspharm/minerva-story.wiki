@@ -2,8 +2,6 @@
 
 Below are step-by-step instructions on how to download, install, and get started using Minerva Author. You can follow along using this [example dataset](https://github.com/labsyspharm/minerva-story/wiki/Example-Dataset). When loading your own OME-TIFF files, ensure that the image channels are stored as unsigned 16-bit integers, as output by the [mcmicro pipeline](https://mcmicro.org/), or unsigned 8-bit integers.
 
-Once you have created a Minerva Story, you can manually edit the `exhibit.json` file, which follows [this schema](https://labsyspharm.github.io/minerva-story/json-schema/exhibit/build/).
-
 #  
 
 <div align="left">
@@ -236,9 +234,7 @@ Each time you save, Minerva Author will write to a `.story.json` file to store y
 
 Once you have created all desired channel groups and completed authoring the waypoints, click the "Publish" button to export a Minerva Story that's ready to serve publicly. You will see the progress bar reach 100% once it is done saving. 
 
-Each time you publish, Minerva Author will write an `index.html` page that loads an `exhibit.json` to display as a Minerva Story, as well as a fully rendered image pyramid for each channel group and cell state segmentation.
-
-
+Each time you publish, Minerva Author will write an `index.html` page that loads an `exhibit.json` to display as a Minerva Story, as well as a fully rendered image pyramid for each channel group and cell state segmentation. After you publish, you can manually edit the `exhibit.json` file, which follows [this schema](https://labsyspharm.github.io/minerva-story/json-schema/exhibit/build/).
 
 <!---
 <img src="https://user-images.githubusercontent.com/9781588/110496682-bd6dcd80-80c3-11eb-960a-f7e468a02078.png" align="middle" style="border: 1px solid black" width="800px" /> 
