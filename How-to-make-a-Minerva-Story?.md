@@ -234,7 +234,7 @@ Now, if you open the "Edit Story" tab, each waypoint will have a dropdown menu t
 Now, any cell segmentation masks that you select for a given waypoint will render on top of the channels in the channel group associated with that waypoint.
 
 
-# 5 Save and Publish
+# 5 Save and publish
 
 ### Save
 
