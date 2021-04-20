@@ -14,7 +14,7 @@
 5. [Saving and publishing][5]
 
 <div align="left">
-  <a href="https://vimeo.com/438339590?autoplay=1" target="_blank"><img src="https://user-images.githubusercontent.com/31513137/87883065-b5490c80-c9d2-11ea-9ea3-e7605c853a0b.png" style="border: 1px solid black" width="700px"> </a>
+  <a href="https://vimeo.com/438339590?autoplay=1" target="_blank"><img src="https://user-images.githubusercontent.com/9781588/115442489-11e68b80-a1e0-11eb-8305-de7392f39ed3.png" style="border: 1px solid black" width="700px"> </a>
 </div>
 
 # Requirements
