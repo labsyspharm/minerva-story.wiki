@@ -25,6 +25,7 @@
 - The file path to a CSV file with marker names, if marker names are not in the OME-XML metadata.
   - Here’s an [example CSV file](https://gist.githubusercontent.com/thejohnhoffer/f08eac0a9e15ad50eeb21f84276c93e4/raw/marker_names.csv) with the correct “marker_names” header.
 
+---
 
 - Optionally, to create data visualization charts:
   - CSV files matching the formats specified for [data visualizations][44].
