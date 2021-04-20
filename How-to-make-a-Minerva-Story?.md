@@ -261,7 +261,7 @@ Congrats - you have now authored your first story! These outputs from Minerva Au
 
 [0]:#requirements
 [1]:#1-download-minerva-author
-[2]:2-run-minerva-author
+[2]:#2-run-minerva-author
 [3]:#3-import-data
 [4]:#4-start-authoring
 [41]:#41-enter-sample-info
