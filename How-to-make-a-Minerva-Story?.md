@@ -10,6 +10,9 @@ Once you have created a Minerva Story, you can manually edit the `exhibit.json` 
   <a href="https://vimeo.com/438339590?autoplay=1" target="_blank"><img src="https://user-images.githubusercontent.com/31513137/87883065-b5490c80-c9d2-11ea-9ea3-e7605c853a0b.png" style="border: 1px solid black" width="700px"> </a>
 </div>
 
+Overview:
+1.
+
 # 1. Download Minerva Author 
 
 When downloading Minerva Author, please be aware of its current technical limitations:
@@ -180,22 +183,10 @@ Typically, the names in the `type` column should match clusters of cells in your
 |-----------|-----|
 | ![Barchart](https://user-images.githubusercontent.com/9781588/111828823-3e964300-88c2-11eb-8bcf-7cf42831cfd2.png) | ![Barchart output](https://user-images.githubusercontent.com/9781588/111828824-3fc77000-88c2-11eb-93aa-1a6f41b634cd.png) |
 
-## 4.5 saving and publishing
 
-### Saving
+## 4.5 import cell segmentation masks
 
-Periodically while writing your story, you'll want to click the "Save" button to write your story's progress to a file that can later be reopened in Minerva Author to continue writing your story.
-
-Each time you save, Minerva Author will write to a `.story.json` file to store your waypoints and channel groups.
-
-### Publishing
-
-Once you have created all desired channel groups and completed authoring the waypoints, click the "Publish" button to export a Minerva Story that's ready to serve publicly. You will see the progress bar reach 100% once it is done saving. 
-
-Each time you publish, Minerva Author will write an `index.html` page that loads an `exhibit.json` to display as a Minerva Story, as well as a fully rendered image pyramid for each channel group and cell state segmentation.
-
-
-## 4.6 import cell segmentation masks
+**Note**: If you have no cell segmentation masks, you may skip to the next step.
 
 From the "Edit Groups" tab, you will see the empty mask interface if you have not yet added cell segmentation masks to your story using Minerva Author:
 
@@ -223,6 +214,21 @@ Now, if you open the "Edit Story" tab, each waypoint will have a dropdown menu t
 ![step3](https://user-images.githubusercontent.com/9781588/112503949-b8667a80-8d61-11eb-9f73-164d9073e147.png)
 
 Now, any cell segmentation masks that you select for a given waypoint will render on top of the channels in the channel group associated with that waypoint.
+
+
+## 4.6 saving and publishing
+
+### Saving
+
+Periodically while writing your story, you'll want to click the "Save" button to write your story's progress to a file that can later be reopened in Minerva Author to continue writing your story.
+
+Each time you save, Minerva Author will write to a `.story.json` file to store your waypoints and channel groups.
+
+### Publishing
+
+Once you have created all desired channel groups and completed authoring the waypoints, click the "Publish" button to export a Minerva Story that's ready to serve publicly. You will see the progress bar reach 100% once it is done saving. 
+
+Each time you publish, Minerva Author will write an `index.html` page that loads an `exhibit.json` to display as a Minerva Story, as well as a fully rendered image pyramid for each channel group and cell state segmentation.
 
 
 
