@@ -4,8 +4,8 @@ Overview:
 
 [Requirements][0]
 
-1. [Download minerva author][1]
-2. [Run minerva author][2]
+1. [Download Minerva Author][1]
+2. [Run Minerva Author][2]
 3. [Import data][3]
 4. [Start authoring][4]
     1. [Enter sample info][41]
@@ -13,13 +13,13 @@ Overview:
     3. [Create waypoints][43]
     4. [Import data visualizations][44]
     5. [Import cell segmentation masks][45]
-    6. [Saving and publishing][46]
+5. [Saving and publishing][5]
 
 <div align="left">
   <a href="https://vimeo.com/438339590?autoplay=1" target="_blank"><img src="https://user-images.githubusercontent.com/31513137/87883065-b5490c80-c9d2-11ea-9ea3-e7605c853a0b.png" style="border: 1px solid black" width="700px"> </a>
 </div>
 
-# 0. Requirements
+# Requirements
 
 You can follow along using this [example dataset](https://github.com/labsyspharm/minerva-story/wiki/Example-Dataset). When loading your own OME-TIFF files, ensure that the image channels are stored as unsigned 16-bit integers, as output by the [mcmicro pipeline](https://mcmicro.org/), or unsigned 8-bit integers.
 
@@ -226,7 +226,7 @@ Now, if you open the "Edit Story" tab, each waypoint will have a dropdown menu t
 Now, any cell segmentation masks that you select for a given waypoint will render on top of the channels in the channel group associated with that waypoint.
 
 
-## 4.6 Saving and publishing
+# 5 Saving and publishing
 
 ### Saving
 
@@ -271,4 +271,4 @@ Congrats - you have now authored your first story! These outputs from Minerva Au
 [43]:#43-create-waypoints
 [44]:#44-import-data-visualizations
 [45]:#45-import-cell-segmentation-masks
-[46]:#46-saving-and-publishing
+[5]:#5-saving-and-publishing
