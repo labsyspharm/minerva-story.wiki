@@ -2,17 +2,18 @@
 
 Overview:
 
-- [Requirements][0]
-- [Download minerva author][1]
-- [Run minerva author][2]
-- [Import data][3]
-- [Start authoring][4]
-    - [Enter sample info][41]
-    - [Create channel groups][42]
-    - [Create waypoints][43]
-    - [Import data visualizations][44]
-    - [Import cell segmentation masks][45]
-    - [Saving and publishing][46]
+[Requirements][0]
+
+1. [Download minerva author][1]
+2. [Run minerva author][2]
+3. [Import data][3]
+4. [Start authoring][4]
+    1. [Enter sample info][41]
+    2. [Create channel groups][42]
+    3. [Create waypoints][43]
+    4. [Import data visualizations][44]
+    5. [Import cell segmentation masks][45]
+    6. [Saving and publishing][46]
 
 <div align="left">
   <a href="https://vimeo.com/438339590?autoplay=1" target="_blank"><img src="https://user-images.githubusercontent.com/31513137/87883065-b5490c80-c9d2-11ea-9ea3-e7605c853a0b.png" style="border: 1px solid black" width="700px"> </a>
