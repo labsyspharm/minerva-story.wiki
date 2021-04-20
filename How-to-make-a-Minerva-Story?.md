@@ -259,7 +259,7 @@ Congrats - you have now authored your first story! These outputs from Minerva Au
 * XX MB hard disk space
 --->
 
-[0]:#0-requirements
+[0]:#requirements
 [1]:#1-download-minerva-author
 [2]:2-run-minerva-author
 [3]:#3-import-data
