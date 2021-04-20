@@ -1,6 +1,6 @@
 **Minerva Author** is the tool that helps you easily author your own Minerva story. [Click here to get started](#1-download-minerva-author).
 
-Below are step-by-step instructions on how to download, install, and get started using Minerva Author. You can follow along using this [example dataset](https://github.com/labsyspharm/minerva-story/wiki/Example-Dataset). When loading your own OME-TIFF files, ensure that the image channels are stored as unsigned 16-bit integers, as output by the [mcmicro pipeline](https://labsyspharm.github.io/mcmicro/running-mcmicro.html#running-mcmicro), or unsigned 8-bit integers.
+Below are step-by-step instructions on how to download, install, and get started using Minerva Author. You can follow along using this [example dataset](https://github.com/labsyspharm/minerva-story/wiki/Example-Dataset). When loading your own OME-TIFF files, ensure that the image channels are stored as unsigned 16-bit integers, as output by the [mcmicro pipeline](https://mcmicro.org/), or unsigned 8-bit integers.
 
 Once you have created a Minerva Story, you can manually edit the `exhibit.json` file, which follows [this schema](https://labsyspharm.github.io/minerva-story/json-schema/exhibit/build/).
 
