@@ -24,6 +24,8 @@
   - Here's an [example OME-TIFF](https://www.synapse.org/#!Synapse:syn17778717).
 - The file path to a CSV file with marker names, if marker names are not in the OME-XML metadata.
   - Here’s an [example CSV file](https://gist.githubusercontent.com/thejohnhoffer/f08eac0a9e15ad50eeb21f84276c93e4/raw/marker_names.csv) with the correct “marker_names” header.
+
+
 - Optionally, to create data visualization charts:
   - CSV files matching the formats specified for [data visualizations][44].
   - Here are three example CSV files: [scatterplot.csv](https://gist.githubusercontent.com/thejohnhoffer/f08eac0a9e15ad50eeb21f84276c93e4/raw/scatterplot.csv), [matrix.csv](https://gist.githubusercontent.com/thejohnhoffer/f08eac0a9e15ad50eeb21f84276c93e4/raw/matrix.csv), and [barchart.csv](https://gist.githubusercontent.com/thejohnhoffer/f08eac0a9e15ad50eeb21f84276c93e4/raw/barchart.csv).
