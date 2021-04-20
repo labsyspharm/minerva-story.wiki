@@ -20,7 +20,7 @@
 # Requirements
 
 - The file path to your OME-TIFF or SVS image.
-  - All OME-TIFF channels must be 16-bit integers, as output by the [mcmicro pipeline](https://mcmicro.org/), or unsigned 8-bit integers.
+  - All OME-TIFF channels must be 16-bit integers, as output by the [mcmicro](https://mcmicro.org/) pipeline, or unsigned 8-bit integers.
   - Here's an [example OME-TIFF](https://www.synapse.org/#!Synapse:syn17778717).
 - The file path to a CSV file with marker names, if marker names are not in the OME-XML metadata.
   - Here’s an [example CSV file](https://gist.githubusercontent.com/thejohnhoffer/f08eac0a9e15ad50eeb21f84276c93e4/raw/marker_names.csv) with the correct “marker_names” header.
@@ -38,7 +38,7 @@ When downloading Minerva Author, please be aware of its current technical limita
 - Minerva Author only saves to the folder where the application is launched.
 - You ​should **close the previous Minerva Author tab** before opening a new one.
 - Minerva Author has been tested in Chrome and Firefox. It **does not support** Safari or Internet Explorer.
-- All `.story.json` files require linked files (`.tif`, `.ome.tif`, `.svs`, and `.csv`) to not be moved or deleted.
+- All `.story.json` files require linked files (`.tif`, `.ome.tif`, `.svs`, and `.csv`) not to be moved or deleted.
 
 ## Download links
 
@@ -90,7 +90,7 @@ Note: The duration of this step scales with size of OME-TIFF file.
 <img src="https://user-images.githubusercontent.com/9781588/110489394-5c42fb80-80bd-11eb-8929-e0c1f4a62bbf.png" align="middle" style="border: 1px solid black" width="600px" /> 
 
 
-# 4. Start authoring!
+# 4. Start authoring
 
 ## 4.1 Enter sample info
 
