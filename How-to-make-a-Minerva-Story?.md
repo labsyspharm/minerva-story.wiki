@@ -27,7 +27,7 @@
 - **Optionally**, to create data visualization charts:
   - CSV files matching the formats specified for [data visualizations][44].
   - Here are three example CSV files: [scatterplot.csv](https://gist.githubusercontent.com/thejohnhoffer/f08eac0a9e15ad50eeb21f84276c93e4/raw/scatterplot.csv), [matrix.csv](https://gist.githubusercontent.com/thejohnhoffer/f08eac0a9e15ad50eeb21f84276c93e4/raw/matrix.csv), and [barchart.csv](https://gist.githubusercontent.com/thejohnhoffer/f08eac0a9e15ad50eeb21f84276c93e4/raw/barchart.csv).
-- ***Optionally**, to import cell state segmentation masks:
+- **Optionally**, to import cell state segmentation masks:
   - A 32-bit TIFF or OME-TIFF segmentation image.
   - A CSV file matching the format specified for [cell segmentation masks][45].
 
