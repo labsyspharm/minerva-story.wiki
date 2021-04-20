@@ -19,8 +19,6 @@
 
 # Requirements
 
-You can follow along using this [example dataset](https://github.com/labsyspharm/minerva-story/wiki/Example-Dataset).
-
 - The file path to your `OME-TIFF` or `SVS` image.
   - All `OME-TIFF` channels must be 16-bit integers, as output by the [mcmicro pipeline](https://mcmicro.org/), or unsigned 8-bit integers.
   - Here's an [example OME-TIFF](https://www.synapse.org/#!Synapse:syn17778717).
