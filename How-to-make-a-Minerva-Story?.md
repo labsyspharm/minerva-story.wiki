@@ -135,8 +135,8 @@ Now it's time to add narrative text and annotate the image. Select the "Edit Sto
 ### Then enter the title and narrative description for the waypoint.
 
 - When hosting your Minerva Story:
-    - A colored underline will appear when the marker name in the narrative description matches a marker in the currently active “channel groups” legend.
-    - A link to the GeneCard will appear when the marker name in the narrative description matches a marker in the “database” (two CSV files with links and aliases for cell types and markers).
+    - A colored underline will automatically appear when the marker name in the narrative description matches a marker in the currently active “channel groups” legend.
+    - A link to the GeneCard will automatically appear when the marker name in the narrative description matches a marker in the “database” (two CSV files with links and aliases for cell types and markers).
  
 <img src="https://user-images.githubusercontent.com/9781588/110496681-bcd53700-80c3-11eb-95b3-3923aeff347f.png" align="middle" style="border: 1px solid black" width="800px" /> 
 
