@@ -28,6 +28,12 @@ If you decide to use AWS, you can get started with their documentation to set up
 
 2. [Configure your AWS CLI](https://docs.aws.amazon.com/cli/latest/userguide/cli-configure-quickstart.html#cli-configure-quickstart-config)
 
+3. Create an S3 bucket with [aws s3api create-bucket](https://docs.aws.amazon.com/cli/latest/reference/s3api/create-bucket.html)
+    - use the `--acl public-read` flag to make the bucket publicly available
+
+4. Copy your images to S3 with [aws s3 cp](https://awscli.amazonaws.com/v2/documentation/api/latest/reference/s3/cp.html)
+    - use the `--acl public-read` flag to make the image directory publicly available
+
 # Hosting json
 
 ## Creating a Github repo
