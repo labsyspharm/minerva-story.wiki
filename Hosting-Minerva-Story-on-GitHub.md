@@ -19,7 +19,13 @@ After you have used *Minerva Author* to create your story, follow these instruct
 
 # Hosting images
 
-**Note**: If the total size of your Minerva Story output exceeds 100MB, you should host the `images` directory on a paid web hosting provider such as Amazon S3. Once the images are hosted externally, you should manually update the `Image` array in the `exhibit.json` file to reference the URL of the hosted image directory.
+If the total size of your Minerva Story output exceeds 100MB, you should host the `images` directory on a paid web hosting provider such as Amazon S3. Once the images are hosted externally, you should manually update the `Image` array in the `exhibit.json` file to reference the URL of the hosted image directory.
+
+If you decide to use AWS, you can get started with their documentation to set up the AWS CLI:
+
+1. [Install the AWS CLI](https://docs.aws.amazon.com/cli/latest/userguide/install-cliv2.html)
+
+2. [Configure your AWS CLI](https://docs.aws.amazon.com/cli/latest/userguide/cli-configure-quickstart.html#cli-configure-quickstart-config)
 
 # Hosting json
 
