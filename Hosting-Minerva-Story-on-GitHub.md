@@ -1,13 +1,29 @@
 After you have used *Minerva Author* to create your story, follow these instructions to host your story on the web.
 
-Requirements:
+[Requirements][#requirements]
+
+1. [Hosting Images][#hosting-images]
+2. [Hosting json][#hosting-json]
+    1. [Creating a Github repo][#creating-a-github-repo]
+    2. [Updating your Github repo][#updating-your-github-repo]
+    3. [Activating GitHub Pages][#activating-gitHub-pages]
+
+
+# Requirements
+
 - Files output from Minerva Author
 - GitHub
 - AWS
 
 *Note:* If you are a member of the LSP, the Minerva Team will help you host your story on one of our websites (e.g., cycif.org). Reach out to the Minerva Team in the #minerva-story Slack Channel for assistance. 
 
-# Creating a Github repo
+# Hosting images
+
+**Note**: If the total size of your Minerva Story output exceeds 100MB, you should host the `images` directory on a paid web hosting provider such as Amazon S3. Once the images are hosted externally, you should manually update the `Image` array in the `exhibit.json` file to reference the URL of the hosted image directory.
+
+# Hosting json
+
+## Creating a Github repo
 
 **Note**: You only need to perform this step once before hosting multiple Minerva Stories in separate directories on the same GitHub repository.
 
@@ -21,9 +37,7 @@ Requirements:
 
 - In the new repository, click the "Clipboard" icon to copy the URL to your repository.
 
-# Updating your Github repo
-
-**Note**: If the total size of your Minerva Story output exceeds 100MB, you should host the `images` directory on a paid web hosting provider such as Amazon S3. In that case, you will want to avoid uploading the `images` directory to GitHub, through a `.gitignore` file if using Option #2 (Command Line). Once the images are hosted externally, you should manually update the `Image` array in the `exhibit.json` file to reference the URL of the hosted image directory.
+## Updating your Github repo
 
 ### Option #1 (Drag and Drop)
 
@@ -65,7 +79,7 @@ git push --set-upstream origin main
 
     - Type `git push` to upload your files to your fork on Github.
 
-# Activating GitHub Pages
+## Activating GitHub Pages
 
 - In a web browser, navigate to your Github repository.
 
