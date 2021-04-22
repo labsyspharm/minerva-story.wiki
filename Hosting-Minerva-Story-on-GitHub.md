@@ -1,4 +1,11 @@
-**Note**: this guide is for hosting your own independent Minerva Story pages. 
+After you have used *Minerva Author* to create your story, follow these instructions to host your story on the web.
+
+Requirements:
+- Files output from Minerva Author
+- GitHub
+- AWS
+
+*Note:* If you are a member of the LSP, the Minerva Team will help you host your story on one of our websites (e.g., cycif.org). Reach out to the Minerva Team in the #minerva-story Slack Channel for assistance. 
 
 # Creating a Github repo
 
