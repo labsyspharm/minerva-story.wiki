@@ -1,12 +1,12 @@
 After you have used *Minerva Author* to create your story, follow these instructions to host your story on the web.
 
-[Requirements][#requirements]
+[Requirements](#requirements)
 
-1. [Hosting Images][#hosting-images]
-2. [Hosting json][#hosting-json]
-    1. [Creating a Github repo][#creating-a-github-repo]
-    2. [Updating your Github repo][#updating-your-github-repo]
-    3. [Activating GitHub Pages][#activating-gitHub-pages]
+1. [Hosting Images](#hosting-images)
+2. [Hosting json](#hosting-json)
+    1. [Creating a Github repo](#creating-a-github-repo)
+    2. [Updating your Github repo](#updating-your-github-repo)
+    3. [Activating GitHub Pages](#activating-gitHub-pages)
 
 
 # Requirements
