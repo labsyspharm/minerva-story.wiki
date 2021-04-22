@@ -2,12 +2,13 @@ After you have used *Minerva Author* to create your story, follow these instruct
 
 [Requirements](#requirements)
 
-1. [Hosting Images](#hosting-images)
-2. [Hosting json](#hosting-json)
+1. [Hosting JPEG Images](#hosting-images)
+2. [Hosting JSON configuration files](#hosting-json)
     1. [Creating a Github repo](#creating-a-github-repo)
     2. [Updating your Github repo](#updating-your-github-repo)
     3. [Activating GitHub Pages](#activating-gitHub-pages)
 
+![Minerva Author Architecture](https://user-images.githubusercontent.com/9781588/115775721-3af25200-a381-11eb-8473-bdf2371d0f16.png)
 
 # Requirements
 
