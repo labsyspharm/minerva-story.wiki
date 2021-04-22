@@ -3,6 +3,8 @@ After you have used *Minerva Author* to create your story, follow these instruct
 [Requirements](#requirements)
 
 1. [Hosting JPEG Images](#hosting-images)
+    1. [Uploading to AWS S3](#uploading-to-s3)
+    2. [Configuring the image path](#configuring-the-image-path)
 2. [Hosting JSON configuration files](#hosting-json)
     1. [Creating a Github repo](#creating-a-github-repo)
     2. [Updating your Github repo](#updating-your-github-repo)
@@ -22,6 +24,8 @@ After you have used *Minerva Author* to create your story, follow these instruct
 
 If the total size of your Minerva Story output exceeds 100MB, you should host the `images` directory on a paid web hosting provider such as Amazon S3. Once the images are hosted externally, you should manually update the `Image` array in the `exhibit.json` file to reference the URL of the hosted image directory.
 
+## Uploading to S3
+
 If you decide to use AWS, you can get started with their documentation to set up the AWS CLI:
 
 1. [Install the AWS CLI](https://docs.aws.amazon.com/cli/latest/userguide/install-cliv2.html)
@@ -34,7 +38,9 @@ If you decide to use AWS, you can get started with their documentation to set up
 4. Copy your images to S3 with [aws s3 cp](https://awscli.amazonaws.com/v2/documentation/api/latest/reference/s3/cp.html)
     - use the `--acl public-read` flag to make the image directory publicly available
 
-**Note:** Once you upload your images to S3, you will need to edit the `exhibit.json` file in your Minerva Story, where `YOUR_S3_BUCKET/YOUR_PATH_TO_YOUR_IMAGES` should be replaced with the location on AWS S3 where you have uploaded your `images` directory.
+## Configuring the image path
+
+Once you upload your images to S3, you will need to edit the `exhibit.json` file in your Minerva Story, where `YOUR_S3_BUCKET/YOUR_PATH_TO_YOUR_IMAGES` should be replaced with the location on AWS S3 where you have uploaded your `images` directory.
 ```
   "Images": [
     {
