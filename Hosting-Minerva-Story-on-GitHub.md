@@ -16,7 +16,7 @@ After you have used *Minerva Author* to create your story, follow these instruct
 
 ![Minerva Author Architecture](https://user-images.githubusercontent.com/9781588/115775721-3af25200-a381-11eb-8473-bdf2371d0f16.png)
 
-*Note:* If you are a member of the LSP, the Minerva Team will help you host your story on one of our websites (e.g., cycif.org). Reach out to the Minerva Team in the #minerva-story Slack Channel for assistance. 
+**Note:** If you are a member of the LSP, the Minerva Team will help you host your story on one of our websites (e.g., cycif.org). Reach out to the Minerva Team in the #minerva-story Slack Channel for assistance. 
 
 # Hosting images
 
@@ -34,7 +34,7 @@ If you decide to use AWS, you can get started with their documentation to set up
 4. Copy your images to S3 with [aws s3 cp](https://awscli.amazonaws.com/v2/documentation/api/latest/reference/s3/cp.html)
     - use the `--acl public-read` flag to make the image directory publicly available
 
-*Note:* Once you upload your images to S3, you will need to edit the `exhibit.json` file in your Minerva Story, where `YOUR_S3_BUCKET/YOUR_PATH_TO_YOUR_IMAGES` should be replaced with the location on AWS S3 where you have uploaded your `images` directory.
+**Note:** Once you upload your images to S3, you will need to edit the `exhibit.json` file in your Minerva Story, where `YOUR_S3_BUCKET/YOUR_PATH_TO_YOUR_IMAGES` should be replaced with the location on AWS S3 where you have uploaded your `images` directory.
 ```
   "Images": [
     {
