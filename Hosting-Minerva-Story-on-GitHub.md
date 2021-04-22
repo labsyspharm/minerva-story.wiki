@@ -38,9 +38,9 @@ Once you upload your images to S3, you will need to edit the `exhibit.json` file
 ```
   "Images": [
     {
-      "Name": "i0",
-      "Description": "Primary Lung Cancer [M-003]",
       "Path": "https://s3.amazonaws.com/YOUR_S3_BUCKET/YOUR_PATH_TO_YOUR_IMAGES",
+      "Description": "***",
+      "Name": "i0",
       "Width": ***,
       "Height": ***,
       "MaxLevel": *
