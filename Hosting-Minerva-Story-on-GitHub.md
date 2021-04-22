@@ -52,7 +52,7 @@ index.html
 ```
 git init
 git remote add origin YOUR_URL
-git add -A
+git add 'exhibit.json' 'data' 'index.html'
 git commit -m 'initial commit'
 git push --set-upstream origin main
 ```
