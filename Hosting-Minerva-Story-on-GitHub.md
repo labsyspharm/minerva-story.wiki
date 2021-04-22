@@ -15,7 +15,6 @@ After you have used *Minerva Author* to create your story, follow these instruct
 - Access to a provider (such as AWS S3) to host a large image directory
 
 ![Minerva Author Architecture](https://user-images.githubusercontent.com/9781588/115775721-3af25200-a381-11eb-8473-bdf2371d0f16.png)
-- The two required stepsHosting JPEG Images
 
 *Note:* If you are a member of the LSP, the Minerva Team will help you host your story on one of our websites (e.g., cycif.org). Reach out to the Minerva Team in the #minerva-story Slack Channel for assistance. 
 
