@@ -2,13 +2,13 @@ After you have used **Minerva Author** to create your story, follow these instru
 
 [Requirements](#requirements)
 
-1. [Host JPEG Images](#hosting-images)
-    1. [Uploading to AWS S3](#uploading-to-s3)
-    2. [Configuring the image path](#configuring-the-image-path)
+1. [Host JPEG Images](#host-images)
+    1. [Uploading to AWS S3](#upload-to-s3)
+    2. [Configuring the image path](#configure-the-image-path)
 2. [Host JSON configuration files](#hosting-json)
-    1. [Create a Github repo](#creating-a-github-repo)
-    2. [Update your Github repo](#updating-your-github-repo)
-    3. [Activate GitHub Pages](#activating-gitHub-pages)
+    1. [Create a Github repo](#create-a-github-repo)
+    2. [Update your Github repo](#update-your-github-repo)
+    3. [Activate GitHub Pages](#activate-GitHub-pages)
 
 # Requirements
 
