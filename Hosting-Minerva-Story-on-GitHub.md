@@ -1,8 +1,8 @@
-**Note**:  this guide is for hosting your own independent Minerva Story pages.
+**Note**: this guide is for hosting your own independent Minerva Story pages. 
 
 # Creating a Github repo
 
-**Note**: You only need to perform this step once before hosting multiple Minerva Stories in separate directories.
+**Note**: You only need to perform this step once before hosting multiple Minerva Stories in separate directories on the same GitHub repository.
 
 - Navigate to [github.com/new](https://github.com/new)
 
