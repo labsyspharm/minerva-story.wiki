@@ -20,7 +20,7 @@
 
 - Files output from Minerva Author
      - JPEG images
-     - JSON configuration files
+     - JSON configuration files that follow [this schema](https://labsyspharm.github.io/minerva-story/json-schema/exhibit/build/)
 - Access to a provider (such as AWS S3) to host a large image directory
 - A GitHub account (to host the JSON configuration files on GitHub Pages)
 
