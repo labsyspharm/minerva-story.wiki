@@ -1,4 +1,8 @@
-**Minerva Author** is the tool that helps you easily author your own Minerva story. Below are step-by-step instructions on how to download, install, and get started using Minerva Author.
+**Minerva Author** is the tool that allows you to easily create your own Minerva Story. Authoring a Minerva Story involves looking at the data, creating a series of waypoints and accompanying text that directs users to areas of interest. The author also selects channel groups and may choose to include any data visualization charts. Watch the short video on the authoring tool before getting started. Below are step-by-step instructions on how to download, install, and use Minerva Author to create your Minerva Story.
+
+<div align="left">
+  <a href="https://vimeo.com/438339590?autoplay=1" target="_blank"><img src="https://user-images.githubusercontent.com/9781588/115442489-11e68b80-a1e0-11eb-8305-de7392f39ed3.png" style="border: 1px solid black" width="700px"> </a>
+</div>
 
 [Requirements][0]
 
@@ -12,10 +16,6 @@
     4. [Import data visualizations][44]
     5. [Import cell segmentation masks][45]
 5. [Save and publish][5]
-
-<div align="left">
-  <a href="https://vimeo.com/438339590?autoplay=1" target="_blank"><img src="https://user-images.githubusercontent.com/9781588/115442489-11e68b80-a1e0-11eb-8305-de7392f39ed3.png" style="border: 1px solid black" width="700px"> </a>
-</div>
 
 # Requirements
 
