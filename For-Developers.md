@@ -1,6 +1,6 @@
 ## Minerva Architecture
 
-Minerva follows a client-server architecture for delivering content. Images in OME-TIFF format are imported into **Minerva Author** where a user sets image settings and annotations. **Minerva Author** then renders image pyramids and a configuration file that is read by **Minerva Story** to deliver the content to clients.
+Minerva software is described in [Hoffer et al., JOSS, 2020](https://joss.theoj.org/papers/10.21105/joss.02579) and follows a client-server architecture for delivering content. Images in OME-TIFF format are imported into **Minerva Author** where a user sets image settings and annotations. **Minerva Author** then renders image pyramids and a configuration file that is read by **Minerva Story** to deliver the content to clients.
 
 ![Minerva Author Architecture](https://user-images.githubusercontent.com/9781588/115775721-3af25200-a381-11eb-8473-bdf2371d0f16.png)
 
