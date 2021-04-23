@@ -24,7 +24,7 @@
 - Access to a provider (such as AWS S3) to host a large image directory
 - A GitHub account (to host the JSON configuration files on GitHub Pages)
 
-# Host JPEG images
+# 1. Host JPEG images
 
 If the total size of your Minerva Story output exceeds 100MB, you should host the `images` directory on a paid web hosting provider such as Amazon S3. Once the images are hosted externally, you should manually update the `Image` array in the `exhibit.json` file to reference the URL of the hosted image directory.
 
@@ -58,7 +58,7 @@ Once you upload your images to S3, you will need to edit the `exhibit.json` file
   ],
 ```
 
-# Host JSON configuration files
+# 2. Host JSON configuration files
 
 ## Create a GitHub repo
 
