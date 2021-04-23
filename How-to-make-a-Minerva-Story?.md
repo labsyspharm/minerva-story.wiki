@@ -4,6 +4,8 @@
   <a href="https://vimeo.com/438339590?autoplay=1" target="_blank"><img src="https://user-images.githubusercontent.com/9781588/115442489-11e68b80-a1e0-11eb-8305-de7392f39ed3.png" style="border: 1px solid black" width="700px"> </a>
 </div>
 
+# Table of Contents
+
 [Requirements][0]
 
 1. [Download Minerva Author][1]
