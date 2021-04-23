@@ -1,4 +1,4 @@
-## Multiplexed immunofluorescence images of a lung adenocarcinoma
+### Instructions
 This example dataset is a valuable resource for the development of multiplexed image viewing tools like Minerva. Download the files to your local computer and use them as inputs to practice using **Minerva Author**. For practice, try to reproduce the two stories created to describe [histologic features](https://www.cycif.org/data/du-lin-rashid-nat-protoc-2019/osd-LUNG_3.html) and quantitative [single-cell data analysis](https://www.cycif.org/data/du-lin-rashid-nat-protoc-2019/osd-LUNG_3_DATA.html).
 
 ### About the Dataset
