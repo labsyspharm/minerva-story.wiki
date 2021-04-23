@@ -1,4 +1,6 @@
-After you have used **Minerva Author** to create your story, follow these instructions to host your story on the web.
+After you have used **Minerva Author** to create your story, follow these instructions to host your story on the web. **Note:** If you are a member of the LSP, the Minerva Team will help you host your story on one of our websites (e.g., cycif.org). Reach out to the Minerva Team in the #minerva-story Slack Channel for assistance. 
+
+![Minerva Author Architecture](https://user-images.githubusercontent.com/9781588/115775721-3af25200-a381-11eb-8473-bdf2371d0f16.png)
 
 [Requirements](#requirements)
 
@@ -17,10 +19,6 @@ After you have used **Minerva Author** to create your story, follow these instru
      - JSON configuration files
 - Access to a provider (such as AWS S3) to host a large image directory
 - A GitHub account (to host the JSON configuration files on GitHub Pages)
-
-![Minerva Author Architecture](https://user-images.githubusercontent.com/9781588/115775721-3af25200-a381-11eb-8473-bdf2371d0f16.png)
-
-**Note:** If you are a member of the LSP, the Minerva Team will help you host your story on one of our websites (e.g., cycif.org). Reach out to the Minerva Team in the #minerva-story Slack Channel for assistance. 
 
 # Host JPEG images
 
