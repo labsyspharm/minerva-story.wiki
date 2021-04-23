@@ -2,29 +2,31 @@ After you have used **Minerva Author** to create your story, follow these instru
 
 [Requirements](#requirements)
 
-1. [Host JPEG Images](#host-images)
-    1. [Uploading to AWS S3](#upload-to-s3)
-    2. [Configuring the image path](#configure-the-image-path)
-2. [Host JSON configuration files](#hosting-json)
-    1. [Create a Github repo](#create-a-github-repo)
-    2. [Update your Github repo](#update-your-github-repo)
+1. [Host JPEG images](#host-jpeg-images)
+    1. [Upload images to AWS S3](#upload-images-to-s3)
+    2. [Configure the image path](#configure-the-image-path)
+2. [Host JSON configuration files](#host-json-configuration-files)
+    1. [Create a GitHub repo](#create-a-github-repo)
+    2. [Update your GitHub repo](#update-your-github-repo)
     3. [Activate GitHub Pages](#activate-GitHub-pages)
 
 # Requirements
 
 - Files output from Minerva Author
-- A GitHub account (to host the configuration files on GitHub Pages)
+     - JPEG images
+     - JSON configuration files
 - Access to a provider (such as AWS S3) to host a large image directory
+- A GitHub account (to host the JSON configuration files on GitHub Pages)
 
 ![Minerva Author Architecture](https://user-images.githubusercontent.com/9781588/115775721-3af25200-a381-11eb-8473-bdf2371d0f16.png)
 
 **Note:** If you are a member of the LSP, the Minerva Team will help you host your story on one of our websites (e.g., cycif.org). Reach out to the Minerva Team in the #minerva-story Slack Channel for assistance. 
 
-# Host images
+# Host JPEG images
 
 If the total size of your Minerva Story output exceeds 100MB, you should host the `images` directory on a paid web hosting provider such as Amazon S3. Once the images are hosted externally, you should manually update the `Image` array in the `exhibit.json` file to reference the URL of the hosted image directory.
 
-## Uploading to S3
+## Upload images to S3
 
 If you decide to use AWS, you can get started with their documentation to set up the AWS CLI:
 
@@ -54,7 +56,7 @@ Once you upload your images to S3, you will need to edit the `exhibit.json` file
   ],
 ```
 
-# Host json
+# Host JSON configuration files
 
 ## Create a GitHub repo
 
