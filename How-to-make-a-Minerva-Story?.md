@@ -58,8 +58,8 @@ Alternatively, click [here](https://github.com/labsyspharm/minerva-story/wiki/Ho
 
 * Unzip the downloaded file
 * Run the executable:
-  - On Windows, Double-click on the executable file **minerva_author.exe**.
-  - On MacOS, Right-click and "Open" the executable file **minerva_author**.
+  - On Windows, double-click on the executable file **minerva_author.exe**.
+  - On MacOS, right-click and "Open" the executable file **minerva_author**.
 
 This will open a terminal on your computer and begin running the program
 <img src="https://user-images.githubusercontent.com/31513137/78614058-83ed6c00-783b-11ea-83da-8c80c519b483.png" align="middle" style="border: 1px solid black" width="600px" /> 
