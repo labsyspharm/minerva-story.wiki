@@ -12,7 +12,7 @@ As described in [Rashid et al., Scientific Data, 2019](https://www.nature.com/ar
 ### Channel Names
 
 <!-- https://www.synapse.org/#!Synapse:syn21815856/files/ -->
-- [marker_name.csv](https://gist.githubusercontent.com/thejohnhoffer/f08eac0a9e15ad50eeb21f84276c93e4/raw/marker_name.csv)
+- [marker_name.csv](https://gist.githubusercontent.com/thejohnhoffer/f08eac0a9e15ad50eeb21f84276c93e4/raw/marker_names.csv)
 
 ### Visualization Charts
 
