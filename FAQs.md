@@ -14,7 +14,7 @@ Yes! We have developed Minerva Author as a user friendly program to allow you to
 
 Yes.
 
-**5. Does Minerva work for tissue micro-arrays (TMAs)?**
+**5. Does Minerva work for tissue microarrays (TMAs)?**
 
 Yes.
 
