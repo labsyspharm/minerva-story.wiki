@@ -1,4 +1,10 @@
 <!--- Follow [@Minerva]() on Twitter --->
+## 2021
+### March
+> **2021.03.17** John Hoffer, Robert Krueger and Madison Tyler present Minerva Author, Story, and Analysis at the HTAN MCWG.
+> **2021.03.24** John Hoffer, Jeremy Muhlich and Madison Tyler lead a tutorial for HTAN Consortium on "Minerva Author: File Import."
+> **2021.03.31** John Hoffer, Jeremy Muhlich and Madison Tyler lead a tutorial for HTAN Consortium on "Minerva Author: Interactive Charts."
+
 
 ## 2020
 <!--- 
