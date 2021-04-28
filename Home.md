@@ -1,9 +1,5 @@
-This is the headquarters for Minerva documentation where you will find information for users, viewers, developers, and anyone interested in Minerva. Here, you will find the source code, instructions for using Minerva Author, hosting your Minerva Story on the web, and updates on our latest releases and bug fixes. 
-
-[![IMAGE ALT TEXT HERE](https://user-images.githubusercontent.com/31513137/78613583-3de3d880-783a-11ea-81fb-bd3253eb15da.png)](https://www.youtube.com/watch?v=MH3HSx_jsEg&feature=youtu.be)
-
 ## What is Minerva?
-**Minerva** is a suite of software tools for tissue atlases and digital pathology that enables interactive viewing and fast sharing of large image data. It comprises of **Minerva Author**, a tool that lets you easily create and annotate images, and **Minerva Story**, a narrative image viewer for web hosting.
+**Minerva** is a suite of software tools for tissue atlases and digital pathology that enables interactive viewing and fast sharing of large image data. It comprises of **Minerva Author**, a tool that lets you easily create and annotate images, and **Minerva Story**, a narrative image viewer for web hosting. This is the headquarters for Minerva documentation where you will find information for users, viewers, developers, and anyone interested in Minerva. Here, you will find the source code, instructions for using Minerva Author, hosting your Minerva Story on the web, and updates on our latest releases and bug fixes. 
 
 - **For users (authors)**: If you are interested in [creating a Minerva Story](https://github.com/labsyspharm/minerva-story/wiki/How-to-make-a-Minerva-Story%3F), start by downloading this [example dataset](https://github.com/labsyspharm/minerva-story/wiki/Example-Dataset). Keep an eye out for [new releases and tell us if you find a bug](https://github.com/labsyspharm/minerva-story/wiki/Releases-and-Bug-Fixes).
 
@@ -13,6 +9,7 @@ This is the headquarters for Minerva documentation where you will find informati
 
 - **For everyone:** If you are interested in learning who the [people on the Minerva Team](https://github.com/labsyspharm/minerva-story/wiki/Meet-the-Team) are or hearing about [Minerva news and updates](https://github.com/labsyspharm/minerva-story/wiki/Meet-the-Team).
 
+[![IMAGE ALT TEXT HERE](https://user-images.githubusercontent.com/31513137/78613583-3de3d880-783a-11ea-81fb-bd3253eb15da.png)](https://www.youtube.com/watch?v=MH3HSx_jsEg&feature=youtu.be)
 
 ***
 
