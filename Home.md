@@ -3,21 +3,26 @@ This is the headquarters for Minerva documentation where you will find informati
 ## Table of Contents
 
 For users (authors):
+
 [Create a Minerva Story](https://github.com/labsyspharm/minerva-story/wiki/How-to-make-a-Minerva-Story%3F)
 
 [Example Dataset](https://github.com/labsyspharm/minerva-story/wiki/Example-Dataset)
 
 For viewers:
+
 [Minerva Story Web Hosting](https://github.com/labsyspharm/minerva-story/wiki/Hosting-Minerva-Story-on-GitHub)
 
 [Example Stories](https://github.com/labsyspharm/minerva-story/wiki/Example-Stories)
 
 For developers: 
+
 [Contribution Guidelines](https://github.com/labsyspharm/minerva-story/wiki/Contribution-Guidelines)
 
 [For Developers](https://github.com/labsyspharm/minerva-story/wiki/For-Developers)
 
 [Releases and Bugs](https://github.com/labsyspharm/minerva-story/wiki/Releases-and-Bug-Fixes)
+
+General:
 
 [Meet the Team](https://github.com/labsyspharm/minerva-story/wiki/Meet-the-Team)
 
