@@ -7,11 +7,11 @@ This is the headquarters of Minerva Documentation. Here, you will find the sourc
 
 ***
 
-<!---
 ## Minerva Story
 
 [![IMAGE ALT TEXT HERE](https://user-images.githubusercontent.com/31513137/78613583-3de3d880-783a-11ea-81fb-bd3253eb15da.png)](https://www.youtube.com/watch?v=MH3HSx_jsEg&feature=youtu.be)
 
+<!---
 
 ## Minerva Author
 
