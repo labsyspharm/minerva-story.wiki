@@ -5,13 +5,13 @@ This is the headquarters for Minerva documentation where you will find informati
 ## What is Minerva?
 **Minerva** is a suite of software tools for tissue atlases and digital pathology that enables interactive viewing and fast sharing of large image data. It comprises of **Minerva Author**, a tool that lets you easily create and annotate images, and **Minerva Story**, a narrative image viewer for web hosting.
 
-**For users (authors)**: If you are interested in [creating a Minerva Story](https://github.com/labsyspharm/minerva-story/wiki/How-to-make-a-Minerva-Story%3F), start by downloading this [example dataset](https://github.com/labsyspharm/minerva-story/wiki/Example-Dataset). Keep an eye out for [new releases and tell us if you find a bug](https://github.com/labsyspharm/minerva-story/wiki/Releases-and-Bug-Fixes).
+- **For users (authors)**: If you are interested in [creating a Minerva Story](https://github.com/labsyspharm/minerva-story/wiki/How-to-make-a-Minerva-Story%3F), start by downloading this [example dataset](https://github.com/labsyspharm/minerva-story/wiki/Example-Dataset). Keep an eye out for [new releases and tell us if you find a bug](https://github.com/labsyspharm/minerva-story/wiki/Releases-and-Bug-Fixes).
 
-**For viewers:** If you are interested in [hosting a Minerva Story on the web](https://github.com/labsyspharm/minerva-story/wiki/Hosting-Minerva-Story-on-GitHub), start by viewing some completed [example stories](https://github.com/labsyspharm/minerva-story/wiki/Example-Stories) hosted on our website.
+- **For viewers:** If you are interested in [hosting a Minerva Story on the web](https://github.com/labsyspharm/minerva-story/wiki/Hosting-Minerva-Story-on-GitHub), start by viewing some completed [example stories](https://github.com/labsyspharm/minerva-story/wiki/Example-Stories) hosted on our website.
 
-**For developers:** If you are interested in contributing to Minerva as a developer, read the [contribution guidelines](https://github.com/labsyspharm/minerva-story/wiki/Contribution-Guidelines) and the information [for developers](https://github.com/labsyspharm/minerva-story/wiki/For-Developers). 
+- **For developers:** If you are interested in contributing to Minerva as a developer, read the [contribution guidelines](https://github.com/labsyspharm/minerva-story/wiki/Contribution-Guidelines) and the information [for developers](https://github.com/labsyspharm/minerva-story/wiki/For-Developers). 
 
-**For everyone:** If you are interested in learning who the [people on the Minerva Team](https://github.com/labsyspharm/minerva-story/wiki/Meet-the-Team) are or hearing about [Minerva news and updates](https://github.com/labsyspharm/minerva-story/wiki/Meet-the-Team).
+- **For everyone:** If you are interested in learning who the [people on the Minerva Team](https://github.com/labsyspharm/minerva-story/wiki/Meet-the-Team) are or hearing about [Minerva news and updates](https://github.com/labsyspharm/minerva-story/wiki/Meet-the-Team).
 
 
 ***
