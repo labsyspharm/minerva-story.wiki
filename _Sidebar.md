@@ -4,8 +4,6 @@
 
 <!-- [Tutorial Videos](https://github.com/labsyspharm/minerva-story/wiki/Tutorial-Videos) -->
 
-[Contribution Guidelines](https://github.com/labsyspharm/minerva-story/wiki/Contribution-Guidelines)
-
 [Create a Minerva Story](https://github.com/labsyspharm/minerva-story/wiki/How-to-make-a-Minerva-Story%3F)
 
 <!-- * [Infovis Charts](https://github.com/labsyspharm/minerva-story/wiki/Infovis-Charts-Extensions) -->
@@ -14,15 +12,17 @@
 
 [Minerva Story Web Hosting](https://github.com/labsyspharm/minerva-story/wiki/Hosting-Minerva-Story-on-GitHub)
 
-[Releases and Bugs](https://github.com/labsyspharm/minerva-story/wiki/Releases-and-Bug-Fixes)
-
 [Example Dataset](https://github.com/labsyspharm/minerva-story/wiki/Example-Dataset)
+
+[Contribution Guidelines](https://github.com/labsyspharm/minerva-story/wiki/Contribution-Guidelines)
 
 [For Developers](https://github.com/labsyspharm/minerva-story/wiki/For-Developers)
 
-[Minerva News](https://github.com/labsyspharm/minerva-story/wiki/Minerva-News)
+[Releases and Bugs](https://github.com/labsyspharm/minerva-story/wiki/Releases-and-Bug-Fixes)
 
 [Meet the Team](https://github.com/labsyspharm/minerva-story/wiki/Meet-the-Team)
+
+[Minerva News](https://github.com/labsyspharm/minerva-story/wiki/Minerva-News)
 
 [Citing Minerva](https://github.com/labsyspharm/minerva-story/wiki/Citing-Minerva)
 
