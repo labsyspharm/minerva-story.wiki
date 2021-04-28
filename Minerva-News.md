@@ -9,7 +9,7 @@
 
 ## 2020
 ### October
-> **2021.10.15** Manuscript published in JOSS![https://doi.org/10.21105/joss.02579]
+> **2021.10.15** Manuscript published in JOSS!(https://doi.org/10.21105/joss.02579)
 
 ### April
 > **2020.04.24** New version (v1.1.0) of Minerva Author with significantly improved UI and many bug fixes released today!
@@ -17,14 +17,12 @@
 > **2020.04.16** Congratulations to Danae Argyropoulou for winning the "Best Story" Award among beta user tutorial participants!
 
 ### March
-> **2020.03.27** Rumana Rashid and John Hoffer host a virtual tutorial for beta users composed of a mix of basic biologists, clinicians, and computational scientists.
-
 > **2020.03.30** Pre-print of Minerva available on BioRxiv! [https://www.biorxiv.org/content/10.1101/2020.03.27.001834v1](https://www.biorxiv.org/content/10.1101/2020.03.27.001834v1)
+
+> **2020.03.27** Rumana Rashid and John Hoffer host a virtual tutorial for beta users composed of a mix of basic biologists, clinicians, and computational scientists.
 
 ### February
 > **2020.02.06** Director of the Breast Immunology Laboratory at Dana Farber WCP, Jennifer Guerriero, PhD, presents a Minerva story on BRCA mutated tumors at the ASCO-SITC meeting. [https://cycif.org/BRCATNBC](https://cycif.org/BRCATNBC)
-
-
 
 
 
