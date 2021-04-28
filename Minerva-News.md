@@ -30,6 +30,10 @@
 
 > **2020.04.24** New version (v1.1.0) of Minerva Author with significantly improved UI and many bug fixes released today!
 
+### October
+
+> **2021.10.15** Manuscript published in JOSS! [https://doi.org/10.21105/joss.02579]
+
 <!--- 
 > **2020.03.25** XXX presents a Minerva story of XXX at the XXX meeting. [www.linktospecificminervastoryhere.com]()
 
