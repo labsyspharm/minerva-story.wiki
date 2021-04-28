@@ -9,7 +9,7 @@
 
 ## 2020
 ### October
-> **2021.10.15** Manuscript published in JOSS!(https://doi.org/10.21105/joss.02579)
+> **2021.10.15** Manuscript published in JOSS! [https://doi.org/10.21105/joss.02579](https://doi.org/10.21105/joss.02579)
 
 ### April
 > **2020.04.24** New version (v1.1.0) of Minerva Author with significantly improved UI and many bug fixes released today!
