@@ -4,29 +4,29 @@ This is the headquarters for Minerva documentation where you will find informati
 
 For users (authors):
 
-[Create a Minerva Story](https://github.com/labsyspharm/minerva-story/wiki/How-to-make-a-Minerva-Story%3F)
+-[Create a Minerva Story](https://github.com/labsyspharm/minerva-story/wiki/How-to-make-a-Minerva-Story%3F)
 
-[Example Dataset](https://github.com/labsyspharm/minerva-story/wiki/Example-Dataset)
+-[Example Dataset](https://github.com/labsyspharm/minerva-story/wiki/Example-Dataset)
 
 For viewers:
 
-[Minerva Story Web Hosting](https://github.com/labsyspharm/minerva-story/wiki/Hosting-Minerva-Story-on-GitHub)
+-[Minerva Story Web Hosting](https://github.com/labsyspharm/minerva-story/wiki/Hosting-Minerva-Story-on-GitHub)
 
-[Example Stories](https://github.com/labsyspharm/minerva-story/wiki/Example-Stories)
+-[Example Stories](https://github.com/labsyspharm/minerva-story/wiki/Example-Stories)
 
 For developers: 
 
-[Contribution Guidelines](https://github.com/labsyspharm/minerva-story/wiki/Contribution-Guidelines)
+-[Contribution Guidelines](https://github.com/labsyspharm/minerva-story/wiki/Contribution-Guidelines)
 
-[For Developers](https://github.com/labsyspharm/minerva-story/wiki/For-Developers)
+-[For Developers](https://github.com/labsyspharm/minerva-story/wiki/For-Developers)
 
-[Releases and Bugs](https://github.com/labsyspharm/minerva-story/wiki/Releases-and-Bug-Fixes)
+-[Releases and Bugs](https://github.com/labsyspharm/minerva-story/wiki/Releases-and-Bug-Fixes)
 
 General:
 
-[Meet the Team](https://github.com/labsyspharm/minerva-story/wiki/Meet-the-Team)
+-[Meet the Team](https://github.com/labsyspharm/minerva-story/wiki/Meet-the-Team)
 
-[Minerva News](https://github.com/labsyspharm/minerva-story/wiki/Meet-the-Team)
+-[Minerva News](https://github.com/labsyspharm/minerva-story/wiki/Meet-the-Team)
 
 ## What is Minerva?
 **Minerva** is a suite of software tools for tissue atlases and digital pathology that enables interactive viewing and fast sharing of large image data. It comprises of **Minerva Author**, a tool that lets you easily create and annotate images, and **Minerva Story**, a narrative image viewer for web hosting.
