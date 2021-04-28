@@ -3,6 +3,8 @@ This is the headquarters of Minerva Documentation. Here, you will find the sourc
 ## What is Minerva?
 **Minerva** is a suite of software tools for tissue atlases and digital pathology that enables interactive viewing and fast sharing of large image data. It comprises of **Minerva Author**, a tool that lets you easily create and annotate images, and **Minerva Story**, a narrative image viewer for web hosting.
 
+[![IMAGE ALT TEXT HERE](https://user-images.githubusercontent.com/31513137/78613583-3de3d880-783a-11ea-81fb-bd3253eb15da.png)](https://www.youtube.com/watch?v=MH3HSx_jsEg&feature=youtu.be)
+
 ***
 
 <!---
