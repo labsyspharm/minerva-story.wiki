@@ -1,5 +1,7 @@
 **Minerva Author** is the tool for annotating (through the process of authoring) large image data to create a Minerva Story. Authoring a Minerva Story involves looking at the data and creating a series of waypoints and accompanying text that directs viewers to areas of interest. The author (you) selects groups of markers (AKA channel groups) for each waypoint and may also choose to include data visualization charts to further describe the data. This page contains step-by-step instructions to download, install, and use Minerva Author to create a story describing your image data.
 
+For an instructional document on preparing Minerva Stories within the LSP, see [The Minerva Story Planning Guide](https://github.com/labsyspharm/minerva-story/wiki/MinervaStory-planning-guide-V6.docx).
+
 # Table of Contents
 
 [Requirements][0]
