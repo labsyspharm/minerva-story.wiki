@@ -42,7 +42,7 @@ We are actively developing the Minerva suite of tools to transform large image d
 |  	        | Concept | Req. Review | Development | Documentation |  Release  | Version | Publication |
 | :---        |     :---:      |     :---:     |     :---:      |     :---:    |     :---:      |     :---:     |     :---:     |
 | **Minerva Story**   |:heavy_check_mark:|:heavy_check_mark:|:heavy_check_mark:     |:heavy_check_mark:|:heavy_check_mark:|v1.0.0  |.    |
-| **Minerva Author**   |:heavy_check_mark:| :heavy_check_mark:| :heavy_check_mark:   |:heavy_check_mark: |:heavy_check_mark:|v1.8.0|. |
+| **Minerva Author**   |:heavy_check_mark:| :heavy_check_mark:| :heavy_check_mark:   |:heavy_check_mark: |:heavy_check_mark:|v1.10.6|. |
 | **Minerva Cloud**   |:heavy_check_mark:|:heavy_check_mark:| :heavy_check_mark:   | | | | |
 | **Minerva Analysis**   |:heavy_check_mark:|:heavy_check_mark:| :heavy_check_mark:   | | | ||
 | **Minerva Atlas**   |:heavy_check_mark:|:heavy_check_mark:| :heavy_check_mark:    || | |  |
