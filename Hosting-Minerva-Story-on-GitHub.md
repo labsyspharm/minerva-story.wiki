@@ -1,5 +1,7 @@
 If you're publishing to the Harvard Tissue Atlas, [read the protocol here instead](https://github.com/labsyspharm/minerva-story-upload).
 
+This is a general-purpose guide for publishing standalone Minerva Story pages.
+
 **Minerva Story** is the primary user-facing interface for interacting with the story on the web. Anyone familiar with GitHub and AWS can get a Minerva Story hosted on the web and running in a few hours. The rendered images output by Minerva Author are stored on a cloud host (e.g. Amazon Web Services S3) which Minerva Story reads to render to the client and renders using client-side JavaScript (.JS). Because rendering and interaction is performed on the client, no special backend software is needed. Images rendered by Minerva story (in JPEG) are compatible with multiple devices, including cell phones. The thickness of the arrows indicates the size of data transferred. First, use **Minerva Author** to create your story, then follow these step-by-step instructions to host your story on the web. 
 
 **Note:** If you are a member of the LSP, the Minerva Team will help you host your story on one of our websites (e.g., cycif.org). Reach out to the Minerva Team in the #minerva-story Slack Channel for assistance. 
