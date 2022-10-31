@@ -281,7 +281,7 @@ An example of lensing within a Waypoint:
       "Waypoints": [
         {
           "Lensing": {
-            "Group": "Nuclei Channel",
+            "Group": "Lensing Channel Group",
             "Rad": 100
           },
           "Zoom": 0.5,
