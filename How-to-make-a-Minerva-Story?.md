@@ -268,7 +268,7 @@ You may add a "Lensing" configuration with the following properties:
 - "Group" must match the `Name` of an item in the `Groups` array:
 - "Rad" optionally specifies the radius of the lens in screen pixels:
 
-The "Lensing" may be defined at the top level such as
+The "Lensing" may be defined for all waypoints with:
 
 ```json
 {
@@ -279,7 +279,7 @@ The "Lensing" may be defined at the top level such as
 }
 ```
 
-The lensing may also be defined within a Waypoint:
+The lensing may also be defined within a waypoint:
 
 ```json
   "Stories": [
