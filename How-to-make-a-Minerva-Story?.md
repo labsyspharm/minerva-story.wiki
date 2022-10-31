@@ -297,9 +297,9 @@ The lensing may also be defined within a waypoint:
           "Group": "Example Channel Group",
           "Description": "In this tissue specimen...",
         },
-     ]
-   }
- ]
+      ]
+    }
+  ]
 ```
 
 <!---
