@@ -16,6 +16,8 @@ For an instructional document on preparing Minerva Stories within the LSP, see [
     4. [Import data visualizations][44]
     5. [Import cell segmentation masks][45]
 5. [Save and publish][5]
+6. [Additional customization][6]
+    1. [Lensing configuration][61]
 
 # Requirements
 
@@ -253,6 +255,46 @@ Once you have created all desired channel groups and completed authoring the way
 
 Each time you publish, Minerva Author will write an `index.html` page that loads an `exhibit.json` to display as a Minerva Story, as well as a fully rendered image pyramid for each channel group and cell state segmentation. After you publish, you can manually edit the `exhibit.json` file, which follows [this schema](https://labsyspharm.github.io/minerva-story/json-schema/exhibit/build/).
 
+# 6. Additional Customization
+
+Manual edits to the `exhibit.json` file allow further customization than possible with the UI.
+
+# 6.1 Lensing Configuration
+
+You may wish to display a custom channel in a movable "lens" atop an existing waypoint.
+
+You may add a "Lensing" key to any "Waypoint" with the following properties:
+
+- "Group" must match the `Name` of an item in the `Groups` array:
+- "Rad" optionally specifies the radius of the lens in screen pixels:
+
+```json
+"Lensing": {"Group": "CHANNEL-GROUP", "Rad": INTEGER}
+```
+
+An example of lensing within a Waypoint:
+
+```json
+  "Stories": [
+    {
+      "Name": "Example Story",
+      "Waypoints": [
+        {
+          "Lensing": {
+            "Group": "Nuclei Channel",
+            "Rad": 100
+          },
+          "Zoom": 0.5,
+          "Pan": [ 0.5, 0.5 ],
+          "Name": "Example Waypoint",
+          "Group": "Example Channel Group",
+          "Description": "In this tissue specimen...",
+        },
+     ]
+   }
+ ]
+```
+
 <!---
 <img src="https://user-images.githubusercontent.com/9781588/110496682-bd6dcd80-80c3-11eb-960a-f7e468a02078.png" align="middle" style="border: 1px solid black" width="800px" /> 
 
@@ -285,3 +327,5 @@ Congrats - you have now authored your first story! These outputs from Minerva Au
 [44]:#44-import-data-visualizations
 [45]:#45-import-cell-segmentation-masks
 [5]:#5-save-and-publish
+[6]:#6-additional-customization
+[61]:#61-lensing-configuration
