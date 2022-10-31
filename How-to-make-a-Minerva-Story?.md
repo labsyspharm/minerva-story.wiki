@@ -263,16 +263,23 @@ Manual edits to the `exhibit.json` file allow further customization than possibl
 
 You may wish to display a custom channel in a movable "lens" atop an existing waypoint.
 
-You may add a "Lensing" key to any "Waypoint" with the following properties:
+You may add a "Lensing" configuration with the following properties:
 
 - "Group" must match the `Name` of an item in the `Groups` array:
 - "Rad" optionally specifies the radius of the lens in screen pixels:
 
+The "Lensing" may be defined at the top level such as
+
 ```json
-"Lensing": {"Group": "CHANNEL-GROUP", "Rad": INTEGER}
+{
+  "Lensing": {"Group": "Lensing Channel Group", "Rad": 100},
+  "Stories": [],
+  "Groups": [],
+  "Masks": []
+}
 ```
 
-An example of lensing within a Waypoint:
+The lensing may also be defined within a Waypoint:
 
 ```json
   "Stories": [
