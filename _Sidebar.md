@@ -4,6 +4,8 @@
 
 [Create a Minerva Story](https://github.com/labsyspharm/minerva-story/wiki/How-to-make-a-Minerva-Story%3F)
 
+[Including the Minerva Logo](https://github.com/labsyspharm/minerva-story/wiki/Minerva-Logo)
+
 [Example Dataset](https://github.com/labsyspharm/minerva-story/wiki/Example-Dataset)
 
 <!-- * [Infovis Charts](https://github.com/labsyspharm/minerva-story/wiki/Infovis-Charts-Extensions) -->
