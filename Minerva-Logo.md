@@ -1,6 +1,7 @@
 ## Minerva Logo
 
-Please display the Minerva Logo with a hyperlink to [https://minerva.im/](https://minerva.im/)
+- Please display the Minerva Logo with a hyperlink to [https://minerva.im/](https://minerva.im/).
+- Recent versions of Minerva Author automatically add the Minerva Logo in all Minerva Stories.
 
 PNG version with white text on black background.
 
