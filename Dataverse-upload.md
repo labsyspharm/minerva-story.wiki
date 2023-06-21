@@ -37,11 +37,15 @@ Upload, substituting `YOUR-DATAVERSE-API-KEY`, `TARGET-DOI` and `SOURCE-ZIP-FILE
 java -jar DVUploader-v1.1.0.jar -directupload -key=YOUR-DATAVERSE-API-KEY -did=TARGET-DOI -server=https://dataverse.harvard.edu SOURCE-ZIP-FILE
 ```
 
+### Once upload completes, please follow the remaining steps to clean up your AWS resources
+
+#### This is needed to avoid accruing costs for unused resources
+
 # Terminating the EC2 instance
 
 ## Open EC2 controls from AWS management
 
-### Visit [this link to start](https://us-east-1.console.aws.amazon.com/console/services?region=us-east-1).
+### Visit [this link to start](https://us-east-1.console.aws.amazon.com/console/services?region=us-east-1), then open the page to manage all active EC2 services.
 
 <img width="1244" alt="AWS services" src="https://github.com/labsyspharm/minerva-story/assets/9781588/594bb6e9-e8e8-47ae-aa4d-5b4bd17bdb9f">
 
