@@ -14,9 +14,11 @@ Open a terminal. Giving the path to `YOUR-PRIVATE-KEY.pem`, which you have just 
 ssh -i YOUR-PRIVATE-KEY.pem ec2-user@YOUR-EC2-PREFIX.compute-1.amazonaws.com
 ```
 
+### Now, you're connected to your EC2 instance
+
 # Uploading from AWS EC2 to Dataverse
 
-Install java and download the uploader on the EC2 instance:
+While connected to EC2, install java and download the uploader on the EC2 instance:
 
 ```
 sudo yum install java
