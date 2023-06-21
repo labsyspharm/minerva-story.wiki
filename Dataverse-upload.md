@@ -31,10 +31,10 @@ Run `aws configure`, giving with your `AWS ACCESS KEY` and `AWS SECRET KEY` when
 aws s3 cp s3://minerva-dataverse-uploads/SOURCE-ZIP-FILE SOURCE-ZIP-FILE
 ```
 
-Upload, substituting `YOUR-DATAVERSE-API-KEY`, `TARGET-DOI` and `SOURCE-ZIP-FILE`
+Upload, substituting `YOUR-DATAVERSE-API-KEY`, `doi:TARGET-DOI` and `SOURCE-ZIP-FILE`
 
 ```
-java -jar DVUploader-v1.1.0.jar -directupload -key=YOUR-DATAVERSE-API-KEY -did=TARGET-DOI -server=https://dataverse.harvard.edu SOURCE-ZIP-FILE
+java -jar DVUploader-v1.1.0.jar -directupload -key=YOUR-DATAVERSE-API-KEY -did=doi:TARGET-DOI -server=https://dataverse.harvard.edu SOURCE-ZIP-FILE
 ```
 
 ### Once upload completes, please follow the remaining steps to clean up your AWS resources
