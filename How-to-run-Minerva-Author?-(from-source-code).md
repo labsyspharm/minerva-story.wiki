@@ -10,26 +10,17 @@ You can follow along using this [example dataset]().
 * Clone **[minerva author](https://github.com/labsyspharm/minerva-author)** to your local computer:
 ```
 git clone https://github.com/labsyspharm/minerva-author.git
-cd minerva-author
 ```
 
-# 2. Install Minerva Author
+# 2. Install uv
 
-
-```
-git submodule update --init --recursive
-conda config --add channels conda-forge
-conda create --name author python=3.7 nomkl
-conda activate author
-pip install numpy
-pip install -r requirements.txt
-conda install zarr
-```
+Follow the instructions at https://docs.astral.sh/uv/getting-started/installation/ .
 
 # 3. Run Minerva Author
 
 ```
-python src/app.py
+cd minerva-author
+uv run minerva-author
 ```
 
-* Open a browser to `localhost:2020`
+* Open a browser to `localhost:2020` (this should automatically be done for you when the application launches)
